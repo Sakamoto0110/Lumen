@@ -40,3 +40,35 @@ Record the environment for every attempt against the [original criteria](VALIDAT
 
 **Gaps:** none
 <!-- vaw:end -->
+
+<!-- vaw:block id="LUMEN-DOCS-RUN-002" -->
+## Export after automatic SDK discovery
+
+**Record ID:** LUMEN-DOCS-RUN-002
+
+**Scope:** lumen
+
+**Date:** 01/01/2027 06:04 -03:00
+
+**Requirement:** [Reproduce the public handoff](VALIDATION_REQUIREMENTS.md#reproduce-the-public-handoff)
+
+**Environment:** Windows x64, Git LFS, MSVC, Ninja and the local-development Pixie SDK 0.8.0.0. The SDK override was unset.
+
+**Revision:** 21a465b. The Release cache was created at 16d3fe5 with the same preset, CMake project and game sources.
+
+**Tree state:** clean
+
+**Seed:** none
+
+**Replay:** In a public clone, use the default SDK lookup, configure Release and run the [development export](HANDOFF.md#build-on-windows) with a new output directory.
+
+**Expected:** The public checks run without access to the author's workspace. The private build consumes the same declared files. The exported player opens the service desk, retains a single simulation through page changes and reflects the selected fan settings.
+
+**Actual:** The independent checks passed and the Release executable linked. Export stopped before writing a bundle. The exporter reported that the output was inside the project or SDK.
+
+**Evidence:** The cache contained an empty override. The export helper had resolved that empty string to the checkout directory, so any output under `build/` appeared to be inside the SDK. The correct SDK was installed and had already compiled the game.
+
+**Result:** failed
+
+**Gaps:** The package and its walkthrough remained untested in this attempt. Check both implicit and explicit selections on the next run.
+<!-- vaw:end -->

@@ -64,6 +64,28 @@ class HandoffTests(unittest.TestCase):
         with patch.object(Path, "open", return_value=io.BytesIO(b"version https://git-lfs.github.com/spec/v1\n")):
             self.assertEqual(handoff.problem("CMakeLists.txt"), "LFS pointer")
 
+    def test_export_selects_the_package_used_by_cmake(self):
+        with tempfile.TemporaryDirectory() as folder:
+            build = Path(folder)
+            sdk = build / "installed sdk"
+            sdk.mkdir()
+            (sdk / "sdk.json").write_text("{}", encoding="utf-8")
+            cache = build / "CMakeCache.txt"
+            header = f"CMAKE_HOME_DIRECTORY:INTERNAL={crew_export.ROOT}\nCMAKE_BUILD_TYPE:STRING=Release\n"
+            for override, resolved in (("", sdk), (sdk, ""), (build / "obsolete", sdk)):
+                with self.subTest(override=override, resolved=resolved):
+                    cache.write_text(header + f"PIXIE_SDK_ROOT:UNINITIALIZED={override}\n"
+                                     f"LUMEN_RESOLVED_SDK_ROOT:INTERNAL={resolved}\n", encoding="utf-8")
+                    self.assertEqual(crew_export.cache(build)["PIXIE_SDK_ROOT"], sdk.resolve())
+
+            for value in ("", ".", "relative", build / "missing"):
+                cache.write_text(header + f"PIXIE_SDK_ROOT:PATH={value}\n", encoding="utf-8")
+                with self.subTest(value=value), self.assertRaisesRegex(ValueError, "cmake --preset lumen"):
+                    crew_export.cache(build)
+            cache.write_text(header.replace("Release", "Debug") + f"PIXIE_SDK_ROOT:PATH={sdk}\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Release cache"):
+                crew_export.cache(build)
+
     def test_package_still_needs_licenses_if_manifest_omits_them(self):
         # A manifest and the files on disk can agree while both omit a notice.
         notices = {"LICENSE", "fonts/inter-license.txt", "third_party/nlohmann-json/LICENSE.MIT"}

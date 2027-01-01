@@ -23,16 +23,27 @@ REQUIRED_NOTICES = frozenset({"LICENSE", "fonts/inter-license.txt", "third_party
 
 def cache(build: Path) -> dict[str, Path]:
     result = {}
+    sdk_paths = {}
+    configuration = None
     for line in (build / "CMakeCache.txt").read_text(encoding="utf-8").splitlines():
         if line.startswith(("#", "//")) or "=" not in line:
             continue
         key, value = line.split("=", 1)
         key = key.split(":", 1)[0]
-        if key in ("CMAKE_HOME_DIRECTORY", "CMAKE_COMMAND", "CMAKE_MAKE_PROGRAM",
-                   "CMAKE_TOOLCHAIN_FILE", "PIXIE_SDK_ROOT"):
+        if key == "CMAKE_BUILD_TYPE":
+            configuration = value
+        elif key in ("LUMEN_RESOLVED_SDK_ROOT", "PIXIE_SDK_ROOT") and value:
+            sdk_paths[key] = value
+        elif key in ("CMAKE_HOME_DIRECTORY", "CMAKE_COMMAND", "CMAKE_MAKE_PROGRAM",
+                     "CMAKE_TOOLCHAIN_FILE") and value:
             result[key] = Path(value).resolve(strict=True)
-    if result["CMAKE_HOME_DIRECTORY"] != ROOT:
+    if configuration != "Release" or result.get("CMAKE_HOME_DIRECTORY") != ROOT:
         raise ValueError("Use a Release cache configured in this checkout")
+    # Older builds record the input path only when the SDK was selected explicitly.
+    selected = sdk_paths.get("LUMEN_RESOLVED_SDK_ROOT") or sdk_paths.get("PIXIE_SDK_ROOT")
+    if not selected or not Path(selected).is_absolute() or not (Path(selected) / "sdk.json").is_file():
+        raise ValueError("Missing resolved Pixie SDK. Run cmake --preset lumen again before exporting.")
+    result["PIXIE_SDK_ROOT"] = Path(selected).resolve(strict=True)
     return result
 
 

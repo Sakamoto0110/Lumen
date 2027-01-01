@@ -35,6 +35,10 @@ project(Lumen LANGUAGES C CXX)
 set(PIXIE_ENGINE_MODE PACKAGE)
 include("${PIXIE_SDK_ROOT}/cmake/PixieProject.cmake")
 
+# Keep the selected package separate from the optional user override. The
+# preset leaves PIXIE_SDK_ROOT empty in the cache during automatic discovery.
+set(LUMEN_RESOLVED_SDK_ROOT "${PIXIE_SDK_ROOT}" CACHE INTERNAL "SDK selected for Lumen export")
+
 if(LUMEN_DEVOPS_STORE AND PIXIE_SDK_PROFILE STREQUAL "local-development")
     # Preview the selected SDK's portable requirements without adopting it.
     pixie_sdk_requirement(lumen_sdk_requirement)

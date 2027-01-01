@@ -119,6 +119,7 @@ Close the player and [replay the desk walkthrough](../assets/crew_district/Bridg
 | Symptom | First check |
 | --- | --- |
 | Configure finds zero or several SDKs | Compare the full package identity with the project requirement and the selected toolchain. A version label alone is ambiguous. |
+| The exporter reports a missing SDK after a successful build | Reconfigure with `cmake --preset lumen`. Check `LUMEN_RESOLVED_SDK_ROOT` in `build/lumen/CMakeCache.txt`. Automatic discovery leaves the optional override `PIXIE_SDK_ROOT` empty. Keep the generated cache local. |
 | The player starts but a room or test is absent | Check the exported names against the original list below. Check `src/TitanCdcBindings.hpp` and the local models. Several targets are conditional. |
 | A model fails to load | Check the file is present and hydrated by Git LFS. Verify a fresh package, then reproduce outside the source tree. |
 | A historical NPC report links to missing input images or lab scripts | Some reports came from a larger IRIS experiment. Request that source collection separately for authoring. The playable subset is listed in the Release declaration. |
