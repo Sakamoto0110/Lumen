@@ -49,6 +49,10 @@ project and models. See [the Windows handoff](docs/HANDOFF.md#build-on-windows)
 for the SDK pin, offline builds and troubleshooting. The public player needs
 no private SDK, Editor, IRIS workshop or VAW installation.
 
+For a [standalone folder](docs/HANDOFF.md#export-a-standalone-player), run
+`./tools/Build-Public.ps1 -Export` in the same checkout. This compiles the
+shipping player and verifies its files under `build/ship/player`.
+
 ### Check content and power without Pixie
 
 Install Git LFS, CMake 3.25 or newer and a C++20 compiler. The simulation

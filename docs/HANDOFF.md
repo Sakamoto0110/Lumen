@@ -89,11 +89,27 @@ git rev-parse HEAD
 ./tools/Build-Public.ps1
 ```
 
+Run the full `git lfs pull` before building. The independent content check reads the runtime models. The [engineering test](../tests/EngineeringTests.cpp) also opens the original console and chair GLBs under `assets/cdc_console_v2/`. A checkout limited to `models/` and `assets/npcs/` can pass the content check and still fail that test.
+
 Expect the asset check, a Release build, four passing CTest results and the player path. Run `./build/public-release/bin/Release/Lumen.exe` from this checkout and [walk one watch](#walk-one-watch). Keep the executable inside the clone. It finds [Lumen.pixie](../Lumen.pixie) above it and reads the scene and models there. The script never opens a game window.
 
 The [build script](../tools/Build-Public.ps1) verifies the [public PixieEngine 0.8.0.0 SDK ZIP](https://github.com/Sakamoto0110/Lumen/releases/download/build-inputs-2027-01-01/PixieEngine-SDK-0.8.0.0-e776cafb.zip) against SHA-256 `28d35aea18528601b1586172fed766ea71c349a6bbec20637a988180242d5fd6`. For an offline build, hydrate Git LFS first and supply that ZIP with `./tools/Build-Public.ps1 -Archive <path-to-zip>`. The script verifies the SDK catalog and payload under `build/inputs/e776cafb-9e637e1e` before using them, including on repeat builds. If validation fails, keep the suspect folder aside and retry with the original ZIP.
 
 The [public CMake entry point](../cmake/public/CMakeLists.txt) selects [authoring/Release](../cmake/public/.pixie-code/sdk.json) and compiles the same game sources as the managed build. Its cache lives in `build/public-release`. The script checks both character mappings and compares the configured inputs with [the runtime baseline](../tests/runtime-assets.json). A text pointer in place of a GLB means Git LFS still needs to fetch it. All gameplay models are prepared. Studio, IRIS, Blender, private SDK access and provider credentials are unnecessary for compilation. Rebuilding a new outfit from the rig is a [separate authoring task](PROJECTS.md#actor-delivery).
+
+### Export a standalone player
+
+Use a clean Git checkout with Git LFS content available, PowerShell 7.2 or later, Visual Studio 2026 with Ninja and internet access. The same SDK archive includes its own shipping runtime and paired exporter. Run this separate command to produce a self-contained folder.
+
+```powershell
+./tools/Build-Public.ps1 -Export
+```
+
+The script stages the game from tracked paths under `build/ship/project` and places the public requirement in that copy. The original checkout retains its managed SDK setting. Shipping can reject a compiler newer than its installed redistributable. The script downloads and checks the SHA-256 of the pinned [Pixie toolchain selector](https://github.com/Sakamoto0110/PixieEngine/blob/b268a32d7ccea13e418ea68460fcfddb004ca679/scripts/release/select-msvc.ps1). In a child PowerShell process the selector uses a compatible Visual Studio installation or downloads and verifies matching Microsoft compiler and runtime packages under `build/ship/msvc`. The installation itself stays unchanged.
+
+The exporter compiles a separate `shipping/Release` build, verifies the package and records its manifest under `build/ship/work`. The script then checks the declared inputs against the runtime baseline. Move the entire `build/ship` tree aside before a new export. Keep the source, work folder and SDK at their original paths until verification finishes.
+
+Only `build/ship/player` holds the standalone game. Copy this folder intact to a location outside the source checkout, launch `Lumen.exe` there and [walk one watch](#walk-one-watch). Verification covers the files. Check controls, movement and rendering separately. Respect the [asset permissions](PROJECTS.md#what-you-can-reuse) before sharing any package.
 
 ### Managed development and export
 

@@ -9,6 +9,7 @@
 | Change the district or the service desk | Above plus Python and Pillow for authoring. Use the public player for in-game checks. | [District sources](../assets/crew_district/README.md#runtime-and-data) and [desk](../assets/crew_district/Bridge.md) |
 | Inspect character motion | The included model pair, original rig, test fixtures and Python with NumPy | [Actor delivery](#actor-delivery) |
 | Build the game and walk the ship | Windows x64, Visual Studio 2026, Git LFS and PowerShell 7. The script downloads the public Pixie SDK. | [Player build](HANDOFF.md#build-on-windows) |
+| Make a standalone player folder | The same checkout and public SDK, including the paired shipping exporter | [Standalone export](HANDOFF.md#export-a-standalone-player) |
 | Run private automation or make a development bundle | The managed toolchain, development SDK and exporter | [Managed workflow](HANDOFF.md#managed-development-and-export) |
 | Recreate an outfit from its original rig | The separate workshop sources and Blender | [Authoring dependencies](#what-stays-outside-this-repository) |
 
