@@ -206,6 +206,13 @@ public:
         return found;
     }
 
+    bool BridgeRoomVisible() {
+        // The authored room can use a different mesh from the original layout export.
+        auto room = titan::scenes::Find(world_, titan::scenes::kBridge, titan::scenes::kRoom);
+        Check(static_cast<bool>(room), "Missing authored Bridge room in main.scene");
+        return room.Get<pixie::StaticModelInstance3D>().visible;
+    }
+
     bool Visible(std::string_view path) {
         bool visible = false;
         world_.Each<pixie::StaticModelInstance3D>([&](pixie::Entity, const pixie::StaticModelInstance3D& model) {
@@ -628,7 +635,7 @@ void CheckSpectatorRoundTrip(Fixture& fixture, bool fromBridge) {
     const auto carriage = room.rail ? fixture.ModelPosition(room.rail->carriageModel) : pxVec3{};
     const auto checkScene = [&](bool bridge) {
         Check(fixture.Visible("models/titan-gen2-current.glb") == !bridge &&
-              fixture.Visible(room.roomModel) == bridge && fixture.Visible(room.consoleModel) == bridge,
+              fixture.BridgeRoomVisible() == bridge && fixture.Visible(room.consoleModel) == bridge,
               "F10 mixed exterior and bridge visibility");
         if (room.rail) {
             Check(fixture.Visible(room.rail->carriageModel) == bridge, "F10 left the chair in the wrong scene");
@@ -701,7 +708,7 @@ void CheckBridgeFreeCamera(Fixture& fixture) {
     fixture.Face(fixture.CameraPosition() + right * 2.0 + pxVec3{0, 1, 0}, true);
     const auto turnedView = fixture.Frame().view.ViewMatrix();
     Check(glm::length(pxVec3(turnedView[2] - normalView[2])) > 0.1, "Could not look around in bridge free camera");
-    Check(fixture.Visible(room.roomModel) && fixture.Visible(room.consoleModel),
+    Check(fixture.BridgeRoomVisible() && fixture.Visible(room.consoleModel),
           "Bridge free camera hid the room or console");
     CheckSpectatorRoundTrip(fixture, true);
     fixture.Tap(pixie::Key::F12);
@@ -715,7 +722,7 @@ void CheckCdcInteraction() {
     Fixture fixture(4);
     const auto& room = titan_asset::kCdcRoomBinding;
     Check(fixture.Visible("models/titan-gen2-current.glb"), "External model initially hidden");
-    Check(fixture.Visible(room.roomModel), "Build hid the bridge from the editor before the first game step");
+    Check(fixture.BridgeRoomVisible(), "Build hid the bridge from the editor before the first game step");
     const auto externalView = fixture.Frame().view.ViewMatrix();
 #if defined(LUMEN_HAS_CDC_WALKING)
     fixture.Tick();
@@ -723,9 +730,15 @@ void CheckCdcInteraction() {
     fixture.Tap(pixie::Key::V);
 #endif
     Check(!fixture.Visible("models/titan-gen2-current.glb"), "External model visible in CDC");
-    Check(fixture.Visible(room.roomModel) && fixture.Visible(room.consoleModel), "CDC room or console hidden");
-    // Even light for now: no lamps, and the same ambient light on everything.
-    Check(fixture.Frame().lighting.lights.empty() && fixture.Frame().lighting.ambient.r > 0.5f, "The bridge is not evenly lit");
+    Check(fixture.BridgeRoomVisible() && fixture.Visible(room.consoleModel), "CDC room or console hidden");
+    // The crew district supplies overhead lamps. Only the original standalone room uses flat light.
+    const auto bridgeLight = fixture.Frame().lighting;
+    Check(bridgeLight.ambient.r > 0.5f, "The Bridge has insufficient ambient light");
+    if (fixture.Bridge().District().Enabled()) {
+        Check(!bridgeLight.lights.empty(), "The Bridge is missing its authored district lighting");
+    } else {
+        Check(bridgeLight.lights.empty(), "The standalone room lost its even lighting");
+    }
 #if defined(LUMEN_HAS_CDC_WALKING)
     const auto& view = fixture.Bridge();
     const auto& entry = titan_asset::kCdcEntryBinding;
@@ -812,11 +825,11 @@ void CheckCdcInteraction() {
 
     fixture.Face(ButtonCenter(4), true);
     fixture.Click(ButtonPixel(fixture, 4));
-    Check(fixture.Visible("models/titan-gen2-current.glb") && !fixture.Visible(room.roomModel),
+    Check(fixture.Visible("models/titan-gen2-current.glb") && !fixture.BridgeRoomVisible(),
           "Physical external-view button did not switch views");
     Check(fixture.Frame().view.ViewMatrix() == externalView, "External camera was not preserved");
     fixture.Click({40, 282});
-    Check(fixture.Visible(room.roomModel), "Back-to-CDC HUD button did not return to the room");
+    Check(fixture.BridgeRoomVisible(), "Back-to-CDC HUD button did not return to the room");
     fixture.Tap(pixie::Key::V);
     Check(fixture.Visible("models/titan-gen2-current.glb"), "V did not return to external view");
     // Make the legacy exterior view distinct from its initial framing.
@@ -824,7 +837,7 @@ void CheckCdcInteraction() {
     fixture.Face(fixture.CameraPosition() + pxVec3{1.0, 0.4, -2.0}, true);
     CheckSpectatorRoundTrip(fixture, false);
     fixture.Tap(pixie::Key::V);
-    Check(fixture.Visible(room.roomModel), "V could not return to the bridge after F10");
+    Check(fixture.BridgeRoomVisible(), "V could not return to the bridge after F10");
 }
 
 #if defined(LUMEN_HAS_CDC_WALKING)

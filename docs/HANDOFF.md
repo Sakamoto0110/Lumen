@@ -12,6 +12,8 @@ Lumen is the working title of a 3D space escort game and the name of the ship. T
 
 The [first public revision](https://github.com/Sakamoto0110/Lumen/commit/16d3fe5a4b4f3328ec13d29985af2acd447d70bc) is a snapshot. Earlier revision IDs in the planning records refer to the author's local history. Use the dates, stable record IDs and linked design decisions to follow that work. Start new contributions from the public `main` branch.
 
+**Verified starting point.** The [public checkout and package check](VALIDATIONS.md#public-clone-and-exported-walkthrough) covers asset retrieval, a Windows build and a service desk walkthrough. One separate integration test in the full suite is still red. Keep that failure visible when reporting a new result.
+
 ## The game we are making
 
 A corporation escorts people and high-value cargo across the inhabited Solar System. Some contracts are hard to defend in public. The **Lumen** is a Titan-class ship already in service. A disastrous decision by the previous head of the Combat Direction Center (CDC) left the ship damaged and the crew divided. You have inherited that job. Your colleagues remember what happened.

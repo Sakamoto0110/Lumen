@@ -58,14 +58,20 @@ The [presets](CMakePresets.json) look up the full SDK ID under
 package includes Release and Debug. The presets use the workspace's MSVC
 19.52.37029 toolchain with CMake, Ninja and Windows SDK 10.0.26100.0.
 
-Run these commands from the Lumen checkout in PowerShell.
+For a first launch, build the player from the Lumen checkout in PowerShell.
+See [the handoff](docs/HANDOFF.md#build-on-windows) for the four focused checks
+and [the verification record](docs/VALIDATIONS.md#public-clone-and-exported-walkthrough)
+for the scope and known failure of the full suite.
 
 ```powershell
 $cmake = "$HOME\dev\PixieEngineWorkspace\PixieEngine\.local\msvc-14.52.37029\tools\CMake\bin\cmake.exe"
-& $cmake --workflow --preset lumen
+& $cmake --preset lumen
+if ($LASTEXITCODE) { throw "Lumen configure failed" }
+& $cmake --build --preset lumen --target Lumen --parallel 2
 if ($LASTEXITCODE -eq 0) { .\bin\Release\Lumen.exe }
 ```
 
+Run `& $cmake --workflow --preset lumen` for the full build and test suite.
 Use `--preset lumen-debug` for the Debug workflow. The two configurations keep
 separate caches in `build/lumen` and `build/lumen-debug`.
 
