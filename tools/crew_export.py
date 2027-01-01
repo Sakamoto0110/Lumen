@@ -18,6 +18,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = "pixie-test-build.json"
+REQUIRED_NOTICES = frozenset({"LICENSE", "fonts/inter-license.txt", "third_party/nlohmann-json/LICENSE.MIT"})
 
 
 def cache(build: Path) -> dict[str, Path]:
@@ -64,6 +65,9 @@ def validate(bundle: Path) -> None:
     members = {entry["path"] for entry in doc["files"]}
     if len(members) != len(doc["files"]) or set(files) != members | {MANIFEST}:
         raise ValueError("Package manifest does not match contents")
+    missing_notices = REQUIRED_NOTICES - members
+    if missing_notices:
+        raise ValueError(f"Missing license notices {sorted(missing_notices)}")
     required = {"Lumen.exe", "Lumen.pixie", "scenes/main.scene", "pixie.dll",
                 "models/crew/bridge.glb", "models/crew/duty.glb", "models/crew/duty-iris.glb",
                 "models/crew/district-collision.glb", "models/crew/panorama.png"}

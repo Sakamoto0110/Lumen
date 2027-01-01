@@ -10,6 +10,8 @@ Lumen is the working title of a 3D space escort game and the name of the ship. T
 | A change to design or code | [Find the decision](#find-the-decision), then [trace a change](#trace-a-change). |
 | A checkout you plan to share | [Check the handoff](#check-the-handoff) **on the original machine** before relying on a fresh clone. |
 
+The [first public revision](https://github.com/Sakamoto0110/Lumen/commit/16d3fe5a4b4f3328ec13d29985af2acd447d70bc) is a snapshot. Earlier revision IDs in the planning records refer to the author's local history. Use the dates, stable record IDs and linked design decisions to follow that work. Start new contributions from the public `main` branch.
+
 ## The game we are making
 
 A corporation escorts people and high-value cargo across the inhabited Solar System. Some contracts are hard to defend in public. The **Lumen** is a Titan-class ship already in service. A disastrous decision by the previous head of the Combat Direction Center (CDC) left the ship damaged and the crew divided. You have inherited that job. Your colleagues remember what happened.
@@ -108,7 +110,9 @@ if ($LASTEXITCODE) { throw 'Bundle verification failed' }
 .\build\handoff-crew\Lumen.exe
 ```
 
-The [exporter](../tools/crew_export.py) reads the configured Release cache and needs the private Pixie test-build exporter. Its verification checks package membership, file sizes and hashes. Close the player and [replay the desk walkthrough](../assets/crew_district/Bridge.md#replay-one-watch) for a repeatable input test. Record screen size, renderer, effective graphics settings and observed behaviour separately. A software-rendered walkthrough can check the interface. Measure GPU performance on the intended hardware.
+The [exporter](../tools/crew_export.py) reads the configured Release cache and needs the private Pixie test-build exporter. Its verification checks package membership, file sizes, hashes and the presence of the Lumen, Inter and JSON notices. Rebuild an older bundle if it predates the license file. Keep the development bundle local.
+
+Close the player and [replay the desk walkthrough](../assets/crew_district/Bridge.md#replay-one-watch) for a repeatable input test. Record screen size, renderer, effective graphics settings and observed behaviour separately. A software-rendered walkthrough can check the interface. Measure GPU performance on the intended hardware.
 
 ### If the first build looks wrong
 
@@ -140,7 +144,7 @@ Start with the paths marked **[Release]**. Exit code **1** means review the name
    @{ assets = $release.assets } | ConvertTo-Json | Set-Content -Encoding utf8 build/handoff-assets.json
    ```
 
-3. After the chosen revision and its LFS objects are available, have the next maintainer clone it independently. Give them that small reference separately. After configuring, use their local declaration as the product and the original list as the reference.
+3. For the default cast, the reference already travels with the project in [runtime-assets.json](../tests/runtime-assets.json). Use [the standard comparison](PROJECTS.md#changes-that-cross-a-boundary) after configuring in an independent clone. For a custom cast, give the maintainer the saved list from step 2 separately. They can compare it with their local declaration using the following command.
 
    ```powershell
    python -B tools/check_handoff.py --product build/lumen/pixie-export/Release/Lumen.json --reference build/handoff-assets.json

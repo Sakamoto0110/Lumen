@@ -4,11 +4,13 @@ import io
 import json
 from pathlib import Path
 import sys
+import tempfile
 import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import check_handoff as handoff
+import crew_export
 
 
 class HandoffTests(unittest.TestCase):
@@ -61,6 +63,25 @@ class HandoffTests(unittest.TestCase):
     def test_lfs_pointer(self):
         with patch.object(Path, "open", return_value=io.BytesIO(b"version https://git-lfs.github.com/spec/v1\n")):
             self.assertEqual(handoff.problem("CMakeLists.txt"), "LFS pointer")
+
+    def test_package_still_needs_licenses_if_manifest_omits_them(self):
+        # A manifest and the files on disk can agree while both omit a notice.
+        notices = {"LICENSE", "fonts/inter-license.txt", "third_party/nlohmann-json/LICENSE.MIT"}
+        for omitted in sorted(notices):
+            with self.subTest(omitted=omitted), tempfile.TemporaryDirectory() as folder:
+                root = Path(folder)
+                entries = []
+                for name in sorted(notices - {omitted}):
+                    path = root / name
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_bytes(b"notice")
+                    entries.append({"path": name})
+                doc = {"format": "pixie-test-build", "distributionClass": "local-private",
+                       "player": "Lumen.exe", "profile": "local-development", "files": entries}
+                (root / crew_export.MANIFEST).write_text(json.dumps(doc), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "Missing license notices") as error:
+                    crew_export.validate(root)
+                self.assertIn(omitted, str(error.exception))
 
 
 if __name__ == "__main__":

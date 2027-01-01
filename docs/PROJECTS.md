@@ -26,6 +26,20 @@ Expect **LumenPowerQuality** and **LumenRuntimeAssets**. The first exercises the
 
 A bandwidth-limited checkout can fetch the minimum model sets first with `git lfs pull --include="models/**,assets/npcs/**"` after cloning with `GIT_LFS_SKIP_SMUDGE=1`. Run a full `git lfs pull` before asset authoring, documentation review or the complete handoff check.
 
+### Check a contribution before opening the game
+
+These checks run from the repository root on Windows with Python 3.11 or later. They read the default asset list, exercise handoff failures and run the [offline driver tests](../tools/iris-acceptance/README.md#inspect-or-test-the-routes-offline). The driver tests use simulated replies. To check the actual player, use [the walkthrough](HANDOFF.md#walk-one-watch).
+
+```powershell
+git lfs fsck --objects HEAD
+git lfs fsck --pointers HEAD
+python -B tools/check_handoff.py --product tests/runtime-assets.json --list
+python -B tests/test_handoff.py
+python -B -m unittest discover -s tools/iris-acceptance -v
+```
+
+Run the handoff report on a clean commit for a zero-change result. During development it lists modified inputs for review. For character changes, also run [the rig and motion tests](../tools/iris/README.md) with NumPy. For room changes, use [the district checks](../assets/crew_district/README.md#rebuild-the-room-assets).
+
 ## Who supplies what
 
 ```mermaid

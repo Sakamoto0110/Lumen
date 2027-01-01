@@ -28,3 +28,23 @@ Define the outcome before running the check. Keep one stable identifier for each
 
 **Acceptance:** Both adapter checks return working. The installed and source documentation checkers accept the selection. All thirty previous work entries retain their text and IDs. The preview proposes no additions.
 <!-- vaw:end -->
+
+<!-- vaw:block id="LUMEN-DOCS-REQ-002" -->
+## Reproduce the public handoff
+
+**Record ID:** LUMEN-DOCS-REQ-002
+
+**Scope:** lumen
+
+**Date:** 01/01/2027 05:59 -03:00
+
+**Target:** A public revision, its Git LFS objects, the [independent checks](PROJECTS.md#independent-checks) and the [development package](HANDOFF.md#build-on-windows).
+
+**Scenario:** Start from a public download with independent Git and LFS storage. Check the content and the power model without an SDK. On a Windows machine with the specified development tools, build from the downloaded sources, compare the Release declaration with [the baseline](../tests/runtime-assets.json) and verify an isolated export. Follow [one watch](../assets/crew_district/Bridge.md#replay-one-watch) in that package.
+
+**Expected:** The public checks run without access to the author's workspace. The private build consumes the same declared files. The exported player opens the service desk, retains a single simulation through page changes and reflects the selected fan settings.
+
+**Expected failures:** A missing model or unresolved LFS pointer must fail the content check. A reduced export must fail the baseline comparison. A partial package or a changed file must fail verification. If the private tools are unavailable, report that stage as untested.
+
+**Acceptance:** Record the revision, LFS integrity, independent test results, SDK identity, declared inputs, package checks and observed fan response. Verify that the license and both dependency notices are included. A passing source check alone cannot establish player acceptance.
+<!-- vaw:end -->

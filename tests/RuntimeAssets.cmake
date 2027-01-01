@@ -29,6 +29,12 @@ foreach(i RANGE 0 ${last})
     endif()
 endforeach()
 
+foreach(notice IN ITEMS LICENSE fonts/inter-license.txt third_party/nlohmann-json/LICENSE.MIT)
+    if(NOT notice IN_LIST LUMEN_ASSETS)
+        message(FATAL_ERROR "Missing license notice from the runtime baseline: ${notice}")
+    endif()
+endforeach()
+
 file(READ "assets/npcs/iris-gameplay/Iris-gameplay.json" iris)
 string(JSON source GET "${iris}" source path)
 string(JSON expected GET "${iris}" source sha256)
