@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1544 1190" width="1544" height="1190">
+<title>Ponte · 2º andar: o CDC, quem luta</title>
+<style>text{fill:#222;font-family:'Segoe UI',Arial,sans-serif}.t{font-size:25px;font-weight:600}.sub{font-size:16.5px;fill:#555}.b{font-size:16px;font-weight:600}.n{font-size:14px;fill:#555}
+.floor{fill:#eef1f4;stroke:none}.void{fill:#fff;stroke:#9aa3ad;stroke-width:1.2}.wall{fill:#3b444e}.ghost{fill:none;stroke:#9aa3ad;stroke-width:1.4;stroke-dasharray:7 5}.edge{fill:none;stroke:#59636e;stroke-width:2.4}
+.cdc{fill:#f3b9b0;stroke:#a33025;stroke-width:1.8}.fly{fill:#b7d2f2;stroke:#2f5f9e;stroke-width:1.8}.know{fill:#ffe08a;stroke:#a07800;stroke-width:1.8}.gun{fill:#d9a3b4;stroke:#7a2340;stroke-width:1.8}
+.cap{fill:#d8ccec;stroke:#5b4291;stroke-width:1.8}.eng{fill:#d3e6b5;stroke:#5b7f2a;stroke-width:1.8}.motor{fill:#f6c9a0;stroke:#a35a24;stroke-width:1.8}.kit{fill:#dfe3e8;stroke:#5f6b77;stroke-width:1.8}
+.sug{fill:#fff;stroke:#777;stroke-width:1.6;stroke-dasharray:6 4}.stair{fill:#e2d3a4;stroke:#8a6d00;stroke-width:1.4}.lad{fill:#8a6d00;stroke:#5c4900}.rail{fill:none;stroke:#1d7f74;stroke-width:7;stroke-linecap:round}
+.rail2{fill:none;stroke:#fff;stroke-width:2.2}.track{fill:none;stroke:#1d7f74;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}.globe{fill:#1d7f74;fill-opacity:.13;stroke:#1d7f74;stroke-width:2;stroke-dasharray:8 5}.map{fill:#ffb347;fill-opacity:.16;stroke:#c97a10;stroke-width:2;stroke-dasharray:3 6}
+.table{fill:#ffd08a;stroke:#c97a10;stroke-width:2}.pane{fill:#cdeefb;fill-opacity:.75;stroke:#2a7fb0;stroke-width:2}.glass{fill:#7fd3ff;stroke:#2a7fb0}.door{fill:#fff;stroke:#222;stroke-width:1.8}
+.hatch{fill:#fff;stroke:#1d7f74;stroke-width:2}.chair{fill:#2b333c;stroke:#fff;stroke-width:1.5}.sight{stroke:#5b4291;stroke-width:1.6;stroke-dasharray:3 5;fill:none}.lead{stroke:#666;stroke-width:1.1;fill:none}</style>
+<rect width="1544" height="1190" fill="#fff"/>
+<text x="96.0" y="42.0" class="t" text-anchor="start">Ponte · 2º andar: o CDC, quem luta</text>
+<text x="96.0" y="69.0" class="sub" text-anchor="start">Durante operações, o capitão fica no anel em volta do mapa. A cadeira cruza pelo meio.</text>
+<text x="1504.0" y="42.0" class="n" text-anchor="end">APROVADA · 30/12/2026</text>
+<rect x="96.0" y="128.0" width="1216.0" height="912.0" class="floor"/>
+<rect x="248.0" y="280.0" width="912.0" height="608.0" class="void"/>
+<rect x="248.0" y="280.0" width="912.0" height="608.0" class="edge"/>
+<rect x="88.4" y="120.4" width="1231.2" height="7.6" class="wall"/>
+<rect x="88.4" y="1040.0" width="1231.2" height="7.6" class="wall"/>
+<rect x="88.4" y="128.0" width="7.6" height="912.0" class="wall"/>
+<rect x="1312.0" y="128.0" width="7.6" height="912.0" class="wall"/>
+<text x="704.0" y="110.0" class="n" text-anchor="middle">lado direito da nave</text>
+<text x="704.0" y="1072.0" class="n" text-anchor="middle">lado esquerdo da nave</text>
+<g transform="translate(65.0 584.0) rotate(-90)"><text class="b" text-anchor="middle" y="5">FRENTE DA NAVE ▲</text></g>
+<path d="M1122.0,1058.0 v8 h190.0 v-8" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="1217.0" y="1086.0" class="n" text-anchor="middle">5 m</text>
+<rect x="255.6" y="283.8" width="215.5" height="45.6" class="stair"/>
+<polyline points="265.9,329.4 265.9,283.8" class="lead"/>
+<polyline points="276.1,329.4 276.1,283.8" class="lead"/>
+<polyline points="286.4,329.4 286.4,283.8" class="lead"/>
+<polyline points="296.6,329.4 296.6,283.8" class="lead"/>
+<polyline points="306.9,329.4 306.9,283.8" class="lead"/>
+<polyline points="317.2,329.4 317.2,283.8" class="lead"/>
+<polyline points="327.4,329.4 327.4,283.8" class="lead"/>
+<polyline points="337.7,329.4 337.7,283.8" class="lead"/>
+<polyline points="347.9,329.4 347.9,283.8" class="lead"/>
+<polyline points="358.2,329.4 358.2,283.8" class="lead"/>
+<polyline points="368.5,329.4 368.5,283.8" class="lead"/>
+<polyline points="378.7,329.4 378.7,283.8" class="lead"/>
+<polyline points="389.0,329.4 389.0,283.8" class="lead"/>
+<polyline points="399.2,329.4 399.2,283.8" class="lead"/>
+<polyline points="409.5,329.4 409.5,283.8" class="lead"/>
+<polyline points="419.8,329.4 419.8,283.8" class="lead"/>
+<polyline points="430.0,329.4 430.0,283.8" class="lead"/>
+<polyline points="440.3,329.4 440.3,283.8" class="lead"/>
+<polyline points="450.5,329.4 450.5,283.8" class="lead"/>
+<polyline points="460.8,329.4 460.8,283.8" class="lead"/>
+<rect x="471.1" y="283.8" width="49.4" height="45.6" class="stair"/>
+<path d="M270.8,306.6 H455.9 m-9,-7 l9,7 l-9,7" fill="none" stroke="#5c4900" stroke-width="2.4"/>
+<rect x="936.9" y="838.6" width="215.5" height="45.6" class="stair"/>
+<polyline points="1142.1,884.2 1142.1,838.6" class="lead"/>
+<polyline points="1131.9,884.2 1131.9,838.6" class="lead"/>
+<polyline points="1121.6,884.2 1121.6,838.6" class="lead"/>
+<polyline points="1111.4,884.2 1111.4,838.6" class="lead"/>
+<polyline points="1101.1,884.2 1101.1,838.6" class="lead"/>
+<polyline points="1090.8,884.2 1090.8,838.6" class="lead"/>
+<polyline points="1080.6,884.2 1080.6,838.6" class="lead"/>
+<polyline points="1070.3,884.2 1070.3,838.6" class="lead"/>
+<polyline points="1060.1,884.2 1060.1,838.6" class="lead"/>
+<polyline points="1049.8,884.2 1049.8,838.6" class="lead"/>
+<polyline points="1039.5,884.2 1039.5,838.6" class="lead"/>
+<polyline points="1029.3,884.2 1029.3,838.6" class="lead"/>
+<polyline points="1019.0,884.2 1019.0,838.6" class="lead"/>
+<polyline points="1008.8,884.2 1008.8,838.6" class="lead"/>
+<polyline points="998.5,884.2 998.5,838.6" class="lead"/>
+<polyline points="988.2,884.2 988.2,838.6" class="lead"/>
+<polyline points="978.0,884.2 978.0,838.6" class="lead"/>
+<polyline points="967.7,884.2 967.7,838.6" class="lead"/>
+<polyline points="957.5,884.2 957.5,838.6" class="lead"/>
+<polyline points="947.2,884.2 947.2,838.6" class="lead"/>
+<rect x="887.5" y="838.6" width="49.4" height="45.6" class="stair"/>
+<path d="M1137.2,861.4 H952.1 m9,-7 l-9,7 l9,7" fill="none" stroke="#5c4900" stroke-width="2.4"/>
+<rect x="979.5" y="546.0" width="180.5" height="76.0" class="stair"/>
+<polyline points="1150.5,622.0 1150.5,546.0" class="lead"/>
+<polyline points="1141.0,622.0 1141.0,546.0" class="lead"/>
+<polyline points="1131.5,622.0 1131.5,546.0" class="lead"/>
+<polyline points="1122.0,622.0 1122.0,546.0" class="lead"/>
+<polyline points="1112.5,622.0 1112.5,546.0" class="lead"/>
+<polyline points="1103.0,622.0 1103.0,546.0" class="lead"/>
+<polyline points="1093.5,622.0 1093.5,546.0" class="lead"/>
+<polyline points="1084.0,622.0 1084.0,546.0" class="lead"/>
+<polyline points="1074.5,622.0 1074.5,546.0" class="lead"/>
+<polyline points="1065.0,622.0 1065.0,546.0" class="lead"/>
+<polyline points="1055.5,622.0 1055.5,546.0" class="lead"/>
+<polyline points="1046.0,622.0 1046.0,546.0" class="lead"/>
+<polyline points="1036.5,622.0 1036.5,546.0" class="lead"/>
+<polyline points="1027.0,622.0 1027.0,546.0" class="lead"/>
+<polyline points="1017.5,622.0 1017.5,546.0" class="lead"/>
+<polyline points="1008.0,622.0 1008.0,546.0" class="lead"/>
+<polyline points="998.5,622.0 998.5,546.0" class="lead"/>
+<polyline points="989.0,622.0 989.0,546.0" class="lead"/>
+<path d="M1146.7,584.0 H992.8 m9,-7 l-9,7 l9,7" fill="none" stroke="#5c4900" stroke-width="2.4"/>
+<polyline points="1232.2,724.6 1232.2,656.2" class="track"/>
+<circle cx="704.0" cy="584.0" r="114.0" class="map"/>
+<rect x="681.2" y="280.0" width="45.6" height="130.7" class="floor"/>
+<polyline points="726.8,410.7 726.8,280.0" class="edge"/>
+<polyline points="681.2,410.7 681.2,280.0" class="edge"/>
+<rect x="681.2" y="757.3" width="45.6" height="130.7" class="floor"/>
+<polyline points="726.8,757.3 726.8,888.0" class="edge"/>
+<polyline points="681.2,757.3 681.2,888.0" class="edge"/>
+<path d="M1160.0,487.1 L1160.0,527.0 L869.2,527.0 L872.7,538.2 L875.4,549.6 L877.3,561.1 L878.4,572.8 L878.8,584.5 L878.4,596.2 L877.2,607.8 L875.2,619.4 L872.4,630.7 L868.9,641.9 L864.7,652.8 L859.7,663.4 L854.1,673.6 L847.7,683.5 L840.7,692.9 L833.2,701.8 L825.0,710.2 L816.3,718.0 L807.0,725.2 L797.4,731.8 L787.3,737.7 L776.8,742.9 L766.0,747.4 L754.9,751.2 L743.6,754.3 L732.1,756.5 L720.5,758.0 L708.8,758.7 L697.1,758.7 L685.5,757.8 L673.9,756.2 L662.4,753.8 L651.1,750.6 L640.1,746.7 L629.4,742.1 L618.9,736.7 L608.9,730.7 L599.3,724.0 L590.2,716.7 L581.6,708.8 L573.5,700.3 L566.0,691.3 L559.1,681.8 L552.9,671.9 L547.4,661.6 L542.5,650.9 L538.4,640.0 L535.0,628.8 L532.4,617.4 L530.6,605.8 L529.5,594.1 L529.2,582.4 L529.7,570.7 L531.0,559.1 L533.0,547.6 L535.9,536.2 L539.4,525.1 L543.7,514.2 L548.8,503.6 L554.5,493.4 L560.9,483.6 L567.9,474.3 L575.6,465.4 L583.8,457.1 L592.6,449.3 L601.8,442.2 L611.6,435.6 L621.7,429.8 L632.2,424.6 L643.0,420.2 L654.1,416.5 L665.5,413.5 L677.0,411.3 L688.6,409.9 L700.3,409.2 L712.0,409.4 L723.6,410.3 L735.2,412.0 L746.7,414.5 L757.9,417.7 L768.9,421.7 L779.6,426.4 L790.0,431.8 L800.0,437.9 L809.6,444.7 L818.6,452.0 L827.2,460.0 L835.2,468.5 L842.7,477.6 L849.5,487.1 Z M825.6,584.0 L825.3,575.5 L824.4,567.1 L822.9,558.7 L820.9,550.5 L818.3,542.4 L815.1,534.5 L811.4,526.9 L807.1,519.6 L802.4,512.5 L797.2,505.8 L791.5,499.5 L785.4,493.6 L778.9,488.2 L772.0,483.2 L764.8,478.7 L757.3,474.7 L749.6,471.3 L741.6,468.4 L733.4,466.0 L725.1,464.2 L716.7,463.1 L708.2,462.5 L699.8,462.5 L691.3,463.1 L682.9,464.2 L674.6,466.0 L666.4,468.4 L658.4,471.3 L650.7,474.7 L643.2,478.7 L636.0,483.2 L629.1,488.2 L622.6,493.6 L616.5,499.5 L610.8,505.8 L605.6,512.5 L600.9,519.6 L596.6,526.9 L592.9,534.5 L589.7,542.4 L587.1,550.5 L585.1,558.7 L583.6,567.1 L582.7,575.5 L582.4,584.0 L582.7,592.5 L583.6,600.9 L585.1,609.3 L587.1,617.5 L589.7,625.6 L592.9,633.5 L596.6,641.1 L600.9,648.4 L605.6,655.5 L610.8,662.2 L616.5,668.5 L622.6,674.4 L629.1,679.8 L636.0,684.8 L643.2,689.3 L650.7,693.3 L658.4,696.7 L666.4,699.6 L674.6,702.0 L682.9,703.8 L691.3,704.9 L699.8,705.5 L708.2,705.5 L716.7,704.9 L725.1,703.8 L733.4,702.0 L741.6,699.6 L749.6,696.7 L757.3,693.3 L764.8,689.3 L772.0,684.8 L778.9,679.8 L785.4,674.4 L791.5,668.5 L797.2,662.2 L802.4,655.5 L807.1,648.4 L811.4,641.1 L815.1,633.5 L818.3,625.6 L820.9,617.5 L822.9,609.3 L824.4,600.9 L825.3,592.5 Z" class="pane" fill-rule="evenodd"/>
+<polyline points="848.6,551.7 846.8,544.5 844.7,537.4 842.2,530.4 839.3,523.6 836.1,516.9 832.6,510.4 828.8,504.0 824.6,497.9 820.2,492.0 815.4,486.3 810.4,480.8 805.1,475.6 799.6,470.7 793.8,466.1 787.8,461.8 781.6,457.7 775.2,454.0 768.6,450.6" class="sight"/>
+<path d="M-9,-5 L0,0 L-9,5" fill="none" stroke="#5b4291" stroke-width="2" transform="translate(768.6 450.6) rotate(-153)"/>
+<polyline points="848.6,616.3 846.8,623.5 844.7,630.6 842.2,637.6 839.3,644.4 836.1,651.1 832.6,657.6 828.8,664.0 824.6,670.1 820.2,676.0 815.4,681.7 810.4,687.2 805.1,692.4 799.6,697.3 793.8,701.9 787.8,706.2 781.6,710.3 775.2,714.0 768.6,717.4" class="sight"/>
+<path d="M-9,-5 L0,0 L-9,5" fill="none" stroke="#5b4291" stroke-width="2" transform="translate(768.6 717.4) rotate(153)"/>
+<polyline points="263.2,211.6 1144.8,211.6" class="rail"/>
+<polyline points="263.2,956.4 1144.8,956.4" class="rail"/>
+<polyline points="704.0,956.4 704.0,211.6" class="rail"/>
+<polyline points="263.2,211.6 1144.8,211.6" class="rail2"/>
+<polyline points="263.2,956.4 1144.8,956.4" class="rail2"/>
+<polyline points="704.0,956.4 704.0,211.6" class="rail2"/>
+<polygon points="590.0,180.4 650.8,169.8 757.2,169.8 818.0,180.4 818.0,150.0 757.2,139.4 650.8,139.4 590.0,150.0" class="cdc"/>
+<text x="704.0" y="159.6" class="b" text-anchor="middle">CONSOLE DIREITO</text>
+<circle cx="704.0" cy="211.6" r="27.4" class="hatch"/>
+<rect x="276.5" y="139.4" width="133.0" height="30.4" class="cdc"/>
+<text x="343.0" y="159.6" class="n" text-anchor="middle">ARMAS DA FRENTE</text>
+<rect x="329.7" y="198.3" width="26.6" height="26.6" class="ghost"/>
+<rect x="998.5" y="139.4" width="133.0" height="30.4" class="cdc"/>
+<text x="1065.0" y="159.6" class="n" text-anchor="middle">ARMAS DE TRÁS</text>
+<rect x="1051.7" y="198.3" width="26.6" height="26.6" class="ghost"/>
+<polygon points="590.0,987.6 650.8,998.2 757.2,998.2 818.0,987.6 818.0,1018.0 757.2,1028.6 650.8,1028.6 590.0,1018.0" class="cdc"/>
+<text x="704.0" y="1018.4" class="b" text-anchor="middle">CONSOLE ESQUERDO</text>
+<circle cx="704.0" cy="956.4" r="27.4" class="hatch"/>
+<rect x="276.5" y="998.2" width="133.0" height="30.4" class="cdc"/>
+<text x="343.0" y="1018.4" class="n" text-anchor="middle">ARMAS DA FRENTE</text>
+<rect x="329.7" y="943.1" width="26.6" height="26.6" class="ghost"/>
+<rect x="998.5" y="998.2" width="133.0" height="30.4" class="cdc"/>
+<text x="1065.0" y="1018.4" class="n" text-anchor="middle">ARMAS DE TRÁS</text>
+<rect x="1051.7" y="943.1" width="26.6" height="26.6" class="ghost"/>
+<rect x="1190.4" y="196.4" width="30.4" height="30.4" class="lad"/>
+<text x="1213.2" y="188.1" class="n" text-anchor="middle">escada vertical</text>
+<rect x="1190.4" y="941.2" width="30.4" height="30.4" class="lad"/>
+<text x="1213.2" y="989.9" class="n" text-anchor="middle">escada vertical</text>
+<rect x="187.2" y="196.4" width="30.4" height="30.4" class="lad"/>
+<text x="194.8" y="188.1" class="n" text-anchor="middle">escada vertical</text>
+<rect x="187.2" y="941.2" width="30.4" height="30.4" class="lad"/>
+<text x="194.8" y="989.9" class="n" text-anchor="middle">escada vertical</text>
+<g transform="translate(704.0 211.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(704.0 956.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="780.0" y="323.0" class="b" text-anchor="start">protagonista</text>
+<polyline points="778.1,308.5 719.2,224.9" class="lead"/>
+<text x="666.0" y="855.0" class="n" text-anchor="end">sobe para o globo</text>
+<polyline points="643.2,861.4 685.0,935.5" class="lead"/>
+<text x="736.3" y="777.1" class="n" text-anchor="start">ponte a pé, junto do trilho</text>
+<text x="647.0" y="585.2" class="b" text-anchor="middle">MAPA</text>
+<text x="647.0" y="603.4" class="n" text-anchor="middle">livre no meio</text>
+<circle cx="852.2" cy="584.0" r="9.1" class="chair"/>
+<text x="888.3" y="585.2" class="b" text-anchor="start">CAPITÃO</text>
+<text x="888.3" y="602.3" class="n" text-anchor="start">anda em volta</text>
+<text x="1068.8" y="644.1" class="b" text-anchor="middle">ESCADA DO CAPITÃO</text>
+<text x="1068.8" y="661.2" class="n" text-anchor="middle">desce ao mapa</text>
+<text x="1023.2" y="478.8" class="b" text-anchor="middle">PASSARELA, DE VIDRO</text>
+<rect x="1180.9" y="641.0" width="30.4" height="98.8" class="know"/>
+<g transform="translate(1232.2 690.4) rotate(180)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="1234.1" y="765.7" class="b" text-anchor="middle">COMUNICAÇÕES</text>
+<rect x="1319.6" y="143.2" width="114.0" height="406.6" class="cap"/>
+<rect x="1312.0" y="166.0" width="7.6" height="296.4" class="glass"/>
+<rect x="1312.0" y="485.2" width="7.6" height="41.8" class="door"/>
+<text x="1380.4" y="239.4" class="b" text-anchor="middle">SALA DO</text>
+<text x="1380.4" y="258.4" class="b" text-anchor="middle">CAPITÃO</text>
+<circle cx="1353.8" cy="333.2" r="9.1" class="chair"/>
+<text x="1369.0" y="338.2" class="n" text-anchor="start">capitão</text>
+<text x="1302.5" y="319.2" class="n" text-anchor="end">janela</text>
+<text x="1302.5" y="511.1" class="n" text-anchor="end">porta dele</text>
+<rect x="88.4" y="546.0" width="7.6" height="76.0" class="door"/>
+<text x="107.4" y="589.0" class="b" text-anchor="start">ENTRADA</text>
+<text x="107.4" y="606.1" class="n" text-anchor="start">porta dupla, 2 m</text>
+<rect x="96.0" y="1142.0" width="26" height="17" class="cdc"/>
+<text x="130.0" y="1156.0" class="n" text-anchor="start">armas</text>
+<rect x="193.0" y="1142.0" width="26" height="17" class="know"/>
+<text x="227.0" y="1156.0" class="n" text-anchor="start">informação</text>
+<rect x="325.0" y="1142.0" width="26" height="17" class="cap"/>
+<text x="359.0" y="1156.0" class="n" text-anchor="start">capitão</text>
+<rect x="436.0" y="1142.0" width="26" height="17" class="pane"/>
+<text x="470.0" y="1156.0" class="n" text-anchor="start">piso de vidro</text>
+<rect x="589.0" y="1142.0" width="26" height="17" class="map"/>
+<text x="623.0" y="1156.0" class="n" text-anchor="start">mapa</text>
+<path d="M679.0,1150.0 h26" class="rail"/><path d="M679.0,1150.0 h26" class="rail2"/>
+<text x="713.0" y="1156.0" class="n" text-anchor="start">trilho da cadeira</text>
+<rect x="860.0" y="1142.0" width="26" height="17" class="lad"/>
+<text x="894.0" y="1156.0" class="n" text-anchor="start">escada vertical ao 3º</text>
+<rect x="1069.0" y="1142.0" width="26" height="17" class="stair"/>
+<text x="1103.0" y="1156.0" class="n" text-anchor="start">escada</text>
+<g transform="translate(1186.0 1150.0)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="1207.0" y="1156.0" class="n" text-anchor="start">assento</text>
+</svg>

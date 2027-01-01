@@ -1,0 +1,96 @@
+{
+ "file": "cdc-console-v2-chair.glb",
+ "frame": "glTF: metres, +Y up; the seated operator looks along -Z; rotations xyzw; positions in the console's frame",
+ "convention": "screens, sockets, controls and lamps: local +Y out of the panel, +X to the operator's right; on a screen the visual up is local -Z",
+ "counts": {
+  "marker": 3,
+  "carriage": 1
+ },
+ "items": [
+  {
+   "name": "Rail_Attach",
+   "role": "marker",
+   "id": "rail_attach",
+   "parent": "Carriage",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "where the carriage meets the rail"
+   }
+  },
+  {
+   "name": "Seat_Eye",
+   "role": "marker",
+   "id": "seat_eye",
+   "parent": "Carriage",
+   "position": [
+    0.0,
+    1.2,
+    -0.1
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "seated operator eye, looking at the screens"
+   }
+  },
+  {
+   "name": "Seat_Point",
+   "role": "marker",
+   "id": "seat_point",
+   "parent": "Carriage",
+   "position": [
+    0.0,
+    0.48,
+    0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "seat reference point: where the player sits down, and the interaction anchor for sitting"
+   }
+  },
+  {
+   "name": "Carriage",
+   "role": "carriage",
+   "id": "carriage",
+   "parent": null,
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "rail_axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "note": "The chair rides the rail along the console's X, glTF +X. Exported alone, with its origin where it meets the rail."
+   }
+  }
+ ]
+}

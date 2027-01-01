@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sdkId": "02eb730cf3adecbc0488748f54c6876b1be850e9ec5fbf0ef83bde56baa0a68c",
+  "projectContract": "pixie.project/3",
+  "profile": "local-development",
+  "platform": "windows",
+  "architecture": "x64",
+  "compilerVersion": "19.52.37029.0",
+  "cpuFeatures": ["avx2", "f16c", "fma"]
+}

@@ -1,0 +1,64 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "lumen",
+      "displayName": "Lumen DevOps Release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "toolchainFile": "$env{USERPROFILE}/dev/PixieEngineWorkspace/PixieEngine/.local/msvc-14.52.37029/pixie-msvc.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "PIXIE_SDK_PROFILE": "local-development",
+        "PIXIE_SDK_ROOT": "$env{PIXIE_SDK_ROOT}",
+        "LUMEN_DEVOPS_STORE": "$env{USERPROFILE}/dev/PixieEngineWorkspace/SDKs/internal"
+      }
+    },
+    {
+      "name": "lumen-debug",
+      "displayName": "Lumen DevOps Debug",
+      "inherits": "lumen",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "lumen",
+      "configurePreset": "lumen"
+    },
+    {
+      "name": "lumen-debug",
+      "configurePreset": "lumen-debug"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "lumen",
+      "configurePreset": "lumen",
+      "output": { "outputOnFailure": true }
+    },
+    {
+      "name": "lumen-debug",
+      "configurePreset": "lumen-debug",
+      "output": { "outputOnFailure": true }
+    }
+  ],
+  "workflowPresets": [
+    {
+      "name": "lumen",
+      "steps": [
+        { "type": "configure", "name": "lumen" },
+        { "type": "build", "name": "lumen" },
+        { "type": "test", "name": "lumen" }
+      ]
+    },
+    {
+      "name": "lumen-debug",
+      "steps": [
+        { "type": "configure", "name": "lumen-debug" },
+        { "type": "build", "name": "lumen-debug" },
+        { "type": "test", "name": "lumen-debug" }
+      ]
+    }
+  ]
+}

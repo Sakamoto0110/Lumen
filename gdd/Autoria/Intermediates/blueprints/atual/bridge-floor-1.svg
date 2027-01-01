@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1544 1190" width="1544" height="1190">
+<title>Ponte · 1º andar: quem voa e quem mantém a nave</title>
+<style>text{fill:#222;font-family:'Segoe UI',Arial,sans-serif}.t{font-size:25px;font-weight:600}.sub{font-size:16.5px;fill:#555}.b{font-size:16px;font-weight:600}.n{font-size:14px;fill:#555}
+.floor{fill:#eef1f4;stroke:none}.void{fill:#fff;stroke:#9aa3ad;stroke-width:1.2}.wall{fill:#3b444e}.ghost{fill:none;stroke:#9aa3ad;stroke-width:1.4;stroke-dasharray:7 5}.edge{fill:none;stroke:#59636e;stroke-width:2.4}
+.cdc{fill:#f3b9b0;stroke:#a33025;stroke-width:1.8}.fly{fill:#b7d2f2;stroke:#2f5f9e;stroke-width:1.8}.know{fill:#ffe08a;stroke:#a07800;stroke-width:1.8}.gun{fill:#d9a3b4;stroke:#7a2340;stroke-width:1.8}
+.cap{fill:#d8ccec;stroke:#5b4291;stroke-width:1.8}.eng{fill:#d3e6b5;stroke:#5b7f2a;stroke-width:1.8}.motor{fill:#f6c9a0;stroke:#a35a24;stroke-width:1.8}.kit{fill:#dfe3e8;stroke:#5f6b77;stroke-width:1.8}
+.sug{fill:#fff;stroke:#777;stroke-width:1.6;stroke-dasharray:6 4}.stair{fill:#e2d3a4;stroke:#8a6d00;stroke-width:1.4}.lad{fill:#8a6d00;stroke:#5c4900}.rail{fill:none;stroke:#1d7f74;stroke-width:7;stroke-linecap:round}
+.rail2{fill:none;stroke:#fff;stroke-width:2.2}.track{fill:none;stroke:#1d7f74;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}.globe{fill:#1d7f74;fill-opacity:.13;stroke:#1d7f74;stroke-width:2;stroke-dasharray:8 5}.map{fill:#ffb347;fill-opacity:.16;stroke:#c97a10;stroke-width:2;stroke-dasharray:3 6}
+.table{fill:#ffd08a;stroke:#c97a10;stroke-width:2}.pane{fill:#cdeefb;fill-opacity:.75;stroke:#2a7fb0;stroke-width:2}.glass{fill:#7fd3ff;stroke:#2a7fb0}.door{fill:#fff;stroke:#222;stroke-width:1.8}
+.hatch{fill:#fff;stroke:#1d7f74;stroke-width:2}.chair{fill:#2b333c;stroke:#fff;stroke-width:1.5}.sight{stroke:#5b4291;stroke-width:1.6;stroke-dasharray:3 5;fill:none}.lead{stroke:#666;stroke-width:1.1;fill:none}</style>
+<rect width="1544" height="1190" fill="#fff"/>
+<text x="96.0" y="42.0" class="t" text-anchor="start">Ponte · 1º andar: quem voa e quem mantém a nave</text>
+<text x="96.0" y="69.0" class="sub" text-anchor="start">Pilotos em volta do mapa. Nas paredes, os consoles grandes. A navegadora e os radares ficam em lados opostos.</text>
+<text x="1504.0" y="42.0" class="n" text-anchor="end">APROVADA · 30/12/2026</text>
+<rect x="96.0" y="128.0" width="1216.0" height="912.0" class="floor"/>
+<rect x="248.0" y="280.0" width="912.0" height="608.0" class="ghost"/>
+<rect x="88.4" y="120.4" width="1231.2" height="7.6" class="wall"/>
+<rect x="88.4" y="1040.0" width="1231.2" height="7.6" class="wall"/>
+<rect x="88.4" y="128.0" width="7.6" height="912.0" class="wall"/>
+<rect x="1312.0" y="128.0" width="7.6" height="912.0" class="wall"/>
+<text x="704.0" y="110.0" class="n" text-anchor="middle">lado direito da nave</text>
+<text x="704.0" y="1072.0" class="n" text-anchor="middle">lado esquerdo da nave</text>
+<g transform="translate(65.0 584.0) rotate(-90)"><text class="b" text-anchor="middle" y="5">FRENTE DA NAVE ▲</text></g>
+<path d="M1122.0,1058.0 v8 h190.0 v-8" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="1217.0" y="1086.0" class="n" text-anchor="middle">5 m</text>
+<rect x="255.6" y="283.8" width="215.5" height="45.6" class="stair"/>
+<polyline points="265.9,329.4 265.9,283.8" class="lead"/>
+<polyline points="276.1,329.4 276.1,283.8" class="lead"/>
+<polyline points="286.4,329.4 286.4,283.8" class="lead"/>
+<polyline points="296.6,329.4 296.6,283.8" class="lead"/>
+<polyline points="306.9,329.4 306.9,283.8" class="lead"/>
+<polyline points="317.2,329.4 317.2,283.8" class="lead"/>
+<polyline points="327.4,329.4 327.4,283.8" class="lead"/>
+<polyline points="337.7,329.4 337.7,283.8" class="lead"/>
+<polyline points="347.9,329.4 347.9,283.8" class="lead"/>
+<polyline points="358.2,329.4 358.2,283.8" class="lead"/>
+<polyline points="368.5,329.4 368.5,283.8" class="lead"/>
+<polyline points="378.7,329.4 378.7,283.8" class="lead"/>
+<polyline points="389.0,329.4 389.0,283.8" class="lead"/>
+<polyline points="399.2,329.4 399.2,283.8" class="lead"/>
+<polyline points="409.5,329.4 409.5,283.8" class="lead"/>
+<polyline points="419.8,329.4 419.8,283.8" class="lead"/>
+<polyline points="430.0,329.4 430.0,283.8" class="lead"/>
+<polyline points="440.3,329.4 440.3,283.8" class="lead"/>
+<polyline points="450.5,329.4 450.5,283.8" class="lead"/>
+<polyline points="460.8,329.4 460.8,283.8" class="lead"/>
+<rect x="471.1" y="283.8" width="49.4" height="45.6" class="ghost"/>
+<path d="M270.8,306.6 H455.9 m-9,-7 l9,7 l-9,7" fill="none" stroke="#5c4900" stroke-width="2.4"/>
+<rect x="936.9" y="838.6" width="215.5" height="45.6" class="stair"/>
+<polyline points="1142.1,884.2 1142.1,838.6" class="lead"/>
+<polyline points="1131.9,884.2 1131.9,838.6" class="lead"/>
+<polyline points="1121.6,884.2 1121.6,838.6" class="lead"/>
+<polyline points="1111.4,884.2 1111.4,838.6" class="lead"/>
+<polyline points="1101.1,884.2 1101.1,838.6" class="lead"/>
+<polyline points="1090.8,884.2 1090.8,838.6" class="lead"/>
+<polyline points="1080.6,884.2 1080.6,838.6" class="lead"/>
+<polyline points="1070.3,884.2 1070.3,838.6" class="lead"/>
+<polyline points="1060.1,884.2 1060.1,838.6" class="lead"/>
+<polyline points="1049.8,884.2 1049.8,838.6" class="lead"/>
+<polyline points="1039.5,884.2 1039.5,838.6" class="lead"/>
+<polyline points="1029.3,884.2 1029.3,838.6" class="lead"/>
+<polyline points="1019.0,884.2 1019.0,838.6" class="lead"/>
+<polyline points="1008.8,884.2 1008.8,838.6" class="lead"/>
+<polyline points="998.5,884.2 998.5,838.6" class="lead"/>
+<polyline points="988.2,884.2 988.2,838.6" class="lead"/>
+<polyline points="978.0,884.2 978.0,838.6" class="lead"/>
+<polyline points="967.7,884.2 967.7,838.6" class="lead"/>
+<polyline points="957.5,884.2 957.5,838.6" class="lead"/>
+<polyline points="947.2,884.2 947.2,838.6" class="lead"/>
+<rect x="887.5" y="838.6" width="49.4" height="45.6" class="ghost"/>
+<path d="M1137.2,861.4 H952.1 m9,-7 l-9,7 l9,7" fill="none" stroke="#5c4900" stroke-width="2.4"/>
+<rect x="979.5" y="546.0" width="180.5" height="76.0" class="stair"/>
+<polyline points="1150.5,622.0 1150.5,546.0" class="lead"/>
+<polyline points="1141.0,622.0 1141.0,546.0" class="lead"/>
+<polyline points="1131.5,622.0 1131.5,546.0" class="lead"/>
+<polyline points="1122.0,622.0 1122.0,546.0" class="lead"/>
+<polyline points="1112.5,622.0 1112.5,546.0" class="lead"/>
+<polyline points="1103.0,622.0 1103.0,546.0" class="lead"/>
+<polyline points="1093.5,622.0 1093.5,546.0" class="lead"/>
+<polyline points="1084.0,622.0 1084.0,546.0" class="lead"/>
+<polyline points="1074.5,622.0 1074.5,546.0" class="lead"/>
+<polyline points="1065.0,622.0 1065.0,546.0" class="lead"/>
+<polyline points="1055.5,622.0 1055.5,546.0" class="lead"/>
+<polyline points="1046.0,622.0 1046.0,546.0" class="lead"/>
+<polyline points="1036.5,622.0 1036.5,546.0" class="lead"/>
+<polyline points="1027.0,622.0 1027.0,546.0" class="lead"/>
+<polyline points="1017.5,622.0 1017.5,546.0" class="lead"/>
+<polyline points="1008.0,622.0 1008.0,546.0" class="lead"/>
+<polyline points="998.5,622.0 998.5,546.0" class="lead"/>
+<polyline points="989.0,622.0 989.0,546.0" class="lead"/>
+<path d="M1146.7,584.0 H992.8 m9,-7 l-9,7 l9,7" fill="none" stroke="#5c4900" stroke-width="2.4"/>
+<polyline points="878.8,614.4 878.8,553.6" class="track"/>
+<polyline points="514.0,521.3 514.0,460.5" class="track"/>
+<polyline points="514.0,707.5 514.0,646.7" class="track"/>
+<polyline points="593.8,196.4 814.2,196.4" class="track"/>
+<polyline points="593.8,971.6 814.2,971.6" class="track"/>
+<polyline points="1144.8,196.4 1194.6,196.4 1243.6,245.4 1243.6,295.2" class="track"/>
+<polyline points="183.4,971.6 449.4,971.6" class="track"/>
+<polyline points="1232.2,766.4 1232.2,348.4" class="track"/>
+<polyline points="175.8,724.6 175.8,443.4" class="track"/>
+<polyline points="654.6,371.2 753.4,371.2" class="track"/>
+<circle cx="704.0" cy="584.0" r="114.0" class="map"/>
+<circle cx="704.0" cy="584.0" r="45.6" class="table"/>
+<text x="704.0" y="585.2" class="b" text-anchor="middle">MESA DO</text>
+<text x="704.0" y="603.4" class="b" text-anchor="middle">MAPA</text>
+<text x="704.0" y="513.0" class="n" text-anchor="middle">o mapa sobe pelo vão</text>
+<text x="704.0" y="672.6" class="n" text-anchor="middle">esfera de 6 m</text>
+<rect x="827.5" y="538.4" width="30.4" height="91.2" class="fly"/>
+<g transform="translate(878.8 584.0) rotate(180)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<rect x="534.9" y="445.3" width="30.4" height="91.2" class="fly"/>
+<g transform="translate(514.0 490.9) rotate(0)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<rect x="534.9" y="631.5" width="30.4" height="91.2" class="fly"/>
+<g transform="translate(514.0 677.1) rotate(0)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="897.8" y="625.1" class="b" text-anchor="start">PILOTO</text>
+<text x="897.8" y="642.2" class="n" text-anchor="start">principal</text>
+<text x="498.8" y="429.4" class="b" text-anchor="middle">piloto auxiliar</text>
+<text x="498.8" y="761.9" class="b" text-anchor="middle">piloto auxiliar</text>
+<rect x="639.4" y="392.1" width="129.2" height="30.4" class="know"/>
+<g transform="translate(704.0 371.2) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="780.0" y="399.0" class="b" text-anchor="start">LOGÍSTICA</text>
+<text x="780.0" y="416.1" class="n" text-anchor="start">munição, peças, combustível</text>
+<rect x="574.8" y="135.6" width="258.4" height="34.2" class="motor"/>
+<text x="704.0" y="157.7" class="b" text-anchor="middle">MOTOR DA TORRETA DIREITA</text>
+<g transform="translate(704.0 196.4) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<rect x="574.8" y="998.2" width="258.4" height="34.2" class="motor"/>
+<text x="704.0" y="1020.3" class="b" text-anchor="middle">MOTOR DA TORRETA ESQUERDA</text>
+<g transform="translate(704.0 971.6) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<rect x="164.4" y="998.2" width="304.0" height="34.2" class="know"/>
+<text x="316.4" y="1020.3" class="b" text-anchor="middle">COMANDANTE DOS RADARES</text>
+<g transform="translate(316.4 971.6) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<polygon points="1129.6,169.8 1205.6,169.8 1270.2,234.4 1270.2,310.4 1304.4,310.4 1304.4,220.2 1219.8,135.6 1129.6,135.6" class="know"/>
+<g transform="translate(1219.1 220.9) rotate(-45)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(1250.1 189.9) rotate(45)"><text class="b" text-anchor="middle" y="5">NAVEGADORA</text></g>
+<text x="981.4" y="159.6" class="n" text-anchor="middle">parede livre, 7,8 m</text>
+<rect x="1258.8" y="329.4" width="45.6" height="456.0" class="eng"/>
+<g transform="translate(1281.6 557.4) rotate(-90)"><text class="b" text-anchor="middle" y="5">ENGENHARIA GERAL</text></g>
+<g transform="translate(1232.2 557.4) rotate(0)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="1232.2" y="807.5" class="n" text-anchor="middle">12 m, o maior</text>
+<rect x="103.6" y="424.4" width="34.2" height="319.2" class="eng"/>
+<g transform="translate(120.7 584.0) rotate(-90)"><text class="b" text-anchor="middle" y="5">CASCO E AVARIAS</text></g>
+<g transform="translate(175.8 584.0) rotate(180)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<rect x="894.0" y="994.4" width="304.0" height="38.0" class="kit"/>
+<text x="1046.0" y="1018.4" class="b" text-anchor="middle">trajes, oxigênio e emergência</text>
+<rect x="164.4" y="135.6" width="296.4" height="38.0" class="kit"/>
+<text x="312.6" y="159.6" class="b" text-anchor="middle">trajes, oxigênio e emergência</text>
+<rect x="88.4" y="895.6" width="7.6" height="53.2" class="door"/>
+<text x="107.4" y="927.2" class="n" text-anchor="start">porta para a sala da engenharia, sugestão</text>
+<text x="255.6" y="879.7" class="n" text-anchor="start">borda dos andares de cima</text>
+<text x="377.2" y="264.1" class="n" text-anchor="middle">escada ao 2º andar</text>
+<text x="1030.8" y="913.9" class="n" text-anchor="middle">escada ao 2º andar</text>
+<text x="1068.8" y="535.8" class="b" text-anchor="middle">ESCADA DO CAPITÃO</text>
+<text x="1326.0" y="159.2" class="n" text-anchor="start">a sala do capitão</text>
+<text x="1326.0" y="177.2" class="n" text-anchor="start">fica um andar</text>
+<text x="1326.0" y="195.2" class="n" text-anchor="start">acima</text>
+<rect x="96.0" y="1142.0" width="26" height="17" class="fly"/>
+<text x="130.0" y="1156.0" class="n" text-anchor="start">pilotos</text>
+<rect x="207.0" y="1142.0" width="26" height="17" class="motor"/>
+<text x="241.0" y="1156.0" class="n" text-anchor="start">motor da torreta</text>
+<rect x="381.0" y="1142.0" width="26" height="17" class="know"/>
+<text x="415.0" y="1156.0" class="n" text-anchor="start">informação e logística</text>
+<rect x="597.0" y="1142.0" width="26" height="17" class="eng"/>
+<text x="631.0" y="1156.0" class="n" text-anchor="start">engenharia e casco</text>
+<rect x="785.0" y="1142.0" width="26" height="17" class="kit"/>
+<text x="819.0" y="1156.0" class="n" text-anchor="start">emergência</text>
+<rect x="917.0" y="1142.0" width="26" height="17" class="map"/>
+<text x="951.0" y="1156.0" class="n" text-anchor="start">mapa</text>
+<rect x="1007.0" y="1142.0" width="26" height="17" class="stair"/>
+<text x="1041.0" y="1156.0" class="n" text-anchor="start">escada</text>
+<path d="M1111.0,1150.0 h26" class="rail"/><path d="M1111.0,1150.0 h26" class="rail2"/>
+<text x="1145.0" y="1156.0" class="n" text-anchor="start">trilho da cadeira</text>
+<g transform="translate(1305.0 1150.0)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="1326.0" y="1156.0" class="n" text-anchor="start">assento</text>
+</svg>

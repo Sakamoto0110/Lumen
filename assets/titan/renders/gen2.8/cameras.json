@@ -1,0 +1,389 @@
+{
+ "note": "Weapon cameras: fov_deg is the vertical field of view. Local +Y is where each looks and +Z its up in Blender, glTF -Z forward and +Y up once exported. Positions in the parent node's frame, metres.",
+ "cameras": [
+  {
+   "id": "top_gun_camera_left",
+   "node": "Top_Gun_Camera_Left",
+   "station": "top_gun",
+   "parent_node": "Top_Gun_Cradle",
+   "fov_deg": 25.0,
+   "visible_when": "extended",
+   "inherits": "the mount (extend and traverse) and the cradle (elevation); closed, it lies in the channel under the skin and sees nothing",
+   "local_position": [
+    -320,
+    -120,
+    50
+   ],
+   "local_look": [
+    -0.9976,
+    -0.0698,
+    0.0
+   ],
+   "local_up": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "top_gun_camera_right",
+   "node": "Top_Gun_Camera_Right",
+   "station": "top_gun",
+   "parent_node": "Top_Gun_Cradle",
+   "fov_deg": 25.0,
+   "visible_when": "extended",
+   "inherits": "the mount (extend and traverse) and the cradle (elevation); closed, it lies in the channel under the skin and sees nothing",
+   "local_position": [
+    -320,
+    120,
+    50
+   ],
+   "local_look": [
+    -0.9976,
+    0.0698,
+    0.0
+   ],
+   "local_up": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "rear_gun_camera_left",
+   "node": "Rear_Gun_Camera_Left",
+   "station": "rear_gun",
+   "parent_node": "Rear_Gun_Cradle",
+   "fov_deg": 25.0,
+   "visible_when": "extended",
+   "inherits": "the mount (extend and traverse) and the cradle (elevation); closed, it lies in the channel under the skin and sees nothing",
+   "local_position": [
+    -320,
+    -120,
+    50
+   ],
+   "local_look": [
+    -0.9976,
+    -0.0698,
+    0.0
+   ],
+   "local_up": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "rear_gun_camera_right",
+   "node": "Rear_Gun_Camera_Right",
+   "station": "rear_gun",
+   "parent_node": "Rear_Gun_Cradle",
+   "fov_deg": 25.0,
+   "visible_when": "extended",
+   "inherits": "the mount (extend and traverse) and the cradle (elevation); closed, it lies in the channel under the skin and sees nothing",
+   "local_position": [
+    -320,
+    120,
+    50
+   ],
+   "local_look": [
+    -0.9976,
+    0.0698,
+    0.0
+   ],
+   "local_up": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "front_gun_r_camera_top",
+   "node": "Front_Gun_R_Camera_Top",
+   "station": "front_gun_r",
+   "parent_node": "Front_Gun_R_Cameras",
+   "fov_deg": 25.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the casemate has no traverse or elevation joint in the model. Once it has, they follow the gun",
+   "local_position": [
+    -62.7,
+    95.2,
+    32.0
+   ],
+   "local_look": [
+    -0.5708,
+    0.8211,
+    0.0
+   ],
+   "local_up": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "front_gun_r_camera_bottom",
+   "node": "Front_Gun_R_Camera_Bottom",
+   "station": "front_gun_r",
+   "parent_node": "Front_Gun_R_Cameras",
+   "fov_deg": 25.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the casemate has no traverse or elevation joint in the model. Once it has, they follow the gun",
+   "local_position": [
+    -62.7,
+    95.2,
+    -32.0
+   ],
+   "local_look": [
+    -0.976,
+    -0.1541,
+    -0.1541
+   ],
+   "local_up": [
+    -0.1522,
+    -0.024,
+    0.9881
+   ]
+  },
+  {
+   "id": "front_gun_l_camera_top",
+   "node": "Front_Gun_L_Camera_Top",
+   "station": "front_gun_l",
+   "parent_node": "Front_Gun_L_Cameras",
+   "fov_deg": 25.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the casemate has no traverse or elevation joint in the model. Once it has, they follow the gun",
+   "local_position": [
+    -62.7,
+    -95.2,
+    32.0
+   ],
+   "local_look": [
+    -0.5708,
+    -0.8211,
+    0.0
+   ],
+   "local_up": [
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "id": "front_gun_l_camera_bottom",
+   "node": "Front_Gun_L_Camera_Bottom",
+   "station": "front_gun_l",
+   "parent_node": "Front_Gun_L_Cameras",
+   "fov_deg": 25.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the casemate has no traverse or elevation joint in the model. Once it has, they follow the gun",
+   "local_position": [
+    -62.7,
+    -95.2,
+    -32.0
+   ],
+   "local_look": [
+    -0.976,
+    0.1541,
+    -0.1541
+   ],
+   "local_up": [
+    -0.1522,
+    0.024,
+    0.9881
+   ]
+  },
+  {
+   "id": "main_turret_r_camera_front",
+   "node": "Main_Turret_R_Camera_Front",
+   "station": "main_turret_r",
+   "parent_node": "Main_Turret_R_Cameras",
+   "fov_deg": 40.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the turret has no traverse joint in the model. Once it has one, the cameras follow the turntable",
+   "local_position": [
+    -178,
+    0,
+    120
+   ],
+   "local_look": [
+    -0.9428,
+    -0.0471,
+    0.33
+   ],
+   "local_up": [
+    0.3296,
+    0.0165,
+    0.944
+   ]
+  },
+  {
+   "id": "main_turret_r_camera_top",
+   "node": "Main_Turret_R_Camera_Top",
+   "station": "main_turret_r",
+   "parent_node": "Main_Turret_R_Cameras",
+   "fov_deg": 40.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the turret has no traverse joint in the model. Once it has one, the cameras follow the turntable",
+   "local_position": [
+    0,
+    0,
+    178
+   ],
+   "local_look": [
+    -0.5524,
+    0.8336,
+    0.0
+   ],
+   "local_up": [
+    -0.8336,
+    -0.5524,
+    0.0
+   ]
+  },
+  {
+   "id": "main_turret_r_camera_back",
+   "node": "Main_Turret_R_Camera_Back",
+   "station": "main_turret_r",
+   "parent_node": "Main_Turret_R_Cameras",
+   "fov_deg": 40.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the turret has no traverse joint in the model. Once it has one, the cameras follow the turntable",
+   "local_position": [
+    178,
+    0,
+    120
+   ],
+   "local_look": [
+    0.9428,
+    -0.0471,
+    0.33
+   ],
+   "local_up": [
+    -0.3296,
+    0.0165,
+    0.944
+   ]
+  },
+  {
+   "id": "main_turret_r_camera_bottom",
+   "node": "Main_Turret_R_Camera_Bottom",
+   "station": "main_turret_r",
+   "parent_node": "Main_Turret_R_Cameras",
+   "fov_deg": 40.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the turret has no traverse joint in the model. Once it has one, the cameras follow the turntable",
+   "local_position": [
+    0,
+    0,
+    -178
+   ],
+   "local_look": [
+    -0.4607,
+    0.8498,
+    -0.256
+   ],
+   "local_up": [
+    0.8875,
+    0.4412,
+    -0.1329
+   ]
+  },
+  {
+   "id": "main_turret_l_camera_front",
+   "node": "Main_Turret_L_Camera_Front",
+   "station": "main_turret_l",
+   "parent_node": "Main_Turret_L_Cameras",
+   "fov_deg": 40.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the turret has no traverse joint in the model. Once it has one, the cameras follow the turntable",
+   "local_position": [
+    -178,
+    0,
+    120
+   ],
+   "local_look": [
+    -0.9428,
+    0.0471,
+    0.33
+   ],
+   "local_up": [
+    0.3296,
+    -0.0165,
+    0.944
+   ]
+  },
+  {
+   "id": "main_turret_l_camera_top",
+   "node": "Main_Turret_L_Camera_Top",
+   "station": "main_turret_l",
+   "parent_node": "Main_Turret_L_Cameras",
+   "fov_deg": 40.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the turret has no traverse joint in the model. Once it has one, the cameras follow the turntable",
+   "local_position": [
+    0,
+    0,
+    178
+   ],
+   "local_look": [
+    -0.5524,
+    -0.8336,
+    0.0
+   ],
+   "local_up": [
+    -0.8336,
+    0.5524,
+    0.0
+   ]
+  },
+  {
+   "id": "main_turret_l_camera_back",
+   "node": "Main_Turret_L_Camera_Back",
+   "station": "main_turret_l",
+   "parent_node": "Main_Turret_L_Cameras",
+   "fov_deg": 40.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the turret has no traverse joint in the model. Once it has one, the cameras follow the turntable",
+   "local_position": [
+    178,
+    0,
+    120
+   ],
+   "local_look": [
+    0.9428,
+    0.0471,
+    0.33
+   ],
+   "local_up": [
+    -0.3296,
+    -0.0165,
+    0.944
+   ]
+  },
+  {
+   "id": "main_turret_l_camera_bottom",
+   "node": "Main_Turret_L_Camera_Bottom",
+   "station": "main_turret_l",
+   "parent_node": "Main_Turret_L_Cameras",
+   "fov_deg": 40.0,
+   "visible_when": "always",
+   "inherits": "nothing moves yet: the turret has no traverse joint in the model. Once it has one, the cameras follow the turntable",
+   "local_position": [
+    0,
+    0,
+    -178
+   ],
+   "local_look": [
+    -0.4607,
+    -0.8498,
+    -0.256
+   ],
+   "local_up": [
+    0.8875,
+    -0.4412,
+    -0.1329
+   ]
+  }
+ ]
+}

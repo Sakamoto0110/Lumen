@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1920" width="1500" height="1920" font-family="Segoe UI, Arial, sans-serif">
+<title>Standard docking coupler</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+<pattern id="armor" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(45)"><rect width="7" height="7" fill="#c3c9cf"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e979f" stroke-width="1.6"/></pattern>
+<style>text{fill:#222}.h{font-size:17px;font-weight:600;fill:#333}.lbl{font-size:13px;font-weight:600;fill:#444}.note{font-size:11.5px;fill:#555}.deck{font-size:12.5px;font-weight:600;fill:#666}
+.wep{fill:#eab3b3;stroke:#a33}.bay{fill:#dcdcdc;stroke:#888}.cargo{fill:#e6d8c6;stroke:#9a7d55}.hab{fill:#b7d2f2;stroke:#2f5f9e}.core{fill:#e8f0fb;stroke:#2f5f9e}.arm{fill:#d9a3b4;stroke:#7a2340}.eroom{fill:#e6f59a;stroke:#6f8a12}.shop{fill:#f0c9a8;stroke:#a35a24}.ammo{fill:#f5d29c;stroke:#b0701a}.hot{fill:#d2b0e0;stroke:#6a3a80}
+.buf{fill:#aee2d9;stroke:#2a8577}.sen{fill:#fff1a8;stroke:#9a8400}.wshop{fill:#bccbe0;stroke:#3f5878}.eng{fill:#d3e6b5;stroke:#5b7f2a}.spare{fill:#fff;stroke:#777;stroke-dasharray:6 3}.shield{fill:#e0a93c;stroke:#8a6414;stroke-width:1}.commons{fill:#ffd98a;stroke:#d98a00;stroke-width:2}.slot{stroke-width:2.6}
+.hull{fill:#f6f6f6;stroke:#333;stroke-width:4;stroke-linejoin:round}.line{fill:none;stroke:#333;stroke-width:4;stroke-linejoin:round}.armor{fill:url(#armor);stroke:#777;stroke-width:.8}.grid{stroke:#c4c4c4;stroke-width:1;fill:none}
+.cit{fill:none;stroke:#c0392b;stroke-width:2.6;stroke-dasharray:11 5}.ghost{fill:none;stroke:#888;stroke-dasharray:3 3}.path{fill:#e8f0fb;stroke:#2f5f9e;stroke-width:1}.dock{fill:#cfcaff;stroke:#4a3fb5}.ring{fill:#0d9488;fill-opacity:.28;stroke:#0b6b62;stroke-width:2.4}.port{fill:#4a3fb5;stroke:#fff;stroke-width:1.5}.gun{fill:#5a1414}.icp{fill:#fff;stroke:#b3261e;stroke-width:2.6}.pdc{fill:#555}.thr{fill:#48c7ea;stroke:#14788f}
+.rA{fill:none;stroke:#555;stroke-width:2;stroke-dasharray:8 4}.feed{fill:none;stroke:#8a5a1a;stroke-width:1.8;stroke-dasharray:2 3}.pw{fill:none;stroke:#5b7f2a;stroke-width:2.4}.rm{fill:none;stroke:#1f6fb0;stroke-width:2.4}.noz{fill:#6a3a80}.exit{fill:none;stroke:#222;stroke-width:1.4;stroke-dasharray:5 3}.rad{stroke:#2a8577;stroke-width:2}</style></defs>
+<rect width="1500" height="1920" fill="#fff"/>
+<text x="20.0" y="32.0" font-size="17.0" text-anchor="start" class="h">Standard docking coupler: the same on every ship and station</text>
+<text x="20.0" y="52.0" font-size="12.0" text-anchor="start" class="note">APPROVED by the owner on 2026-12-18, with generation 2.2. To scale, from assets/titan/source/coupler.py. The sizes are placeholders.</text>
+<text x="330.0" y="90.0" font-size="13.0" text-anchor="middle" class="lbl">From outside</text>
+<polygon points="492.0,357.1 397.1,452.0 262.9,452.0 168.0,357.1 168.0,222.9 262.9,128.0 397.1,128.0 492.0,222.9" fill="#64748b" stroke="#222" stroke-width="1" />
+<polygon points="473.8,349.6 389.6,433.8 270.4,433.8 186.2,349.6 186.2,230.4 270.4,146.2 389.6,146.2 473.8,230.4" fill="#111" stroke="#222" stroke-width="1" />
+<polygon points="465.7,346.2 386.2,425.7 273.8,425.7 194.3,346.2 194.3,233.8 273.8,154.3 386.2,154.3 465.7,233.8" fill="#64748b" stroke="#222" stroke-width="1" />
+<polygon points="459.6,343.7 383.7,419.6 276.3,419.6 200.4,343.7 200.4,236.3 276.3,160.4 383.7,160.4 459.6,236.3" fill="#2b3340" stroke="#222" stroke-width="1" />
+<polygon points="435.3,333.6 373.6,395.3 286.4,395.3 224.7,333.6 224.7,246.4 286.4,184.7 373.6,184.7 435.3,246.4" fill="#0d9488" stroke="#222" stroke-width="1" />
+<polygon points="415.1,325.2 365.2,375.1 294.8,375.1 244.9,325.2 244.9,254.8 294.8,204.9 365.2,205.0 415.1,254.8" fill="#111" stroke="#222" stroke-width="1" />
+<polygon points="405.6,321.3 361.3,365.6 298.7,365.6 254.4,321.3 254.4,258.7 298.7,214.4 361.3,214.4 405.6,258.7" fill="#0d9488" stroke="#222" stroke-width="1" />
+<polygon points="397.5,318.0 358.0,357.5 302.0,357.5 262.5,318.0 262.5,262.0 302.0,222.5 358.0,222.5 397.5,262.0" fill="#eef2f6" stroke="#222" stroke-width="1" />
+<rect x="477.8" y="273.8" width="4.7" height="32.4" fill="#cbd5e1" stroke="#222" stroke-width=".7" transform="rotate(0 330 290)"/>
+<rect x="477.8" y="273.8" width="4.7" height="32.4" fill="#cbd5e1" stroke="#222" stroke-width=".7" transform="rotate(45 330 290)"/>
+<rect x="477.8" y="273.8" width="4.7" height="32.4" fill="#cbd5e1" stroke="#222" stroke-width=".7" transform="rotate(90 330 290)"/>
+<rect x="477.8" y="273.8" width="4.7" height="32.4" fill="#cbd5e1" stroke="#222" stroke-width=".7" transform="rotate(135 330 290)"/>
+<rect x="477.8" y="273.8" width="4.7" height="32.4" fill="#cbd5e1" stroke="#222" stroke-width=".7" transform="rotate(180 330 290)"/>
+<rect x="477.8" y="273.8" width="4.7" height="32.4" fill="#cbd5e1" stroke="#222" stroke-width=".7" transform="rotate(225 330 290)"/>
+<rect x="477.8" y="273.8" width="4.7" height="32.4" fill="#cbd5e1" stroke="#222" stroke-width=".7" transform="rotate(270 330 290)"/>
+<rect x="477.8" y="273.8" width="4.7" height="32.4" fill="#cbd5e1" stroke="#222" stroke-width=".7" transform="rotate(315 330 290)"/>
+<text x="330.0" y="287.0" font-size="13.0" text-anchor="middle" >pressurized</text>
+<text x="330.0" y="304.0" font-size="13.0" text-anchor="middle" >passage</text>
+<line x1="485.2" y1="236.0" x2="552" y2="186" stroke="#555"/>
+<text x="560.0" y="190.0" font-size="13.0" text-anchor="start" font-weight="600">Outer ring: for stations and ports</text>
+<text x="560.0" y="208.0" font-size="12.0" text-anchor="start" class="note">24 m across, with a 19.2 m opening</text>
+<line x1="424.5" y1="303.5" x2="552" y2="286" stroke="#555"/>
+<text x="560.0" y="290.0" font-size="13.0" text-anchor="start" font-weight="600">Inner ring: slides out, for other ships</text>
+<text x="560.0" y="308.0" font-size="12.0" text-anchor="start" class="note">15.6 m across, with a 10 m passage</text>
+<line x1="469.1" y1="345.4" x2="552" y2="386" stroke="#555"/>
+<text x="560.0" y="390.0" font-size="13.0" text-anchor="start" font-weight="600">Black: seals</text>
+<text x="560.0" y="408.0" font-size="12.0" text-anchor="start" class="note">each ring has its own</text>
+<text x="930.0" y="160.0" font-size="12.5" text-anchor="start" >• Nothing is outside the ship until it docks: an armored hatch covers the port.</text>
+<text x="930.0" y="186.0" font-size="12.5" text-anchor="start" >• Both rings are octagons on one axis and share one airlock, which does not move.</text>
+<text x="930.0" y="212.0" font-size="12.5" text-anchor="start" >• First the hatch slides open, then the whole coupler slides out 17.2 m.</text>
+<text x="930.0" y="238.0" font-size="12.5" text-anchor="start" >• For a station that is all: it touches only the outer ring.</text>
+<text x="930.0" y="264.0" font-size="12.5" text-anchor="start" >• For another ship, the inner ring then slides out 24 m more.</text>
+<text x="930.0" y="290.0" font-size="12.5" text-anchor="start" >• Three tunnel stages keep the passage whole, 4.9 m or more inside each other.</text>
+<text x="930.0" y="316.0" font-size="12.5" text-anchor="start" >• Smallest gap between parts that move: 0.4 m.</text>
+<text x="20.0" y="492.2" font-size="14.0" text-anchor="start" class="lbl">1. Hidden: in flight and in combat</text>
+<rect x="128.8" y="506.2" width="587.0" height="52.2" class="armor" />
+<line x1="790.0" y1="570.0" x2="790.0" y2="506.2" stroke="#333" stroke-width="4"/>
+<rect x="720.4" y="561.9" width="66.1" height="152.9" class="shield" />
+<polygon points="268.0,570.0 268.0,558.4 715.8,558.4 715.8,570.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,657.0 268.0,652.4 653.1,652.4 653.1,657.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,657.0 268.0,558.4 128.8,558.4 128.8,657.0 142.7,657.0 142.7,572.3 254.1,572.3 254.1,657.0" fill="#a9b6c6" stroke="#222" stroke-width=".7"/>
+<polygon points="602.1,603.6 602.1,575.8 699.5,575.8 706.5,582.8 706.5,600.2 703.0,603.6" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="706.5,598.4 706.5,591.5 710.0,591.5 710.0,598.4" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="602.1,589.7 602.1,575.8 281.9,575.8 281.9,647.7 653.1,647.7 653.1,643.1 295.8,643.1 295.8,589.7" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="658.9,657.0 658.9,624.5 694.9,624.5 700.7,630.3 700.7,657.0" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="700.7,650.0 700.7,641.9 704.2,641.9 704.2,650.0" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="317.9,638.4 317.9,632.6 658.9,632.6 658.9,638.4" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<rect x="128.8" y="871.6" width="587.0" height="52.2" class="armor" />
+<line x1="790.0" y1="860.0" x2="790.0" y2="923.8" stroke="#333" stroke-width="4"/>
+<rect x="720.4" y="715.2" width="66.1" height="152.9" class="shield" />
+<polygon points="268.0,860.0 268.0,871.6 715.8,871.6 715.8,860.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,773.0 268.0,777.6 653.1,777.6 653.1,773.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,773.0 268.0,871.6 128.8,871.6 128.8,773.0 142.7,773.0 142.7,857.7 254.1,857.7 254.1,773.0" fill="#a9b6c6" stroke="#222" stroke-width=".7"/>
+<polygon points="602.1,826.4 602.1,854.2 699.5,854.2 706.5,847.2 706.5,829.8 703.0,826.4" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="706.5,831.6 706.5,838.5 710.0,838.5 710.0,831.6" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="602.1,840.3 602.1,854.2 281.9,854.2 281.9,782.3 653.1,782.3 653.1,786.9 295.8,786.9 295.8,840.3" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="658.9,773.0 658.9,805.5 694.9,805.5 700.7,799.7 700.7,773.0" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="700.7,780.0 700.7,788.1 704.2,788.1 704.2,780.0" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="317.9,791.6 317.9,797.4 658.9,797.4 658.9,791.6" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="256.4,772.4 256.4,657.6 264.5,657.6 264.5,772.4" fill="#334155" stroke="#222" stroke-width=".7"/>
+<polygon points="132.3,772.4 132.3,657.6 140.4,657.6 140.4,772.4" fill="#334155" stroke="#222" stroke-width=".7"/>
+<rect x="68.8" y="506.2" width="60.0" height="417.6" class="dock" />
+<text x="98.8" y="719.0" font-size="12.0" text-anchor="middle" font-weight="600" transform="rotate(-90 98.8 719.0)">DOCK HALL</text>
+<text x="198.4" y="720.0" font-size="14.0" text-anchor="middle" font-weight="600">AIRLOCK</text>
+<text x="465.2" y="720.0" font-size="12.5" text-anchor="middle" class="note">passage</text>
+<text x="813.2" y="711.0" font-size="13.0" text-anchor="start" font-weight="600">armored hatch, 5.7 m thick,</text>
+<text x="813.2" y="729.0" font-size="12.0" text-anchor="start" class="note">level with the hull: nothing sticks out</text>
+<text x="20.0" y="962.2" font-size="14.0" text-anchor="start" class="lbl">2. Station or port: the coupler comes out</text>
+<rect x="128.8" y="976.2" width="587.0" height="52.2" class="armor" />
+<line x1="790.0" y1="1040.0" x2="790.0" y2="976.2" stroke="#333" stroke-width="4"/>
+<rect x="720.4" y="976.2" width="66.1" height="57.8" class="shield" />
+<polygon points="268.0,1040.0 268.0,1028.4 715.8,1028.4 715.8,1040.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,1127.0 268.0,1122.4 653.1,1122.4 653.1,1127.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,1127.0 268.0,1028.4 128.8,1028.4 128.8,1127.0 142.7,1127.0 142.7,1042.3 254.1,1042.3 254.1,1127.0" fill="#a9b6c6" stroke="#222" stroke-width=".7"/>
+<polygon points="801.6,1073.6 801.6,1045.8 899.0,1045.8 906.0,1052.8 906.0,1070.2 902.5,1073.6" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="906.0,1068.4 906.0,1061.5 909.5,1061.5 909.5,1068.4" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="801.6,1059.7 801.6,1045.8 481.4,1045.8 481.4,1117.7 852.6,1117.7 852.6,1113.1 495.4,1113.1 495.4,1059.7" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="858.4,1127.0 858.4,1094.5 894.4,1094.5 900.2,1100.3 900.2,1127.0" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="900.2,1120.0 900.2,1111.9 903.7,1111.9 903.7,1120.0" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="517.4,1108.4 517.4,1102.6 858.4,1102.6 858.4,1108.4" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<rect x="128.8" y="1341.6" width="587.0" height="52.2" class="armor" />
+<line x1="790.0" y1="1330.0" x2="790.0" y2="1393.8" stroke="#333" stroke-width="4"/>
+<rect x="720.4" y="1336.0" width="66.1" height="57.8" class="shield" />
+<polygon points="268.0,1330.0 268.0,1341.6 715.8,1341.6 715.8,1330.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,1243.0 268.0,1247.6 653.1,1247.6 653.1,1243.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,1243.0 268.0,1341.6 128.8,1341.6 128.8,1243.0 142.7,1243.0 142.7,1327.7 254.1,1327.7 254.1,1243.0" fill="#a9b6c6" stroke="#222" stroke-width=".7"/>
+<polygon points="801.6,1296.4 801.6,1324.2 899.0,1324.2 906.0,1317.2 906.0,1299.8 902.5,1296.4" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="906.0,1301.6 906.0,1308.5 909.5,1308.5 909.5,1301.6" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="801.6,1310.3 801.6,1324.2 481.4,1324.2 481.4,1252.3 852.6,1252.3 852.6,1256.9 495.4,1256.9 495.4,1310.3" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="858.4,1243.0 858.4,1275.5 894.4,1275.5 900.2,1269.7 900.2,1243.0" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="900.2,1250.0 900.2,1258.1 903.7,1258.1 903.7,1250.0" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="517.4,1261.6 517.4,1267.4 858.4,1267.4 858.4,1261.6" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="256.4,1242.4 256.4,1127.6 264.5,1127.6 264.5,1242.4" fill="#334155" stroke="#222" stroke-width=".7"/>
+<polygon points="132.3,1242.4 132.3,1127.6 140.4,1127.6 140.4,1242.4" fill="#334155" stroke="#222" stroke-width=".7"/>
+<rect x="68.8" y="976.2" width="60.0" height="417.6" class="dock" />
+<text x="98.8" y="1189.0" font-size="12.0" text-anchor="middle" font-weight="600" transform="rotate(-90 98.8 1189.0)">DOCK HALL</text>
+<text x="198.4" y="1190.0" font-size="14.0" text-anchor="middle" font-weight="600">AIRLOCK</text>
+<text x="465.2" y="1190.0" font-size="12.5" text-anchor="middle" class="note">passage</text>
+<rect x="909.5" y="1011.0" width="570.5" height="348.0" fill="#fafafa" stroke="#555" stroke-width="1.5" stroke-dasharray="7 4"/>
+<text x="1194.7" y="1190.0" font-size="14.0" text-anchor="middle" font-weight="600">STATION OR PORT</text>
+<line x1="790.0" y1="1377.6" x2="906.0" y2="1377.6" stroke="#555" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="848.0" y="1393.6" font-size="12.0" text-anchor="middle" >10 m</text>
+<text x="807.4" y="994.8" font-size="12.0" text-anchor="start" class="note">each half of the hatch slides 13 m into the hull</text>
+<text x="20.0" y="1432.2" font-size="14.0" text-anchor="start" class="lbl">3. Another ship: the inner ring comes out too</text>
+<rect x="128.8" y="1446.2" width="587.0" height="52.2" class="armor" />
+<line x1="790.0" y1="1510.0" x2="790.0" y2="1446.2" stroke="#333" stroke-width="4"/>
+<rect x="720.4" y="1446.2" width="66.1" height="57.8" class="shield" />
+<polygon points="268.0,1510.0 268.0,1498.4 715.8,1498.4 715.8,1510.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,1597.0 268.0,1592.4 653.1,1592.4 653.1,1597.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,1597.0 268.0,1498.4 128.8,1498.4 128.8,1597.0 142.7,1597.0 142.7,1512.3 254.1,1512.3 254.1,1597.0" fill="#a9b6c6" stroke="#222" stroke-width=".7"/>
+<polygon points="801.6,1543.6 801.6,1515.8 899.0,1515.8 906.0,1522.8 906.0,1540.2 902.5,1543.6" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="906.0,1538.4 906.0,1531.5 909.5,1531.5 909.5,1538.4" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="801.6,1529.7 801.6,1515.8 481.4,1515.8 481.4,1587.7 852.6,1587.7 852.6,1583.1 495.4,1583.1 495.4,1529.7" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="1136.8,1597.0 1136.8,1564.5 1172.8,1564.5 1178.6,1570.3 1178.6,1597.0" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="1178.6,1590.0 1178.6,1581.9 1182.1,1581.9 1182.1,1590.0" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="795.8,1578.4 795.8,1572.6 1136.8,1572.6 1136.8,1578.4" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<rect x="128.8" y="1811.6" width="587.0" height="52.2" class="armor" />
+<line x1="790.0" y1="1800.0" x2="790.0" y2="1863.8" stroke="#333" stroke-width="4"/>
+<rect x="720.4" y="1806.0" width="66.1" height="57.8" class="shield" />
+<polygon points="268.0,1800.0 268.0,1811.6 715.8,1811.6 715.8,1800.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,1713.0 268.0,1717.6 653.1,1717.6 653.1,1713.0" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="268.0,1713.0 268.0,1811.6 128.8,1811.6 128.8,1713.0 142.7,1713.0 142.7,1797.7 254.1,1797.7 254.1,1713.0" fill="#a9b6c6" stroke="#222" stroke-width=".7"/>
+<polygon points="801.6,1766.4 801.6,1794.2 899.0,1794.2 906.0,1787.2 906.0,1769.8 902.5,1766.4" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="906.0,1771.6 906.0,1778.5 909.5,1778.5 909.5,1771.6" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="801.6,1780.3 801.6,1794.2 481.4,1794.2 481.4,1722.3 852.6,1722.3 852.6,1726.9 495.4,1726.9 495.4,1780.3" fill="#64748b" stroke="#222" stroke-width=".7"/>
+<polygon points="1136.8,1713.0 1136.8,1745.5 1172.8,1745.5 1178.6,1739.7 1178.6,1713.0" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="1178.6,1720.0 1178.6,1728.1 1182.1,1728.1 1182.1,1720.0" fill="#111" stroke="#222" stroke-width=".7"/>
+<polygon points="795.8,1731.6 795.8,1737.4 1136.8,1737.4 1136.8,1731.6" fill="#0d9488" stroke="#222" stroke-width=".7"/>
+<polygon points="256.4,1712.4 256.4,1597.6 264.5,1597.6 264.5,1712.4" fill="#334155" stroke="#222" stroke-width=".7"/>
+<polygon points="132.3,1712.4 132.3,1597.6 140.4,1597.6 140.4,1712.4" fill="#334155" stroke="#222" stroke-width=".7"/>
+<rect x="68.8" y="1446.2" width="60.0" height="417.6" class="dock" />
+<text x="98.8" y="1659.0" font-size="12.0" text-anchor="middle" font-weight="600" transform="rotate(-90 98.8 1659.0)">DOCK HALL</text>
+<text x="198.4" y="1660.0" font-size="14.0" text-anchor="middle" font-weight="600">AIRLOCK</text>
+<text x="465.2" y="1660.0" font-size="12.5" text-anchor="middle" class="note">passage</text>
+<rect x="1182.1" y="1543.6" width="297.9" height="222.7" fill="#fafafa" stroke="#555" stroke-width="1.5" stroke-dasharray="7 4"/>
+<text x="1331.0" y="1660.0" font-size="14.0" text-anchor="middle" font-weight="600">OTHER SHIP</text>
+<line x1="790.0" y1="1847.6" x2="906.0" y2="1847.6" stroke="#555" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="848.0" y="1863.6" font-size="12.0" text-anchor="middle" >10 m</text>
+<line x1="906.0" y1="1788.4" x2="1178.6" y2="1788.4" stroke="#555" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="1042.3" y="1804.4" font-size="12.0" text-anchor="middle" >23.5 m</text>
+<text x="807.4" y="1464.8" font-size="12.0" text-anchor="start" class="note">each half of the hatch slides 13 m into the hull</text>
+<rect x="20.0" y="1886.0" width="18.0" height="12.0" class="" fill="#64748b"/>
+<text x="46.0" y="1897.0" font-size="12.0" text-anchor="start" >Structure and outer ring</text>
+<rect x="244.0" y="1886.0" width="18.0" height="12.0" class="" fill="#0d9488"/>
+<text x="270.0" y="1897.0" font-size="12.0" text-anchor="start" >Inner ring and its tunnel</text>
+<rect x="475.0" y="1886.0" width="18.0" height="12.0" class="" fill="#a9b6c6"/>
+<text x="501.0" y="1897.0" font-size="12.0" text-anchor="start" >Airlock</text>
+<rect x="580.0" y="1886.0" width="18.0" height="12.0" class="" fill="#334155"/>
+<text x="606.0" y="1897.0" font-size="12.0" text-anchor="start" >Airlock doors</text>
+<rect x="727.0" y="1886.0" width="18.0" height="12.0" class="" fill="#111"/>
+<text x="753.0" y="1897.0" font-size="12.0" text-anchor="start" >Seals</text>
+<rect x="818.0" y="1886.0" width="18.0" height="12.0" class="shield" />
+<text x="844.0" y="1897.0" font-size="12.0" text-anchor="start" >Armored hatch</text>
+<rect x="965.0" y="1886.0" width="18.0" height="12.0" class="armor" />
+<text x="991.0" y="1897.0" font-size="12.0" text-anchor="start" >Pseudo deck armor</text>
+</svg>

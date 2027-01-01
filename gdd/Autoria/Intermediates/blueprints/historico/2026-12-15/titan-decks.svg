@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2280 920" width="2280" height="920" font-family="Segoe UI, Arial, sans-serif">
+  <title>Titan class: deck sections, not to scale</title>
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#a33" stroke-width="2" stroke-opacity="0.45"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <clipPath id="hullSide">
+      <polygon points="40,200 360,100 1180,100 1240,125 1700,125 1750,92 1960,92 2020,122 2020,378 1960,408 1750,408 1700,375 1240,375 1180,400 360,400 40,300"/>
+    </clipPath>
+    <clipPath id="hullCross">
+      <polygon points="140,540 580,540 620,580 620,800 580,840 140,840 100,800 100,580"/>
+    </clipPath>
+    <style>
+      .t { font-size: 12px; fill: #222; text-anchor: middle; }
+      .s { font-size: 10px; fill: #333; text-anchor: middle; }
+      .lbl { font-size: 13px; fill: #444; font-weight: 600; }
+      .deck { font-size: 12px; fill: #666; font-weight: 600; }
+      .wep { fill: #eab3b3; stroke: #a33; }
+      .bay { fill: #dcdcdc; stroke: #888; }
+      .hab { fill: #b7d2f2; stroke: #2f5f9e; }
+      .core { fill: #e8f0fb; stroke: #2f5f9e; }
+      .ammo { fill: #f5d29c; stroke: #b0701a; }
+      .hot { fill: #d2b0e0; stroke: #6a3a80; }
+      .sen { fill: #fff1a8; stroke: #9a8400; }
+      .eng { fill: #d3e6b5; stroke: #5b7f2a; }
+      .prop { stroke-dasharray: 5 3; }
+      .ghost { fill: none; stroke: #888; stroke-dasharray: 2 3; }
+      .gtext { font-size: 10px; fill: #777; text-anchor: middle; font-style: italic; }
+      .route { fill: none; stroke: #555; stroke-width: 2; stroke-dasharray: 8 4; }
+      .commons { fill: #ffd98a; stroke: #d98a00; stroke-width: 2.5; }
+      .ctext { fill: #6b3c00; text-anchor: middle; font-weight: 700; }
+      .fire { fill: #a33; fill-opacity: 0.16; stroke: #a33; stroke-opacity: 0.5; }
+      .mod { stroke-width: 3; }
+      .grow { fill: #eab3b3; fill-opacity: 0.35; }
+      .growh { fill: url(#hatch); stroke: #a33; stroke-opacity: 0.55; stroke-dasharray: 6 4; stroke-width: 1.5; }
+      .gun { fill: #5a1414; }
+      .armor { fill: #b4bac1; stroke: #555; }
+    </style>
+  </defs>
+
+  <text x="20" y="28" class="lbl" font-size="15">Titan class: deck sections (schematic, not to scale)</text>
+
+  <!-- ============ Panel 1: side view along the centerline ============ -->
+  <text x="20" y="54" class="lbl">Side view along the centerline</text>
+  <text x="20" y="70" font-size="11" fill="#666">Solid blocks sit on the centerline. Dotted outlines are beside it, behind the cut.</text>
+  <text x="2260" y="54" font-size="11" fill="#666" text-anchor="end">Main deck height: 40 m each. Pseudo deck thickness: open</text>
+
+  <polygon points="40,200 417.6,82 1180,82 1240,107 1700,107 1750,74 1924,74 2020,122 2020,177 2170,177 2170,187 2020,187 2020,313 2170,313 2170,323 2020,323 2020,378 1924,426 1750,426 1700,393 1240,393 1180,418 417.6,418 40,300" fill="#f6f6f6"/>
+  <!-- pseudo decks: armor and outer hull only, above L1 and below L5 -->
+  <polygon points="360,100 417.6,82 1180,82 1240,107 1700,107 1750,74 1924,74 1960,92 1750,92 1700,125 1240,125 1180,100" class="armor"/>
+  <polygon points="360,400 417.6,418 1180,418 1240,393 1700,393 1750,426 1924,426 1960,408 1750,408 1700,375 1240,375 1180,400" class="armor"/>
+  <polygon points="40,200 417.6,82 1180,82 1240,107 1700,107 1750,74 1924,74 2020,122 2020,177 2170,177 2170,187 2020,187 2020,313 2170,313 2170,323 2020,323 2020,378 1924,426 1750,426 1700,393 1240,393 1180,418 417.6,418 40,300" fill="none" stroke="#333" stroke-width="5" stroke-linejoin="round"/>
+  <text x="780" y="94.5" font-size="10" fill="#222">Pseudo deck: armor and outer hull only</text>
+  <text x="780" y="412.5" font-size="10" fill="#222">Pseudo deck: armor and outer hull only</text>
+  <g clip-path="url(#hullSide)" stroke="#c4c4c4" stroke-width="1">
+    <polyline fill="none" points="40,160 1180,160 1240,175 1700,175 1750,155.2 2020,155.2"/><polyline fill="none" points="40,220 1180,220 1240,225 1700,225 1750,218.4 2020,218.4"/>
+    <polyline fill="none" points="40,280 1180,280 1240,275 1700,275 1750,281.6 2020,281.6"/><polyline fill="none" points="40,340 1180,340 1240,325 1700,325 1750,344.8 2020,344.8"/>
+  </g>
+  <text x="14" y="134" class="deck">L1</text><text x="14" y="194" class="deck">L2</text><text x="14" y="254" class="deck">L3</text>
+  <text x="14" y="314" class="deck">L4</text><text x="14" y="374" class="deck">L5</text>
+
+  <!-- outer decks: redundant line routes -->
+  <polyline points="380,148 1180,148 1240,165 1700,165 1750,142.6 1960,142.6" class="route"/>
+  <text x="780" y="140" font-size="10" fill="#444">L1: structure, line route A</text>
+  <polyline points="380,352 1180,352 1240,335 1700,335 1750,357.4 1960,357.4" class="route"/>
+  <text x="780" y="372" font-size="10" fill="#444">L5: structure, line route B</text>
+
+  <!-- front -->
+  <rect x="62" y="222" width="135" height="56" class="sen"/>
+  <text x="130" y="247" class="s">SENSORS (L3)</text><text x="130" y="261" class="s">front weapons</text>
+  <rect x="215" y="162" width="135" height="56" class="eng"/>
+  <text x="282" y="186" class="s">COOLING (L2)</text><text x="282" y="200" class="s">front weapons</text>
+  <rect x="215" y="222" width="135" height="56" class="ammo"/>
+  <text x="282" y="246" class="s">FRONT MAGAZINE (L3)</text><text x="282" y="260" class="s">capacitor banks beside</text>
+  <rect x="215" y="282" width="135" height="56" class="eng"/>
+  <text x="282" y="306" class="s">COOLING (L4)</text><text x="282" y="320" class="s">front weapons</text>
+  <rect x="380" y="162" width="190" height="176" class="ghost"/>
+  <text x="475" y="196" class="gtext">modular bays beside</text><text x="475" y="210" class="gtext">the centerline, L2–L4</text>
+
+  <!-- PDC magazine -->
+  <rect x="590" y="162" width="150" height="176" class="ammo mod"/>
+  <text x="665" y="188" class="s" font-weight="700">PDC MAGAZINE</text>
+  <text x="665" y="202" class="s">3 modules across the width</text>
+  <text x="665" y="304" class="s">corridor passes on L3</text>
+  <text x="665" y="318" class="s">behind armored walls</text>
+
+  <rect x="745" y="162" width="60" height="176" class="ammo"/>
+  <text x="775" y="186" font-size="9" fill="#333" text-anchor="middle">PDC</text>
+  <text x="775" y="198" font-size="9" fill="#333" text-anchor="middle">DISTRIB.</text>
+
+  <!-- central corridor -->
+  <rect x="350" y="244" width="480" height="12" class="core"/>
+  <rect x="1055" y="244" width="150" height="12" class="core"/>
+  <text x="470" y="238" class="s">central corridor (L3)</text>
+
+  <!-- crew core -->
+  <rect x="815" y="162" width="95" height="56" class="hab"/>
+  <text x="862" y="186" class="s">LIFE SUPPORT</text><text x="862" y="200" class="s">air, water (L2)</text>
+  <rect x="915" y="162" width="140" height="56" class="hab"/>
+  <text x="985" y="186" class="s">CDC EQUIPMENT</text><text x="985" y="200" class="s">L2</text>
+  <rect x="1060" y="162" width="75" height="56" class="hab"/>
+  <text x="1097" y="186" class="s">MEDICAL</text><text x="1097" y="200" class="s">L2</text>
+  <rect x="830" y="222" width="80" height="56" class="core"/>
+  <text x="870" y="246" font-size="9" fill="#333" text-anchor="middle">ENGINEERING</text><text x="870" y="258" font-size="9" fill="#333" text-anchor="middle">CONTROL (L3)</text>
+  <rect x="915" y="222" width="110" height="56" class="core" stroke-width="2"/>
+  <text x="970" y="254" class="t" font-weight="600">CDC (L3)</text>
+  <rect x="1030" y="222" width="25" height="56" class="core"/>
+  <text x="0" y="0" class="s" transform="translate(1046,250) rotate(-90)">CAPTAIN</text>
+  <rect x="815" y="282" width="165" height="56" class="commons"/>
+  <text x="897" y="306" font-size="11" class="ctext">★ CREW COMMONS</text><text x="897" y="321" font-size="10" fill="#6b3c00" text-anchor="middle">mess, lounge, stories (L4)</text>
+  <rect x="985" y="282" width="150" height="56" class="hab"/>
+  <text x="1060" y="306" class="s">QUARTERS</text><text x="1060" y="320" class="s">L4</text>
+
+  <!-- ammunition and cargo column -->
+  <rect x="1195" y="176.7" width="160" height="146.7" class="ghost"/>
+  <text x="1275" y="190" class="gtext">dedicated cargo bays beside, L2–L4</text><text x="1275" y="200" class="gtext">ammo feeders at the flanks</text>
+  <rect x="1205" y="230" width="140" height="40" class="ammo"/>
+  <text x="1275" y="248.3" class="s">MAGAZINE (L3)</text>
+
+  <!-- engineering block -->
+  <rect x="1375" y="176.7" width="160" height="146.7" class="ghost"/>
+  <text x="1455" y="191.7" class="gtext">cooling and hydraulic plants,</text><text x="1455" y="201.7" class="gtext">battery banks A and B beside, L2–L4</text>
+  <rect x="1375" y="226.7" width="160" height="46.7" class="eng"/>
+  <text x="1455" y="246.7" class="s">POWER DISTRIBUTION</text><text x="1455" y="258.3" class="s">L3</text>
+
+  <!-- reactor and tanks -->
+  <rect x="1555" y="135" width="140" height="230" class="ghost"/>
+  <text x="1625" y="148.3" class="gtext">reaction-mass tanks</text><text x="1625" y="158.3" class="gtext">beside, L1–L5</text>
+  <rect x="1555" y="176.7" width="140" height="146.7" class="hot"/>
+  <text x="1625" y="245" class="t" font-weight="600">FUSION</text><text x="1625" y="256.7" class="t" font-weight="600">REACTOR</text>
+  <text x="1625" y="270" class="s">L2–L4</text>
+
+  <!-- drives, nozzle in its recess, rear shield -->
+  <rect x="1720" y="157.3" width="280" height="185.4" class="hot"/>
+  <text x="1860" y="239.5" class="t">DRIVES A and B</text><text x="1860" y="256.3" class="s">side by side, L2–L4</text>
+  <text x="1860" y="271.1" class="s">reaction chambers</text>
+  <path d="M2000,225 L2025,225 C2070,222 2120,204 2160,190 L2160,310 C2120,296 2070,278 2025,275 L2000,275 Z" fill="#6a3a80"/>
+  <line x1="2045" y1="223" x2="2045" y2="277" stroke="#dcc2ea" stroke-width="3"/>
+  <line x1="2082" y1="213" x2="2082" y2="287" stroke="#dcc2ea" stroke-width="3"/>
+  <line x1="2135" y1="198" x2="2135" y2="302" stroke="#dcc2ea" stroke-width="3"/>
+  <text x="2108" y="254" font-size="10" fill="#fff" text-anchor="middle">NOZZLE</text>
+  <rect x="2176" y="177" width="12" height="146" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="0" y="0" font-size="10" fill="#555" text-anchor="middle" transform="translate(2204,250) rotate(-90)">rear shield (closed)</text>
+
+  <text x="20" y="432" class="lbl">◀ FRONT</text>
+  <text x="2260" y="432" class="lbl" text-anchor="end">BACK ▶</text>
+
+  <!-- ============ Panel 2: cross-section at the main turrets ============ -->
+  <text x="20" y="470" class="lbl">Cross-section at the main turrets, seen from behind</text>
+  <text x="20" y="486" font-size="11" fill="#666">Left flank on the left, right flank on the right.</text>
+  <text x="20" y="502" font-size="11" fill="#666">The interceptors sit right beside each turret, one deck lower on L4, on its ammunition line.</text>
+
+  <polygon points="158,522 562,522 620,580 620,800 562,858 158,858 100,800 100,580" fill="#f6f6f6"/>
+  <!-- pseudo decks: armor and outer hull only -->
+  <polygon points="140,540 158,522 562,522 580,540" class="armor"/>
+  <polygon points="140,840 158,858 562,858 580,840" class="armor"/>
+  <polygon points="158,522 562,522 620,580 620,800 562,858 158,858 100,800 100,580" fill="none" stroke="#333" stroke-width="5" stroke-linejoin="round"/>
+  <text x="360" y="534.5" font-size="10" fill="#222" text-anchor="middle">Pseudo deck: armor and outer hull only</text>
+  <text x="360" y="852.5" font-size="10" fill="#222" text-anchor="middle">Pseudo deck: armor and outer hull only</text>
+  <g clip-path="url(#hullCross)" stroke="#c4c4c4" stroke-width="1">
+    <line x1="100" y1="600" x2="620" y2="600"/><line x1="100" y1="660" x2="620" y2="660"/>
+    <line x1="100" y1="720" x2="620" y2="720"/><line x1="100" y1="780" x2="620" y2="780"/>
+  </g>
+  <text x="14" y="574" class="deck">L1</text><text x="14" y="634" class="deck">L2</text><text x="14" y="694" class="deck">L3</text>
+  <text x="14" y="754" class="deck">L4</text><text x="14" y="814" class="deck">L5</text>
+
+  <line x1="140" y1="582" x2="580" y2="582" class="route"/>
+  <text x="360" y="568" class="s">L1: structure, line route A</text>
+  <line x1="140" y1="798" x2="580" y2="798" class="route"/>
+  <text x="360" y="822" class="s">L5: structure, line route B</text>
+
+  <!-- left main turret: well L2–L4, turret deployed on L3 -->
+  <rect x="104" y="602" width="60" height="176" class="wep"/>
+  <text x="0" y="0" class="s" transform="translate(130,690) rotate(-90)">MAIN TURRET WELL</text>
+  <text x="0" y="0" class="s" transform="translate(146,690) rotate(-90)">buffer, motor, gearbox</text>
+  <path d="M100,666 A24,24 0 0,0 100,714 Z" class="gun"/>
+  <rect x="50" y="686" width="30" height="8" class="gun"/>
+
+  <!-- right main turret -->
+  <rect x="556" y="602" width="60" height="176" class="wep"/>
+  <text x="0" y="0" class="s" transform="translate(582,690) rotate(-90)">MAIN TURRET WELL</text>
+  <text x="0" y="0" class="s" transform="translate(598,690) rotate(-90)">buffer, motor, gearbox</text>
+  <path d="M620,666 A24,24 0 0,1 620,714 Z" class="gun"/>
+  <rect x="640" y="686" width="30" height="8" class="gun"/>
+
+  <!-- hangars and workshops -->
+  <rect x="174" y="602" width="96" height="116" class="bay"/>
+  <text x="222" y="656" class="t">HANGAR</text><text x="222" y="672" class="s">L2–L3</text>
+  <rect x="174" y="722" width="96" height="56" class="bay"/>
+  <text x="222" y="746" class="s">workshop</text>
+  <rect x="450" y="602" width="96" height="116" class="bay"/>
+  <text x="498" y="656" class="t">HANGAR</text><text x="498" y="672" class="s">L2–L3</text>
+  <rect x="450" y="722" width="96" height="56" class="bay"/>
+  <text x="498" y="746" class="s">workshop</text>
+
+  <!-- main turret space above the hangars, on L1 -->
+  <rect x="150" y="543" width="87" height="56" class="grow"/><rect x="150" y="543" width="87" height="56" class="growh"/>
+  <rect x="483" y="543" width="87" height="56" class="grow"/><rect x="483" y="543" width="87" height="56" class="growh"/>
+
+  <!-- crew core -->
+  <rect x="285" y="602" width="43" height="56" class="hab"/>
+  <text x="306" y="626" font-size="9" fill="#333" text-anchor="middle">LIFE</text><text x="306" y="638" font-size="9" fill="#333" text-anchor="middle">SUPPORT</text>
+  <rect x="330" y="602" width="60" height="56" class="hab"/>
+  <text x="360" y="626" class="s">CDC</text><text x="360" y="640" class="s">EQUIP.</text>
+  <rect x="285" y="662" width="150" height="56" class="core"/>
+  <text x="307" y="694" font-size="9" fill="#333" text-anchor="middle">corridor</text>
+  <text x="413" y="694" font-size="9" fill="#333" text-anchor="middle">corridor</text>
+  <rect x="330" y="662" width="60" height="56" class="core" stroke-width="2"/>
+  <text x="360" y="694" class="t" font-weight="600">CDC</text>
+  <rect x="285" y="722" width="150" height="56" class="commons"/>
+  <text x="360" y="748" font-size="11" class="ctext">★ CREW COMMONS</text><text x="360" y="762" font-size="10" fill="#6b3c00" text-anchor="middle">L4</text>
+
+  <!-- PDCs on the hull chines: a pair at each end of each lateral deck, as seen in a cut through either end -->
+  <path d="M120,560 L88.2,591.8 A45,45 0 0,1 104.6,517.7 Z" class="fire"/>
+  <path d="M120,820 L104.6,862.3 A45,45 0 0,1 88.2,788.2 Z" class="fire"/>
+  <path d="M600,560 L615.4,517.7 A45,45 0 0,1 631.8,591.8 Z" class="fire"/>
+  <path d="M600,820 L631.8,788.2 A45,45 0 0,1 615.4,862.3 Z" class="fire"/>
+  <rect x="-8" y="-8" width="16" height="16" fill="#555" transform="translate(120,560) rotate(45)"/>
+  <rect x="-8" y="-8" width="16" height="16" fill="#555" transform="translate(120,820) rotate(45)"/>
+  <rect x="-8" y="-8" width="16" height="16" fill="#555" transform="translate(600,560) rotate(45)"/>
+  <rect x="-8" y="-8" width="16" height="16" fill="#555" transform="translate(600,820) rotate(45)"/>
+  <text x="680" y="556" font-size="11" fill="#555">PDCs on the hull chines: a pair at each end of each lateral deck,</text>
+  <text x="680" y="571" font-size="11" fill="#555">one high (L2), one low (L4); 8 in total, fields of fire crossing.</text>
+  <text x="680" y="586" font-size="11" fill="#555">Each pair has its own high-rate PDC feeder, spanning L2–L4.</text>
+
+  <!-- typical shot -->
+  <line x1="730" y1="630" x2="676" y2="630" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="736" y="634" font-size="11" fill="#555">shot from a flank: turret well, hangar, then the core</text>
+
+  <!-- ============ Deck spans ============ -->
+  <rect x="1060" y="460" width="1200" height="400" fill="#fafafa" stroke="#ccc"/>
+  <text x="1080" y="486" class="lbl">Deck spans</text>
+  <g font-size="11" fill="#222">
+    <text x="1080" y="510" font-weight="600">Decided</text>
+    <text x="1080" y="528">Hangars: L2–L3; dedicated cargo bays behind the CDC: L2–L4; drives: L2–L4; front bays and PDC magazine are modular</text>
+    <text x="1080" y="544">Interceptors in the middle: L4, one deck below the main turret, on its ammunition line</text>
+    <text x="1080" y="560">PDCs: a pair at both ends of each lateral deck, on the hull chines, one high (L2) and one low (L4); 8 in total, fields of fire crossing</text>
+    <text x="1080" y="576">Pseudo decks: one above L1 and one below L5, armor and outer hull only, not usable decks (added 2026-12-15)</text>
+    <text x="1080" y="600" font-weight="600">Approved with these schematics</text>
+    <text x="1080" y="618">L1 and L5: structure, redundant line routes (A on L1, B on L5)</text>
+    <text x="1080" y="634">Main turret wells: L2–L4, turret on L3; ammo feeders beside them: L2–L4; ammunition line to the turret: L4</text>
+    <text x="1080" y="650">PDC magazine: L2–L4, 3 modules; a PDC distributor routes any module to any of the 4 PDC feeders (L2–L4)</text>
+    <text x="1080" y="666">L2 above the CDC: CDC equipment, life support (air, water), medical</text>
+    <text x="1080" y="682">L3: CDC, captain, engineering control, central corridor along the centerline</text>
+    <text x="1080" y="698" font-weight="700" fill="#6b3c00">★ L4 below the CDC: the crew commons (mess, lounge, stories), beside the quarters</text>
+    <text x="1080" y="714">Hangar workshops: L4, under the hangars</text>
+    <text x="1080" y="730">Front: weapons L2–L4, sensors L3, magazine L3 with cooling on L2 and L4 and capacitor banks beside it, modular bays L2–L4</text>
+    <text x="1080" y="746">Central magazine: L3</text>
+    <text x="1080" y="762">Engineering block: battery banks A and B at the flanks, cooling and hydraulic plants, all L2–L4;</text>
+    <text x="1096" y="778">power distribution on L3. Unmanned; run from engineering control in the crew core</text>
+    <text x="1080" y="794">Reactor: L2–L4; reaction-mass tanks: L1–L5, full height as shielding</text>
+    <text x="1080" y="810">Rear weapons and their fire-control sensors: L2–L4; rear ammo is magazine and PDC feeder in one</text>
+    <text x="1080" y="826">Ship sensors, separate from the weapons: search arrays on the flanks and rear chamfers, passive arrays on the front diagonals, cameras, antennas</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="11" fill="#222">
+    <rect x="20" y="886" width="16" height="12" class="wep"/><text x="42" y="897">Weapons</text>
+    <rect x="120" y="886" width="16" height="12" class="bay"/><text x="142" y="897">Hangar / cargo</text>
+    <rect x="250" y="886" width="16" height="12" class="hab"/><text x="272" y="897">Habitable</text>
+    <rect x="350" y="886" width="16" height="12" class="ammo"/><text x="372" y="897">Ammunition</text>
+    <rect x="465" y="886" width="16" height="12" class="hot"/><text x="487" y="897">Hot zone</text>
+    <rect x="565" y="886" width="16" height="12" class="sen"/><text x="587" y="897">Sensors</text>
+    <rect x="660" y="886" width="16" height="12" class="eng"/><text x="682" y="897">Engineering</text>
+    <rect x="765" y="886" width="16" height="12" class="armor"/><text x="787" y="897">Pseudo deck</text>
+    <rect x="880" y="886" width="16" height="12" class="ghost"/><text x="902" y="897">Beside the cut</text>
+    <line x1="1010" y1="892" x2="1040" y2="892" class="route"/><text x="1046" y="897">Line routes: power, cooling, ammunition, supply</text>
+    <rect x="1340" y="886" width="16" height="12" class="commons"/><text x="1362" y="897" font-weight="700" fill="#6b3c00">★ Crew commons: the heart of the crew</text>
+    <path d="M1640,898 L1640,884 A14,14 0 0,1 1654,898 Z" class="fire"/><text x="1662" y="897">PDC field of fire</text>
+    <rect x="1790" y="886" width="16" height="12" class="bay mod"/><text x="1812" y="897">Mission-module slot</text>
+    <rect x="1960" y="885" width="24" height="14" class="grow"/><rect x="1960" y="885" width="24" height="14" class="growh"/><text x="1990" y="897">Above the hangar</text>
+  </g>
+</svg>

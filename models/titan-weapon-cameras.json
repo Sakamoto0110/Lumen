@@ -1,0 +1,337 @@
+{
+ "note": "Each camera's pose in the frame of the part that moves it, whose origin is the part's pivot. Cameras look along local -Z with +Y up. fov_deg is vertical.",
+ "parts": {
+  "starboard-turret-traverse.glb": {
+   "part": "main_starboard_traverse",
+   "pivot": [
+    1100.0,
+    0.0,
+    -920.0
+   ],
+   "cameras": [
+    {
+     "id": "main_turret_r_camera_back",
+     "node": "Main_Turret_R_Camera_Back",
+     "position": [
+      178.0,
+      120.0,
+      -70.0
+     ],
+     "rotation_xyzw": [
+      0.115343,
+      -0.714329,
+      0.121254,
+      0.679505
+     ],
+     "fov_deg": 40.0,
+     "visible_when": "always"
+    },
+    {
+     "id": "main_turret_r_camera_bottom",
+     "node": "Main_Turret_R_Camera_Bottom",
+     "position": [
+      0.0,
+      -178.0,
+      -70.0
+     ],
+     "rotation_xyzw": [
+      0.266018,
+      -0.065762,
+      0.704042,
+      -0.65516
+     ],
+     "fov_deg": 40.0,
+     "visible_when": "always"
+    },
+    {
+     "id": "main_turret_r_camera_front",
+     "node": "Main_Turret_R_Camera_Front",
+     "position": [
+      -178.0,
+      120.0,
+      -70.0
+     ],
+     "rotation_xyzw": [
+      -0.115343,
+      -0.714329,
+      0.121255,
+      -0.679505
+     ],
+     "fov_deg": 40.0,
+     "visible_when": "always"
+    },
+    {
+     "id": "main_turret_r_camera_top",
+     "node": "Main_Turret_R_Camera_Top",
+     "position": [
+      0.0,
+      178.0,
+      -70.0
+     ],
+     "rotation_xyzw": [
+      0.203966,
+      0.203966,
+      0.677051,
+      0.677051
+     ],
+     "fov_deg": 40.0,
+     "visible_when": "always"
+    }
+   ]
+  },
+  "port-turret-traverse.glb": {
+   "part": "main_port_traverse",
+   "pivot": [
+    1100.0,
+    0.0,
+    920.0
+   ],
+   "cameras": [
+    {
+     "id": "main_turret_l_camera_back",
+     "node": "Main_Turret_L_Camera_Back",
+     "position": [
+      178.0,
+      120.0,
+      70.0
+     ],
+     "rotation_xyzw": [
+      0.121254,
+      -0.679505,
+      0.115343,
+      0.714329
+     ],
+     "fov_deg": 40.0,
+     "visible_when": "always"
+    },
+    {
+     "id": "main_turret_l_camera_bottom",
+     "node": "Main_Turret_L_Camera_Bottom",
+     "position": [
+      0.0,
+      -178.0,
+      70.0
+     ],
+     "rotation_xyzw": [
+      0.704042,
+      0.65516,
+      0.266018,
+      0.065762
+     ],
+     "fov_deg": 40.0,
+     "visible_when": "always"
+    },
+    {
+     "id": "main_turret_l_camera_front",
+     "node": "Main_Turret_L_Camera_Front",
+     "position": [
+      -178.0,
+      120.0,
+      70.0
+     ],
+     "rotation_xyzw": [
+      0.121254,
+      0.679505,
+      -0.115343,
+      0.714329
+     ],
+     "fov_deg": 40.0,
+     "visible_when": "always"
+    },
+    {
+     "id": "main_turret_l_camera_top",
+     "node": "Main_Turret_L_Camera_Top",
+     "position": [
+      0.0,
+      178.0,
+      70.0
+     ],
+     "rotation_xyzw": [
+      0.677051,
+      -0.677051,
+      0.203965,
+      -0.203966
+     ],
+     "fov_deg": 40.0,
+     "visible_when": "always"
+    }
+   ]
+  },
+  "front-starboard-gun-elevation.glb": {
+   "part": "front_starboard_elevation",
+   "pivot": [
+    -2775.0,
+    0.0,
+    -785.4545
+   ],
+   "cameras": [
+    {
+     "id": "front_gun_r_camera_bottom",
+     "node": "Front_Gun_R_Camera_Bottom",
+     "position": [
+      -62.7,
+      -32.0,
+      -90.2
+     ],
+     "rotation_xyzw": [
+      0.050204,
+      -0.757977,
+      -0.058753,
+      -0.647687
+     ],
+     "fov_deg": 25.0,
+     "visible_when": "always"
+    },
+    {
+     "id": "front_gun_r_camera_top",
+     "node": "Front_Gun_R_Camera_Top",
+     "position": [
+      -62.7,
+      32.0,
+      -90.2
+     ],
+     "rotation_xyzw": [
+      0.0,
+      0.299074,
+      -0.0,
+      0.95423
+     ],
+     "fov_deg": 25.0,
+     "visible_when": "always"
+    }
+   ]
+  },
+  "front-port-gun-elevation.glb": {
+   "part": "front_port_elevation",
+   "pivot": [
+    -2775.0,
+    0.0,
+    785.4545
+   ],
+   "cameras": [
+    {
+     "id": "front_gun_l_camera_bottom",
+     "node": "Front_Gun_L_Camera_Bottom",
+     "position": [
+      -62.7,
+      -32.0,
+      90.2
+     ],
+     "rotation_xyzw": [
+      -0.058753,
+      0.647687,
+      0.050204,
+      0.757977
+     ],
+     "fov_deg": 25.0,
+     "visible_when": "always"
+    },
+    {
+     "id": "front_gun_l_camera_top",
+     "node": "Front_Gun_L_Camera_Top",
+     "position": [
+      -62.7,
+      32.0,
+      90.2
+     ],
+     "rotation_xyzw": [
+      -0.0,
+      -0.95423,
+      0.0,
+      -0.299074
+     ],
+     "fov_deg": 25.0,
+     "visible_when": "always"
+    }
+   ]
+  },
+  "top-gun-cradle.glb": {
+   "part": "top_gun_cradle",
+   "pivot": [
+    -950.0,
+    488.9,
+    0.0
+   ],
+   "cameras": [
+    {
+     "id": "top_gun_camera_left",
+     "node": "Top_Gun_Camera_Left",
+     "position": [
+      -318.357,
+      59.573,
+      120.0
+     ],
+     "rotation_xyzw": [
+      0.010966,
+      0.731271,
+      -0.010226,
+      0.681922
+     ],
+     "fov_deg": 25.0,
+     "visible_when": "extended"
+    },
+    {
+     "id": "top_gun_camera_right",
+     "node": "Top_Gun_Camera_Right",
+     "position": [
+      -318.357,
+      59.573,
+      -120.0
+     ],
+     "rotation_xyzw": [
+      0.010226,
+      0.681922,
+      -0.010966,
+      0.731271
+     ],
+     "fov_deg": 25.0,
+     "visible_when": "extended"
+    }
+   ]
+  },
+  "rear-gun-cradle.glb": {
+   "part": "rear_gun_cradle",
+   "pivot": [
+    2400.0,
+    476.0,
+    0.0
+   ],
+   "cameras": [
+    {
+     "id": "rear_gun_camera_left",
+     "node": "Rear_Gun_Camera_Left",
+     "position": [
+      318.357,
+      59.573,
+      -119.999
+     ],
+     "rotation_xyzw": [
+      -0.010226,
+      0.681923,
+      -0.010966,
+      -0.731271
+     ],
+     "fov_deg": 25.0,
+     "visible_when": "extended"
+    },
+    {
+     "id": "rear_gun_camera_right",
+     "node": "Rear_Gun_Camera_Right",
+     "position": [
+      318.357,
+      59.573,
+      120.001
+     ],
+     "rotation_xyzw": [
+      -0.010966,
+      0.731272,
+      -0.010226,
+      -0.681921
+     ],
+     "fov_deg": 25.0,
+     "visible_when": "extended"
+    }
+   ]
+  }
+ }
+}

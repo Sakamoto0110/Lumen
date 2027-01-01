@@ -1,0 +1,2550 @@
+{
+ "file": "cdc-console-v2.glb",
+ "frame": "glTF: metres, +Y up; the seated operator looks along -Z; rotations xyzw; positions in the console's frame",
+ "convention": "screens, sockets, controls and lamps: local +Y out of the panel, +X to the operator's right; on a screen the visual up is local -Z",
+ "counts": {
+  "control": 14,
+  "lamp": 14,
+  "socket": 32,
+  "button_preview": 5,
+  "module": 8,
+  "screen": 7,
+  "instrument_pod": 1,
+  "rail_stop": 3,
+  "screen_array": 1,
+  "marker": 3,
+  "console": 1
+ },
+ "items": [
+  {
+   "name": "Knob_Camera_Zoom",
+   "role": "control",
+   "id": "knob_camera_zoom",
+   "parent": "Module_Camera",
+   "position": [
+    -2.75,
+    0.7899,
+    -0.107
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "rotary",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "range": [
+     -135.0,
+     135.0
+    ],
+    "use": "camera_zoom",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Lamp_Label_Camera",
+   "role": "lamp",
+   "id": "lamp_label_camera",
+   "parent": "Module_Camera",
+   "position": [
+    -2.95,
+    0.7969,
+    -0.1615
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "SLOT_RECT_CAM_AUX",
+   "role": "socket",
+   "id": "slot_rect_cam_aux",
+   "parent": "Module_Camera",
+   "position": [
+    -2.92,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "camera_aux_toggle",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_RECT_CAM_MAIN",
+   "role": "socket",
+   "id": "slot_rect_cam_main",
+   "parent": "Module_Camera",
+   "position": [
+    -3.2,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "camera_main",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_RECT_CAM_PIP",
+   "role": "socket",
+   "id": "slot_rect_cam_pip",
+   "parent": "Module_Camera",
+   "position": [
+    -2.92,
+    0.7812,
+    -0.0677
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "camera_pip",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Cap",
+   "role": "lamp",
+   "id": "slot_sqr_cam_next_cap",
+   "parent": "Base",
+   "position": [
+    -3.05,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "press_travel_m": 0.003
+   }
+  },
+  {
+   "name": "Base",
+   "role": "button_preview",
+   "id": null,
+   "parent": "SLOT_SQR_CAM_NEXT",
+   "position": [
+    -3.05,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square"
+   }
+  },
+  {
+   "name": "SLOT_SQR_CAM_NEXT",
+   "role": "socket",
+   "id": "slot_sqr_cam_next",
+   "parent": "Module_Camera",
+   "position": [
+    -3.05,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "camera_next",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_SQR_CAM_PREVIOUS",
+   "role": "socket",
+   "id": "slot_sqr_cam_previous",
+   "parent": "Module_Camera",
+   "position": [
+    -3.1,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "camera_previous",
+    "status": "available"
+   }
+  },
+  {
+   "name": "Module_Camera",
+   "role": "module",
+   "id": "module_camera",
+   "parent": "Panel_Shelf",
+   "position": [
+    -2.95,
+    0.7869,
+    -0.1073
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Guard_Overload",
+   "role": "control",
+   "id": "guard_overload",
+   "parent": "Module_Drive",
+   "position": [
+    2.6,
+    0.767,
+    0.0766
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "guard",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "range": [
+     0.0,
+     110.0
+    ],
+    "use": "overload_guard",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Knob_Injection",
+   "role": "control",
+   "id": "knob_injection",
+   "parent": "Module_Drive",
+   "position": [
+    2.4,
+    0.7639,
+    0.1014
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "rotary",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "range": [
+     0.0,
+     270.0
+    ],
+    "use": "fuel_injection",
+    "note": "reserved: no system behind it yet",
+    "status": "reserved",
+    "reserved": true
+   }
+  },
+  {
+   "name": "Lamp_Label_Drive",
+   "role": "lamp",
+   "id": "lamp_label_drive",
+   "parent": "Module_Drive",
+   "position": [
+    2.8,
+    0.7746,
+    0.0171
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "SLOT_RECT_GEAR",
+   "role": "socket",
+   "id": "slot_rect_gear",
+   "parent": "Module_Drive",
+   "position": [
+    2.85,
+    0.7601,
+    0.101
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "gear_select_reserved",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "SLOT_RECT_THERMAL",
+   "role": "socket",
+   "id": "slot_rect_thermal",
+   "parent": "Module_Drive",
+   "position": [
+    3.05,
+    0.7601,
+    0.101
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "thermal_quick_view",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Toggle_Overload",
+   "role": "control",
+   "id": "toggle_overload",
+   "parent": "Module_Drive",
+   "position": [
+    2.6,
+    0.7639,
+    0.1014
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "toggle",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "range": [
+     -30.0,
+     30.0
+    ],
+    "positions": [
+     "locked",
+     "released"
+    ],
+    "use": "transmission_overload",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Module_Drive",
+   "role": "module",
+   "id": "module_drive",
+   "parent": "Panel_Shelf",
+   "position": [
+    2.8,
+    0.7621,
+    0.0911
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Knob_Maneuver_Request",
+   "role": "control",
+   "id": "knob_maneuver_request",
+   "parent": "Module_Maneuver",
+   "position": [
+    -3.2,
+    0.7639,
+    0.1014
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "rotary",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "range": [
+     -90.0,
+     90.0
+    ],
+    "detents": [
+     -90.0,
+     -45.0,
+     0.0,
+     45.0,
+     90.0
+    ],
+    "positions": [
+     "roll_left",
+     "course",
+     "none",
+     "clearance",
+     "roll_right"
+    ],
+    "use": "maneuver_request",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Lamp_Label_Maneuver",
+   "role": "lamp",
+   "id": "lamp_label_maneuver",
+   "parent": "Module_Maneuver",
+   "position": [
+    -2.8,
+    0.7746,
+    0.0171
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "SLOT_RECT_ACK",
+   "role": "socket",
+   "id": "slot_rect_ack",
+   "parent": "Module_Maneuver",
+   "position": [
+    -2.65,
+    0.7601,
+    0.101
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "alert_acknowledge",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "SLOT_RECT_MANEUVER_CANCEL",
+   "role": "socket",
+   "id": "slot_rect_maneuver_cancel",
+   "parent": "Module_Maneuver",
+   "position": [
+    -2.97,
+    0.7601,
+    0.101
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "maneuver_cancel",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "SLOT_RECT_MANEUVER_CONFIRM",
+   "role": "socket",
+   "id": "slot_rect_maneuver_confirm",
+   "parent": "Module_Maneuver",
+   "position": [
+    -3.05,
+    0.7601,
+    0.101
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "maneuver_confirm",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Module_Maneuver",
+   "role": "module",
+   "id": "module_maneuver",
+   "parent": "Panel_Shelf",
+   "position": [
+    -2.95,
+    0.7621,
+    0.0911
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Lamp_Label_Sensors",
+   "role": "lamp",
+   "id": "lamp_label_sensors",
+   "parent": "Module_Sensors",
+   "position": [
+    2.8,
+    0.7969,
+    -0.1615
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "SLOT_SQR_RADAR_CLEAR",
+   "role": "socket",
+   "id": "slot_sqr_radar_clear",
+   "parent": "Module_Sensors",
+   "position": [
+    2.88,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "radar_clear",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_SQR_RADAR_INTERROGATE",
+   "role": "socket",
+   "id": "slot_sqr_radar_interrogate",
+   "parent": "Module_Sensors",
+   "position": [
+    2.8,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "radar_interrogate",
+    "status": "available"
+   }
+  },
+  {
+   "name": "Cap",
+   "role": "lamp",
+   "id": "slot_sqr_radar_select_cap",
+   "parent": "Base",
+   "position": [
+    2.72,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "press_travel_m": 0.003
+   }
+  },
+  {
+   "name": "Base",
+   "role": "button_preview",
+   "id": null,
+   "parent": "SLOT_SQR_RADAR_SELECT",
+   "position": [
+    2.72,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square"
+   }
+  },
+  {
+   "name": "SLOT_SQR_RADAR_SELECT",
+   "role": "socket",
+   "id": "slot_sqr_radar_select",
+   "parent": "Module_Sensors",
+   "position": [
+    2.72,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "radar_select",
+    "status": "available"
+   }
+  },
+  {
+   "name": "Module_Sensors",
+   "role": "module",
+   "id": "module_sensors",
+   "parent": "Panel_Shelf",
+   "position": [
+    2.8,
+    0.7869,
+    -0.1073
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Knob_Lock_Mode",
+   "role": "control",
+   "id": "knob_lock_mode",
+   "parent": "Module_Sensors_Reserved",
+   "position": [
+    3.56,
+    0.7899,
+    -0.107
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "rotary",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "range": [
+     -45.0,
+     45.0
+    ],
+    "detents": [
+     -45.0,
+     0.0,
+     45.0
+    ],
+    "positions": [
+     "release",
+     "target",
+     "solution"
+    ],
+    "use": "lock_mode",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Lamp_Label_Sensors_Reserved",
+   "role": "lamp",
+   "id": "lamp_label_sensors_reserved",
+   "parent": "Module_Sensors_Reserved",
+   "position": [
+    3.65,
+    0.7969,
+    -0.1615
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "SLOT_RECT_SENSOR_SPARE",
+   "role": "socket",
+   "id": "slot_rect_sensor_spare",
+   "parent": "Module_Sensors_Reserved",
+   "position": [
+    3.9,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "free",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "SLOT_SQR_SENSOR_STARE",
+   "role": "socket",
+   "id": "slot_sqr_sensor_stare",
+   "parent": "Module_Sensors_Reserved",
+   "position": [
+    3.3,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "stare",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Toggle_Keep_Expired",
+   "role": "control",
+   "id": "toggle_keep_expired",
+   "parent": "Module_Sensors_Reserved",
+   "position": [
+    3.7,
+    0.7899,
+    -0.107
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "toggle",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "range": [
+     -30.0,
+     30.0
+    ],
+    "positions": [
+     "hide",
+     "keep"
+    ],
+    "use": "keep_expired_solution",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Toggle_Radar_Power",
+   "role": "control",
+   "id": "toggle_radar_power",
+   "parent": "Module_Sensors_Reserved",
+   "position": [
+    3.42,
+    0.7899,
+    -0.107
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "toggle",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "range": [
+     -30.0,
+     30.0
+    ],
+    "positions": [
+     "off",
+     "on"
+    ],
+    "use": "radar_power",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Module_Sensors_Reserved",
+   "role": "module",
+   "id": "module_sensors_reserved",
+   "parent": "Panel_Shelf",
+   "position": [
+    3.65,
+    0.7869,
+    -0.1073
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Lamp_Label_Stations",
+   "role": "lamp",
+   "id": "lamp_label_stations",
+   "parent": "Module_Stations",
+   "position": [
+    -0.08,
+    0.7969,
+    -0.1615
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Cap",
+   "role": "lamp",
+   "id": "slot_rect_return_exterior_cap",
+   "parent": "Base",
+   "position": [
+    -0.08,
+    0.7812,
+    -0.0677
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "press_travel_m": 0.003
+   }
+  },
+  {
+   "name": "Base",
+   "role": "button_preview",
+   "id": null,
+   "parent": "SLOT_RECT_RETURN_EXTERIOR",
+   "position": [
+    -0.08,
+    0.7812,
+    -0.0677
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect"
+   }
+  },
+  {
+   "name": "SLOT_RECT_RETURN_EXTERIOR",
+   "role": "socket",
+   "id": "slot_rect_return_exterior",
+   "parent": "Module_Stations",
+   "position": [
+    -0.08,
+    0.7812,
+    -0.0677
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "return_exterior",
+    "status": "available"
+   }
+  },
+  {
+   "name": "Cap",
+   "role": "lamp",
+   "id": "slot_sqr_station_01_cap",
+   "parent": "Base",
+   "position": [
+    -0.205,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "press_travel_m": 0.003
+   }
+  },
+  {
+   "name": "Base",
+   "role": "button_preview",
+   "id": null,
+   "parent": "SLOT_SQR_STATION_01",
+   "position": [
+    -0.205,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square"
+   }
+  },
+  {
+   "name": "SLOT_SQR_STATION_01",
+   "role": "socket",
+   "id": "slot_sqr_station_01",
+   "parent": "Module_Stations",
+   "position": [
+    -0.205,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "select_station_1",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_SQR_STATION_02",
+   "role": "socket",
+   "id": "slot_sqr_station_02",
+   "parent": "Module_Stations",
+   "position": [
+    -0.155,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "select_station_2",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_SQR_STATION_03",
+   "role": "socket",
+   "id": "slot_sqr_station_03",
+   "parent": "Module_Stations",
+   "position": [
+    -0.105,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "select_station_3",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_SQR_STATION_04",
+   "role": "socket",
+   "id": "slot_sqr_station_04",
+   "parent": "Module_Stations",
+   "position": [
+    -0.055,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "select_station_4",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_SQR_STATION_05",
+   "role": "socket",
+   "id": "slot_sqr_station_05",
+   "parent": "Module_Stations",
+   "position": [
+    -0.005,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "select_station_5",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_SQR_STATION_06",
+   "role": "socket",
+   "id": "slot_sqr_station_06",
+   "parent": "Module_Stations",
+   "position": [
+    0.045,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "square",
+    "suggested_use": "select_station_6",
+    "status": "available"
+   }
+  },
+  {
+   "name": "Module_Stations",
+   "role": "module",
+   "id": "module_stations",
+   "parent": "Panel_Shelf",
+   "position": [
+    -0.08,
+    0.7869,
+    -0.1073
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Guard_Fire_Master",
+   "role": "control",
+   "id": "guard_fire_master",
+   "parent": "Module_Sticks",
+   "position": [
+    0.0,
+    0.7645,
+    0.0965
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "guard",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "range": [
+     0.0,
+     110.0
+    ],
+    "use": "master_fire_guard",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Lamp_Label_Sticks",
+   "role": "lamp",
+   "id": "lamp_label_sticks",
+   "parent": "Module_Sticks",
+   "position": [
+    0.0,
+    0.7771,
+    -0.0027
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "SLOT_RND_FIRE_MASTER",
+   "role": "socket",
+   "id": "slot_rnd_fire_master",
+   "parent": "Module_Sticks",
+   "position": [
+    0.0,
+    0.7576,
+    0.1208
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "round",
+    "suggested_use": "master_fire",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Stick_Main_Rear",
+   "role": "control",
+   "id": "stick_main_rear",
+   "parent": "Stick_Main",
+   "position": [
+    0.26,
+    0.955,
+    0.1042
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "trigger",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     0,
+     0,
+     -1
+    ],
+    "range": [
+     0.0,
+     0.006
+    ],
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Stick_Main_Safety",
+   "role": "control",
+   "id": "stick_main_safety",
+   "parent": "Stick_Main",
+   "position": [
+    0.282,
+    0.9722,
+    0.1275
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "toggle",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "range": [
+     0.0,
+     40.0
+    ],
+    "positions": [
+     "safe",
+     "armed"
+    ],
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Stick_Main_Thumb",
+   "role": "control",
+   "id": "stick_main_thumb",
+   "parent": "Stick_Main",
+   "position": [
+    0.26,
+    1.0055,
+    0.1437
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "trigger",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axis": [
+     0,
+     0,
+     1
+    ],
+    "range": [
+     0.0,
+     0.004
+    ],
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Stick_Main",
+   "role": "control",
+   "id": "stick_main",
+   "parent": "Module_Sticks",
+   "position": [
+    0.26,
+    0.7639,
+    0.1014
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "stick",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axes": [
+     {
+      "name": "elevation",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "range": [
+       -20.0,
+       20.0
+      ]
+     },
+     {
+      "name": "traverse",
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "range": [
+       -20.0,
+       20.0
+      ]
+     }
+    ],
+    "use": "turret_stick",
+    "status": "available"
+   }
+  },
+  {
+   "name": "Stick_Second",
+   "role": "control",
+   "id": "stick_second",
+   "parent": "Module_Sticks",
+   "position": [
+    -0.26,
+    0.7639,
+    0.1014
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "control_kind": "stick_socket",
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "rest": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "axes": [
+     {
+      "name": "pitch",
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "range": [
+       -20.0,
+       20.0
+      ]
+     },
+     {
+      "name": "brake",
+      "axis": [
+       0,
+       0,
+       1
+      ],
+      "range": [
+       -20.0,
+       20.0
+      ]
+     }
+    ],
+    "use": "second_stick_reserved",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Module_Sticks",
+   "role": "module",
+   "id": "module_sticks",
+   "parent": "Panel_Shelf",
+   "position": [
+    0.0,
+    0.7621,
+    0.0911
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Lamp_Label_Weapon",
+   "role": "lamp",
+   "id": "lamp_label_weapon",
+   "parent": "Module_Weapon",
+   "position": [
+    0.32,
+    0.7969,
+    -0.1615
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "SLOT_RECT_DELEGATE",
+   "role": "socket",
+   "id": "slot_rect_delegate",
+   "parent": "Module_Weapon",
+   "position": [
+    0.47,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "top_gun_delegation",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Cap",
+   "role": "lamp",
+   "id": "slot_rect_weapon_extend_cap",
+   "parent": "Base",
+   "position": [
+    0.21,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "press_travel_m": 0.003
+   }
+  },
+  {
+   "name": "Base",
+   "role": "button_preview",
+   "id": null,
+   "parent": "SLOT_RECT_WEAPON_EXTEND",
+   "position": [
+    0.21,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect"
+   }
+  },
+  {
+   "name": "SLOT_RECT_WEAPON_EXTEND",
+   "role": "socket",
+   "id": "slot_rect_weapon_extend",
+   "parent": "Module_Weapon",
+   "position": [
+    0.21,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "weapon_extend",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_RECT_WEAPON_INSTALL_DEV",
+   "role": "socket",
+   "id": "slot_rect_weapon_install_dev",
+   "parent": "Module_Weapon",
+   "position": [
+    0.25,
+    0.7812,
+    -0.0677
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "weapon_install_dev",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_RECT_WEAPON_STOW",
+   "role": "socket",
+   "id": "slot_rect_weapon_stow",
+   "parent": "Module_Weapon",
+   "position": [
+    0.29,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "weapon_stow",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_RND_WEAPON_READY",
+   "role": "socket",
+   "id": "slot_rnd_weapon_ready",
+   "parent": "Module_Weapon",
+   "position": [
+    0.4,
+    0.7861,
+    -0.1074
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {
+    "button_shape": "round",
+    "suggested_use": "weapon_ready_indicator",
+    "status": "reserved",
+    "reserved": true,
+    "note": "reserved: no system behind it yet"
+   }
+  },
+  {
+   "name": "Module_Weapon",
+   "role": "module",
+   "id": "module_weapon",
+   "parent": "Panel_Shelf",
+   "position": [
+    0.32,
+    0.7869,
+    -0.1073
+   ],
+   "rotation_xyzw": [
+    0.06214,
+    0.0,
+    0.0,
+    0.99807
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Screen_systems",
+   "role": "screen",
+   "id": "systems",
+   "parent": "Panel_Systems",
+   "position": [
+    0.0,
+    0.9278,
+    -0.3103
+   ],
+   "rotation_xyzw": [
+    0.42416,
+    0.0,
+    0.0,
+    0.90559
+   ],
+   "extras": {
+    "width_m": 0.52,
+    "height_m": 0.26,
+    "aspect": 2.0,
+    "use": "Systems display with tabs: thermal, drive, power, damage"
+   },
+   "screen": {
+    "uv_top_left": [
+     0.0,
+     0.0
+    ],
+    "uv_bottom_right": [
+     1.0,
+     1.0
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "corner_top_left_local": [
+     -0.26,
+     0.0,
+     -0.13
+    ],
+    "corner_bottom_right_local": [
+     0.26,
+     0.0,
+     0.13
+    ]
+   }
+  },
+  {
+   "name": "SLOT_RECT_PAGE_DAMAGE",
+   "role": "socket",
+   "id": "slot_rect_page_damage",
+   "parent": "Panel_Systems",
+   "position": [
+    0.36,
+    0.8846,
+    -0.2903
+   ],
+   "rotation_xyzw": [
+    0.42416,
+    0.0,
+    0.0,
+    0.90559
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "systems_page_damage",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_RECT_PAGE_DRIVE",
+   "role": "socket",
+   "id": "slot_rect_page_drive",
+   "parent": "Panel_Systems",
+   "position": [
+    -0.36,
+    0.8846,
+    -0.2903
+   ],
+   "rotation_xyzw": [
+    0.42416,
+    0.0,
+    0.0,
+    0.90559
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "systems_page_drive",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_RECT_PAGE_POWER",
+   "role": "socket",
+   "id": "slot_rect_page_power",
+   "parent": "Panel_Systems",
+   "position": [
+    0.36,
+    0.9538,
+    -0.3479
+   ],
+   "rotation_xyzw": [
+    0.42416,
+    0.0,
+    0.0,
+    0.90559
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "systems_page_power",
+    "status": "available"
+   }
+  },
+  {
+   "name": "SLOT_RECT_PAGE_THERMAL",
+   "role": "socket",
+   "id": "slot_rect_page_thermal",
+   "parent": "Panel_Systems",
+   "position": [
+    -0.36,
+    0.9538,
+    -0.3479
+   ],
+   "rotation_xyzw": [
+    0.42416,
+    0.0,
+    0.0,
+    0.90559
+   ],
+   "extras": {
+    "button_shape": "rect",
+    "suggested_use": "systems_page_thermal",
+    "status": "available"
+   }
+  },
+  {
+   "name": "Lamp_Label_Thermal_Metrics",
+   "role": "lamp",
+   "id": "lamp_label_thermal_metrics",
+   "parent": "Instrument_Pod",
+   "position": [
+    3.26,
+    0.7437,
+    -0.0923
+   ],
+   "rotation_xyzw": [
+    0.42416,
+    0.0,
+    0.0,
+    0.90559
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Screen_thermal_metrics",
+   "role": "screen",
+   "id": "thermal_metrics",
+   "parent": "Instrument_Pod",
+   "position": [
+    3.26,
+    0.9079,
+    -0.2155
+   ],
+   "rotation_xyzw": [
+    0.42416,
+    0.0,
+    0.0,
+    0.90559
+   ],
+   "extras": {
+    "width_m": 0.65,
+    "height_m": 0.35,
+    "aspect": 1.8571,
+    "use": "Detailed drivetrain heat on the instrument pod: four gauges, the traverse motor and transmission and the elevation motor and transmission. No barrels or reactor yet"
+   },
+   "screen": {
+    "uv_top_left": [
+     0.0,
+     0.0
+    ],
+    "uv_bottom_right": [
+     1.0,
+     1.0
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "corner_top_left_local": [
+     -0.325,
+     0.0,
+     -0.175
+    ],
+    "corner_bottom_right_local": [
+     0.325,
+     0.0,
+     0.175
+    ]
+   }
+  },
+  {
+   "name": "Instrument_Pod",
+   "role": "instrument_pod",
+   "id": "instrument_pod",
+   "parent": "CDC_Console_V2",
+   "position": [
+    3.26,
+    0.8999,
+    -0.2251
+   ],
+   "rotation_xyzw": [
+    0.42416,
+    0.0,
+    0.0,
+    0.90559
+   ],
+   "extras": {
+    "note": "A small instrument console of its own on standoffs over the band of the right sector, seen from the +2.8 stop. Its screen is thermal_metrics."
+   }
+  },
+  {
+   "name": "Rail_Stop_Center",
+   "role": "rail_stop",
+   "id": "rail_stop_center",
+   "parent": "CDC_Console_V2",
+   "position": [
+    0.0,
+    0.0,
+    0.97
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "a stop of the chair on the rail, in front of the center sector",
+    "offset_m": 0.0
+   }
+  },
+  {
+   "name": "Rail_Stop_Left",
+   "role": "rail_stop",
+   "id": "rail_stop_left",
+   "parent": "CDC_Console_V2",
+   "position": [
+    -2.8,
+    0.0,
+    0.97
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "a stop of the chair on the rail, in front of the left sector",
+    "offset_m": -2.8
+   }
+  },
+  {
+   "name": "Rail_Stop_Right",
+   "role": "rail_stop",
+   "id": "rail_stop_right",
+   "parent": "CDC_Console_V2",
+   "position": [
+    2.8,
+    0.0,
+    0.97
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "a stop of the chair on the rail, in front of the right sector",
+    "offset_m": 2.8
+   }
+  },
+  {
+   "name": "Screen_camera_aux_left",
+   "role": "screen",
+   "id": "camera_aux_left",
+   "parent": "Screen_Array",
+   "position": [
+    -2.8,
+    1.3359,
+    -0.4712
+   ],
+   "rotation_xyzw": [
+    0.62796,
+    0.0,
+    0.0,
+    0.77825
+   ],
+   "extras": {
+    "width_m": 0.8,
+    "height_m": 0.45,
+    "aspect": 1.7778,
+    "use": "Auxiliary camera, left: a second exterior feed, switched on and off with the camera_aux_toggle button. In the middle of the left sector"
+   },
+   "screen": {
+    "uv_top_left": [
+     0.0,
+     0.0
+    ],
+    "uv_bottom_right": [
+     1.0,
+     1.0
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "corner_top_left_local": [
+     -0.4,
+     0.0,
+     -0.225
+    ],
+    "corner_bottom_right_local": [
+     0.4,
+     0.0,
+     0.225
+    ]
+   }
+  },
+  {
+   "name": "Screen_camera_aux_right",
+   "role": "screen",
+   "id": "camera_aux_right",
+   "parent": "Screen_Array",
+   "position": [
+    2.8,
+    1.3359,
+    -0.4712
+   ],
+   "rotation_xyzw": [
+    0.62796,
+    0.0,
+    0.0,
+    0.77825
+   ],
+   "extras": {
+    "width_m": 0.8,
+    "height_m": 0.45,
+    "aspect": 1.7778,
+    "use": "Auxiliary camera, right: a third exterior feed, switched on and off with the camera_aux_toggle button. In the middle of the right sector"
+   },
+   "screen": {
+    "uv_top_left": [
+     0.0,
+     0.0
+    ],
+    "uv_bottom_right": [
+     1.0,
+     1.0
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "corner_top_left_local": [
+     -0.4,
+     0.0,
+     -0.225
+    ],
+    "corner_bottom_right_local": [
+     0.4,
+     0.0,
+     0.225
+    ]
+   }
+  },
+  {
+   "name": "Screen_camera_main",
+   "role": "screen",
+   "id": "camera_main",
+   "parent": "Screen_Array",
+   "position": [
+    -0.47,
+    1.3359,
+    -0.4712
+   ],
+   "rotation_xyzw": [
+    0.62796,
+    0.0,
+    0.0,
+    0.77825
+   ],
+   "extras": {
+    "width_m": 0.88,
+    "height_m": 0.495,
+    "aspect": 1.7778,
+    "use": "Main camera: the selected exterior feed, with room for a picture-in-picture inset"
+   },
+   "screen": {
+    "uv_top_left": [
+     0.0,
+     0.0
+    ],
+    "uv_bottom_right": [
+     1.0,
+     1.0
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "corner_top_left_local": [
+     -0.44,
+     0.0,
+     -0.2475
+    ],
+    "corner_bottom_right_local": [
+     0.44,
+     0.0,
+     0.2475
+    ]
+   }
+  },
+  {
+   "name": "Screen_radar",
+   "role": "screen",
+   "id": "radar",
+   "parent": "Screen_Array",
+   "position": [
+    0.4,
+    1.3359,
+    -0.4712
+   ],
+   "rotation_xyzw": [
+    0.62796,
+    0.0,
+    0.0,
+    0.77825
+   ],
+   "extras": {
+    "width_m": 0.5,
+    "height_m": 0.5,
+    "aspect": 1.0,
+    "use": "Shared radar and the selected contact"
+   },
+   "screen": {
+    "uv_top_left": [
+     0.0,
+     0.0
+    ],
+    "uv_bottom_right": [
+     1.0,
+     1.0
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "corner_top_left_local": [
+     -0.25,
+     0.0,
+     -0.25
+    ],
+    "corner_bottom_right_local": [
+     0.25,
+     0.0,
+     0.25
+    ]
+   }
+  },
+  {
+   "name": "Screen_status",
+   "role": "screen",
+   "id": "status",
+   "parent": "Screen_Array",
+   "position": [
+    0.0,
+    1.6877,
+    -0.5473
+   ],
+   "rotation_xyzw": [
+    0.62796,
+    0.0,
+    0.0,
+    0.77825
+   ],
+   "extras": {
+    "width_m": 1.6,
+    "height_m": 0.07,
+    "aspect": 22.8571,
+    "use": "Status strip: reactor stage, lock state, readiness and critical alerts, always visible"
+   },
+   "screen": {
+    "uv_top_left": [
+     0.0,
+     0.0
+    ],
+    "uv_bottom_right": [
+     1.0,
+     1.0
+    ],
+    "right": [
+     1,
+     0,
+     0
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ],
+    "out": [
+     0,
+     1,
+     0
+    ],
+    "corner_top_left_local": [
+     -0.8,
+     0.0,
+     -0.035
+    ],
+    "corner_bottom_right_local": [
+     0.8,
+     0.0,
+     0.035
+    ]
+   }
+  },
+  {
+   "name": "Screen_Array",
+   "role": "screen_array",
+   "id": "screen_array",
+   "parent": "CDC_Console_V2",
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {}
+  },
+  {
+   "name": "Stand_Point",
+   "role": "marker",
+   "id": "stand_point",
+   "parent": "CDC_Console_V2",
+   "position": [
+    0.0,
+    0.0,
+    1.65
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "floor-level place to stand up to, behind the center stop"
+   }
+  },
+  {
+   "name": "Stand_Point_Left",
+   "role": "marker",
+   "id": "stand_point_left",
+   "parent": "CDC_Console_V2",
+   "position": [
+    -2.8,
+    0.0,
+    1.65
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "floor-level place to stand up to, behind the left stop"
+   }
+  },
+  {
+   "name": "Stand_Point_Right",
+   "role": "marker",
+   "id": "stand_point_right",
+   "parent": "CDC_Console_V2",
+   "position": [
+    2.8,
+    0.0,
+    1.65
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "use": "floor-level place to stand up to, behind the right stop"
+   }
+  },
+  {
+   "name": "CDC_Console_V2",
+   "role": "console",
+   "id": "cdc_console_v2",
+   "parent": null,
+   "position": [
+    0,
+    0,
+    0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "extras": {
+    "note": "Greybox V2.2 of 2026-12-26: three sectors of 2.8 m, six screens, every socket and control available or reserved, the chair in its own file. Sizes provisional. Mirror it on the other flank by turning it 180 degrees about +Y, never by scaling.",
+    "rail_axis": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "rail_stops_m": [
+     -2.8,
+     0.0,
+     2.8
+    ],
+    "rail_limits_m": [
+     -2.8,
+     2.8
+    ],
+    "bench_footprint_m": [
+     -4.199999999999999,
+     4.199999999999999,
+     -0.22,
+     0.66
+    ],
+    "chair_footprint_m": [
+     -0.28,
+     0.28,
+     -1.2900000286102296,
+     -0.7100000286102295
+    ]
+   }
+  }
+ ]
+}

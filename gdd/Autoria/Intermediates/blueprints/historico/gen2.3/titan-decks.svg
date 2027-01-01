@@ -1,0 +1,786 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2740 2176" width="2740" height="2176" font-family="Segoe UI, Arial, sans-serif">
+<title>Titan class, generation 2.3: deck sections</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+<pattern id="armor" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(45)"><rect width="7" height="7" fill="#c3c9cf"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e979f" stroke-width="1.6"/></pattern>
+<style>text{fill:#222}.h{font-size:17px;font-weight:600;fill:#333}.lbl{font-size:13px;font-weight:600;fill:#444}.note{font-size:11.5px;fill:#555}.deck{font-size:12.5px;font-weight:600;fill:#666}
+.wep{fill:#eab3b3;stroke:#a33}.bay{fill:#dcdcdc;stroke:#888}.cargo{fill:#e6d8c6;stroke:#9a7d55}.hab{fill:#b7d2f2;stroke:#2f5f9e}.core{fill:#e8f0fb;stroke:#2f5f9e}.arm{fill:#d9a3b4;stroke:#7a2340}.eroom{fill:#e6f59a;stroke:#6f8a12}.shop{fill:#f0c9a8;stroke:#a35a24}.ammo{fill:#f5d29c;stroke:#b0701a}.hot{fill:#d2b0e0;stroke:#6a3a80}
+.buf{fill:#aee2d9;stroke:#2a8577}.sen{fill:#fff1a8;stroke:#9a8400}.wshop{fill:#bccbe0;stroke:#3f5878}.eng{fill:#d3e6b5;stroke:#5b7f2a}.spare{fill:#fff;stroke:#777;stroke-dasharray:6 3}.shield{fill:#e0a93c;stroke:#8a6414;stroke-width:1}.commons{fill:#ffd98a;stroke:#d98a00;stroke-width:2}.slot{stroke-width:2.6}
+.hull{fill:#f6f6f6;stroke:#333;stroke-width:4;stroke-linejoin:round}.line{fill:none;stroke:#333;stroke-width:4;stroke-linejoin:round}.armor{fill:url(#armor);stroke:#777;stroke-width:.8}.grid{stroke:#c4c4c4;stroke-width:1;fill:none}
+.cit{fill:none;stroke:#c0392b;stroke-width:2.6;stroke-dasharray:11 5}.ghost{fill:none;stroke:#888;stroke-dasharray:3 3}.path{fill:#e8f0fb;stroke:#2f5f9e;stroke-width:1}.dock{fill:#cfcaff;stroke:#4a3fb5}.ring{fill:#0d9488;fill-opacity:.28;stroke:#0b6b62;stroke-width:2.4}.lock{fill:#e11dff;stroke:#fff;stroke-width:1.3}.port{fill:#4a3fb5;stroke:#fff;stroke-width:1.5}.gun{fill:#5a1414}.icp{fill:#fff;stroke:#b3261e;stroke-width:2.6}.pdc{fill:#555}.thr{fill:#48c7ea;stroke:#14788f}
+.rA{fill:none;stroke:#555;stroke-width:2;stroke-dasharray:8 4}.feed{fill:none;stroke:#8a5a1a;stroke-width:1.8;stroke-dasharray:2 3}.pw{fill:none;stroke:#5b7f2a;stroke-width:2.4}.rm{fill:none;stroke:#1f6fb0;stroke-width:2.4}.noz{fill:#6a3a80}.exit{fill:none;stroke:#222;stroke-width:1.4;stroke-dasharray:5 3}.rad{stroke:#2a8577;stroke-width:2}</style></defs>
+<rect width="2740" height="2176" fill="#fff"/>
+<text x="20.0" y="32.0" font-size="17.0" text-anchor="start" class="h">Titan class, generation 2.3: deck sections</text>
+<text x="20.0" y="52.0" font-size="12.0" text-anchor="start" class="note">APPROVED by the owner on 2026-12-18. Generation 2.3: a far larger top gun that also balances the ship, passive sensor arrays and active lock directors. The rest as approved on 2026-12-18 (generation 2.2). To scale, from assets/titan/source/fuso_layout.py.</text>
+<text x="20.0" y="78.0" font-size="13.0" text-anchor="start" class="lbl">Lengthwise section, 100 m to the right of the centerline</text>
+<text x="20.0" y="95.0" font-size="12.0" text-anchor="start" class="note">Solid blocks are cut by the section. Dotted outlines are farther out. Deck height: 154 m. Hatched: pseudo decks, armor only.</text>
+<polygon points="170.0,247.6 314.0,230.8 650.0,210.4 914.0,194.8 1226.0,156.4 1850.0,156.4 2090.0,199.6 2210.0,204.4 2450.0,208.0 2450.0,316.0 2210.0,319.6 2090.0,324.4 1850.0,367.6 1226.0,367.6 914.0,329.2 650.0,313.6 314.0,293.2 170.0,276.4" class="hull"/>
+<polygon points="170.0,247.6 314.0,230.8 650.0,210.4 914.0,194.8 1226.0,156.4 1850.0,156.4 2090.0,199.6 2210.0,204.4 2450.0,208.0 2450.0,214.8 2210.0,211.6 2090.0,207.4 1850.0,169.6 1226.0,169.6 914.0,203.2 650.0,216.8 314.0,234.7 170.0,249.4" class="armor"/>
+<polygon points="170.0,276.4 314.0,293.2 650.0,313.6 914.0,329.2 1226.0,367.6 1850.0,367.6 2090.0,324.4 2210.0,319.6 2450.0,316.0 2450.0,309.2 2210.0,312.4 2090.0,316.6 1850.0,354.4 1226.0,354.4 914.0,320.8 650.0,307.1 314.0,289.3 170.0,274.6" class="armor"/>
+<line x1="230.0" y1="243.5" x2="2450.0" y2="243.5" class="grid"/>
+<line x1="230.0" y1="280.5" x2="2450.0" y2="280.5" class="grid"/>
+<line x1="849.2" y1="206.6" x2="2082.8" y2="206.6" class="grid"/>
+<line x1="849.2" y1="317.4" x2="2082.8" y2="317.4" class="grid"/>
+<rect x="1552.8" y="205.0" width="162.4" height="113.9" class="ghost" />
+<rect x="1453.2" y="205.0" width="62.8" height="40.0" class="ghost" />
+<rect x="1453.2" y="242.0" width="62.8" height="40.0" class="ghost" />
+<rect x="1453.2" y="279.0" width="62.8" height="40.0" class="ghost" />
+<rect x="1453.2" y="205.0" width="62.8" height="40.0" class="ghost" />
+<rect x="1453.2" y="242.0" width="62.8" height="40.0" class="ghost" />
+<rect x="1453.2" y="279.0" width="62.8" height="40.0" class="ghost" />
+<rect x="1752.0" y="205.0" width="29.2" height="40.0" class="ghost" />
+<rect x="1752.0" y="242.0" width="29.2" height="40.0" class="ghost" />
+<rect x="1752.0" y="279.0" width="29.2" height="40.0" class="ghost" />
+<rect x="1752.0" y="205.0" width="29.2" height="40.0" class="ghost" />
+<rect x="1752.0" y="242.0" width="29.2" height="40.0" class="ghost" />
+<rect x="1752.0" y="279.0" width="29.2" height="40.0" class="ghost" />
+<rect x="993.6" y="205.0" width="53.2" height="113.9" class="ghost" />
+<rect x="1047.6" y="205.0" width="53.2" height="113.9" class="ghost" />
+<rect x="1101.6" y="205.0" width="53.2" height="113.9" class="ghost" />
+<rect x="1155.6" y="205.0" width="53.2" height="113.9" class="ghost" />
+<rect x="1867.2" y="205.0" width="53.2" height="113.9" class="ghost" />
+<rect x="1921.2" y="205.0" width="53.2" height="113.9" class="ghost" />
+<rect x="1975.2" y="205.0" width="53.2" height="113.9" class="ghost" />
+<rect x="2029.2" y="205.0" width="53.2" height="113.9" class="ghost" />
+<rect x="828.0" y="228.8" width="155.2" height="66.4" class="ghost" />
+<rect x="612.0" y="233.6" width="184.0" height="56.8" class="ghost" />
+<rect x="2083.2" y="236.0" width="128.8" height="52.0" class="ghost" />
+<rect x="302.0" y="260.3" width="936.0" height="3.4" class="path" />
+<rect x="1838.0" y="260.3" width="242.4" height="3.4" class="path" />
+<rect x="1257.2" y="244.0" width="80.8" height="73.0" class="wshop" />
+<rect x="1345.2" y="244.0" width="80.8" height="73.0" class="wshop" />
+<rect x="1433.2" y="244.0" width="80.8" height="73.0" class="wshop" />
+<rect x="1754.0" y="244.0" width="57.6" height="73.0" class="wshop" />
+<rect x="1257.2" y="207.0" width="80.8" height="36.0" class="wshop" />
+<rect x="1345.2" y="207.0" width="80.8" height="36.0" class="wshop" />
+<rect x="1433.2" y="207.0" width="80.8" height="36.0" class="wshop" />
+<rect x="1754.0" y="207.0" width="57.6" height="36.0" class="wshop" />
+<rect x="1206.8" y="244.0" width="50.4" height="73.0" class="path" />
+<rect x="1811.6" y="244.0" width="57.6" height="73.0" class="path" />
+<rect x="1526.0" y="207.0" width="43.2" height="36.0" class="hab" />
+<text x="1547.6" y="222.8" font-size="8.9" text-anchor="middle" font-weight="600">LIFE</text>
+<text x="1547.6" y="233.5" font-size="8.9" text-anchor="middle" fill="#444">SUPPORT</text>
+<rect x="1576.4" y="207.0" width="33.6" height="36.0" class="hab" />
+<text x="1595.9" y="225.0" font-size="7.7" text-anchor="middle" font-weight="600" transform="rotate(-90 1595.9 225.0)">MEDICAL</text>
+<rect x="1617.2" y="207.0" width="33.6" height="36.0" class="core" />
+<text x="1634.0" y="228.9" font-size="11.0" text-anchor="middle" font-weight="600">CDC</text>
+<rect x="1658.0" y="207.0" width="38.4" height="36.0" class="hab" />
+<rect x="1703.6" y="207.0" width="38.4" height="36.0" class="hab" />
+<rect x="1526.0" y="244.0" width="43.2" height="36.0" class="eroom" />
+<rect x="1576.4" y="244.0" width="31.2" height="36.0" class="eroom" />
+<rect x="1614.8" y="257.3" width="38.4" height="22.7" class="core" />
+<text x="1634.0" y="272.5" font-size="11.0" text-anchor="middle" font-weight="600">CDC</text>
+<rect x="1674.8" y="244.0" width="28.8" height="11.9" class="core" />
+<rect x="1710.8" y="244.0" width="31.2" height="36.0" class="arm" />
+<text x="1729.6" y="262.0" font-size="9.0" text-anchor="middle" font-weight="600" transform="rotate(-90 1729.6 262.0)">ARMORY</text>
+<rect x="1526.0" y="281.0" width="28.8" height="36.0" class="hab" />
+<rect x="1562.0" y="281.0" width="28.8" height="36.0" class="hab" />
+<rect x="1598.0" y="281.0" width="72.0" height="36.0" class="commons" />
+<text x="1634.0" y="296.2" font-size="11.0" text-anchor="middle" font-weight="600">★ CREW</text>
+<text x="1634.0" y="309.4" font-size="11.0" text-anchor="middle" fill="#444">COMMONS</text>
+<rect x="1677.2" y="281.0" width="28.8" height="36.0" class="hab" />
+<rect x="1713.2" y="281.0" width="28.8" height="36.0" class="hab" />
+<rect x="1274.0" y="174.4" width="62.4" height="28.8" class="eng" />
+<rect x="1274.0" y="320.8" width="62.4" height="28.8" class="eng" />
+<rect x="1562.0" y="174.4" width="144.0" height="28.8" class="eng" />
+<text x="1634.0" y="192.7" font-size="11.0" text-anchor="middle" font-weight="600">POWER DISTRIB. A</text>
+<rect x="1562.0" y="320.8" width="144.0" height="28.8" class="eng" />
+<text x="1608.8" y="338.4" font-size="9.1" text-anchor="middle" font-weight="600">POWER DISTRIB. B</text>
+<rect x="1715.6" y="174.4" width="114.0" height="28.8" class="eng" />
+<text x="1772.6" y="192.7" font-size="11.0" text-anchor="middle" font-weight="600">COOLING PLANT</text>
+<rect x="1715.6" y="320.8" width="114.0" height="28.8" class="eng" />
+<text x="1772.6" y="339.1" font-size="11.0" text-anchor="middle" font-weight="600">HYDRAULIC PLANT</text>
+<rect x="995.6" y="244.0" width="92.4" height="73.0" class="bay" />
+<rect x="1095.2" y="244.0" width="111.6" height="73.0" class="bay" />
+<rect x="1869.2" y="244.0" width="111.6" height="73.0" class="bay" />
+<rect x="1988.0" y="244.0" width="92.4" height="73.0" class="bay" />
+<rect x="995.6" y="207.0" width="92.4" height="36.0" class="cargo" />
+<rect x="1965.2" y="207.0" width="38.4" height="36.0" class="path" />
+<rect x="981.2" y="210.4" width="14.4" height="32.6" class="path" />
+<rect x="1869.2" y="207.0" width="96.0" height="36.0" class="cargo" />
+<rect x="2003.6" y="207.0" width="76.8" height="36.0" class="cargo" />
+<rect x="830.0" y="210.4" width="151.2" height="103.2" class="path" />
+<text x="905.6" y="252.7" font-size="11.0" text-anchor="middle" font-weight="600">LOADING</text>
+<text x="905.6" y="265.9" font-size="11.0" text-anchor="middle" fill="#444">HALL</text>
+<text x="905.6" y="279.1" font-size="11.0" text-anchor="middle" fill="#444">L2–L4</text>
+<rect x="614.0" y="244.0" width="59.2" height="36.0" class="ammo" />
+<text x="643.6" y="254.2" font-size="9.2" text-anchor="middle" font-weight="600">FRONT</text>
+<text x="643.6" y="265.2" font-size="9.2" text-anchor="middle" fill="#444">MAGAZINE</text>
+<text x="643.6" y="276.2" font-size="9.2" text-anchor="middle" fill="#444">L3</text>
+<rect x="680.4" y="244.0" width="59.2" height="36.0" class="eng" />
+<text x="710.0" y="254.4" font-size="8.9" text-anchor="middle" font-weight="600">FRONT</text>
+<text x="710.0" y="265.1" font-size="8.9" text-anchor="middle" fill="#444">CAPACITORS</text>
+<text x="710.0" y="275.8" font-size="8.9" text-anchor="middle" fill="#444">L3</text>
+<rect x="746.8" y="244.0" width="59.2" height="36.0" class="eng" />
+<text x="776.4" y="254.2" font-size="9.2" text-anchor="middle" font-weight="600">FRONT</text>
+<text x="776.4" y="265.2" font-size="9.2" text-anchor="middle" fill="#444">COOLING</text>
+<text x="776.4" y="276.2" font-size="9.2" text-anchor="middle" fill="#444">L3</text>
+<rect x="1095.2" y="184.7" width="111.6" height="58.3" class="wep" />
+<text x="1151.0" y="204.5" font-size="11.0" text-anchor="middle" font-weight="600">TOP GUN</text>
+<text x="1151.0" y="217.7" font-size="11.0" text-anchor="middle" fill="#444">WELL</text>
+<text x="1151.0" y="230.9" font-size="11.0" text-anchor="middle" fill="#444">L1–L2</text>
+<rect x="443.6" y="244.0" width="158.4" height="36.0" class="spare slot" />
+<text x="522.8" y="259.2" font-size="11.0" text-anchor="middle" font-weight="600">LIGHT MODULES</text>
+<text x="522.8" y="272.4" font-size="11.0" text-anchor="middle" fill="#444">L3</text>
+<rect x="290.0" y="247.6" width="144.0" height="28.8" class="eng" />
+<text x="362.0" y="259.3" font-size="10.7" text-anchor="middle" font-weight="600">PITCH THRUSTER</text>
+<text x="362.0" y="272.2" font-size="10.7" text-anchor="middle" fill="#444">PLANT</text>
+<rect x="186.8" y="253.6" width="88.8" height="16.8" class="sen" />
+<text x="231.2" y="265.9" font-size="11.0" text-anchor="middle" font-weight="600">NOSE SENSORS</text>
+<rect x="2090.0" y="212.8" width="115.2" height="98.4" class="hot" />
+<text x="2147.6" y="252.7" font-size="11.0" text-anchor="middle" font-weight="600">FUSION</text>
+<text x="2147.6" y="265.9" font-size="11.0" text-anchor="middle" fill="#444">REACTOR</text>
+<text x="2147.6" y="279.1" font-size="11.0" text-anchor="middle" fill="#444">L2–L4</text>
+<rect x="2224.4" y="221.2" width="218.4" height="81.6" class="hot" />
+<text x="2333.6" y="259.2" font-size="11.0" text-anchor="middle" font-weight="600">DRIVE 3</text>
+<text x="2333.6" y="272.4" font-size="11.0" text-anchor="middle" fill="#444">L2–L4</text>
+<text x="1385.6" y="277.7" font-size="11.0" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#bccbe0;stroke-width:5px;stroke-linejoin:round">WORKSHOPS</text>
+<text x="1385.6" y="290.9" font-size="11.0" text-anchor="middle" fill="#444" style="paint-order:stroke;stroke:#bccbe0;stroke-width:5px;stroke-linejoin:round">L3–L4</text>
+<text x="1782.8" y="277.8" font-size="10.8" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#bccbe0;stroke-width:5px;stroke-linejoin:round">WORKSHOP</text>
+<text x="1782.8" y="290.7" font-size="10.8" text-anchor="middle" fill="#444" style="paint-order:stroke;stroke:#bccbe0;stroke-width:5px;stroke-linejoin:round">L3–L4</text>
+<text x="1385.6" y="228.9" font-size="11.0" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#bccbe0;stroke-width:5px;stroke-linejoin:round">STORES, MACHINE SHOPS</text>
+<text x="1782.8" y="228.9" font-size="11.0" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#bccbe0;stroke-width:5px;stroke-linejoin:round">STORES</text>
+<text x="1101.2" y="277.7" font-size="11.0" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#dcdcdc;stroke-width:5px;stroke-linejoin:round">HANGAR</text>
+<text x="1101.2" y="290.9" font-size="11.0" text-anchor="middle" fill="#444" style="paint-order:stroke;stroke:#dcdcdc;stroke-width:5px;stroke-linejoin:round">L3–L4</text>
+<text x="1974.8" y="277.7" font-size="11.0" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#dcdcdc;stroke-width:5px;stroke-linejoin:round">HANGAR</text>
+<text x="1974.8" y="290.9" font-size="11.0" text-anchor="middle" fill="#444" style="paint-order:stroke;stroke:#dcdcdc;stroke-width:5px;stroke-linejoin:round">L3–L4</text>
+<text x="1041.8" y="222.3" font-size="11.0" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#e6d8c6;stroke-width:5px;stroke-linejoin:round">CARGO BAY</text>
+<text x="1041.8" y="235.5" font-size="11.0" text-anchor="middle" fill="#444" style="paint-order:stroke;stroke:#e6d8c6;stroke-width:5px;stroke-linejoin:round">L2</text>
+<text x="1917.2" y="222.3" font-size="11.0" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#e6d8c6;stroke-width:5px;stroke-linejoin:round">CARGO BAY</text>
+<text x="1917.2" y="235.5" font-size="11.0" text-anchor="middle" fill="#444" style="paint-order:stroke;stroke:#e6d8c6;stroke-width:5px;stroke-linejoin:round">L2</text>
+<rect x="1653.2" y="265.7" width="1.9" height="1.9" class="" fill="#8a6d00"/>
+<rect x="1655.1" y="264.5" width="1.9" height="1.9" class="" fill="#8a6d00"/>
+<rect x="1657.0" y="263.2" width="1.9" height="1.9" class="" fill="#8a6d00"/>
+<rect x="1658.8" y="262.0" width="1.9" height="1.9" class="" fill="#8a6d00"/>
+<rect x="1660.7" y="260.8" width="6.6" height="1.9" class="" fill="#8a6d00"/>
+<rect x="1667.3" y="259.6" width="1.9" height="1.9" class="" fill="#8a6d00"/>
+<rect x="1669.2" y="258.3" width="1.9" height="1.9" class="" fill="#8a6d00"/>
+<rect x="1671.0" y="257.1" width="1.9" height="1.9" class="" fill="#8a6d00"/>
+<rect x="1672.9" y="255.9" width="1.9" height="1.9" class="" fill="#8a6d00"/>
+<polygon points="854.5,198.3 911.1,195.0 911.9,208.7 855.3,212.0" class="ring"/>
+<polygon points="854.5,198.3 911.1,195.0 911.2,196.9 854.6,200.2" class="shield"/>
+<line x1="882.8" y1="196.6" x2="882.8" y2="152.6" stroke="#888"/>
+<text x="882.8" y="148.6" font-size="11.5" text-anchor="middle" class="note">cargo ring</text>
+<polygon points="1974.1,178.7 2001.9,183.7 1997.4,209.1 1969.5,204.1" class="ring"/>
+<polygon points="1974.1,178.7 2001.9,183.7 2001.6,185.6 1973.7,180.6" class="shield"/>
+<line x1="1988.0" y1="181.2" x2="2088.0" y2="151.2" stroke="#888"/>
+<text x="2088.0" y="147.2" font-size="11.5" text-anchor="middle" class="note">cargo rings, 260 m to each side</text>
+<rect x="1233.2" y="168.9" width="609.6" height="186.2" class="cit" />
+<rect x="1238.0" y="170.6" width="600.0" height="3.4" class="path" />
+<rect x="1238.0" y="350.1" width="600.0" height="3.4" class="path" />
+<rect x="1238.0" y="170.6" width="3.8" height="182.9" class="path" />
+<rect x="1834.2" y="170.6" width="3.8" height="182.9" class="path" />
+<rect x="1655.6" y="317.9" width="30.0" height="36.0" class="dock" />
+<text x="1670.6" y="333.4" font-size="10.0" text-anchor="middle" font-weight="600">DOCK</text>
+<text x="1670.6" y="345.4" font-size="10.0" text-anchor="middle" fill="#444">HALL</text>
+<rect x="1673.0" y="353.9" width="6.0" height="13.7" class="dock" />
+<rect x="1670.0" y="366.6" width="12.0" height="5.0" class="port" />
+<line x1="1676.0" y1="374.6" x2="1676.0" y2="401.6" stroke="#4a3fb5" stroke-width="2" marker-start="url(#arrow)"/>
+<text x="1686.0" y="393.6" font-size="11.5" text-anchor="start" class="note">docking port, hidden behind its hatch until it is needed</text>
+<polygon points="2447.6,248.1 2464.4,247.1 2490.8,240.9 2526.8,232.2 2570.0,223.6 2570.0,300.4 2526.8,291.8 2490.8,283.1 2464.4,276.9 2447.6,275.9" class="noz"/>
+<rect x="2450.0" y="206.3" width="134.4" height="6.2" class="armor" />
+<line x1="2450.0" y1="206.3" x2="2584.4" y2="206.3" stroke="#333" stroke-width="3"/>
+<rect x="2450.0" y="311.4" width="134.4" height="6.2" class="armor" />
+<line x1="2450.0" y1="317.7" x2="2584.4" y2="317.7" stroke="#333" stroke-width="3"/>
+<rect x="2472.8" y="216.4" width="97.2" height="3.8" class="shield" />
+<rect x="2578.2" y="214.0" width="4.3" height="97.4" class="ghost" />
+<rect x="2062.0" y="186.1" width="8.0" height="8.0" class="pdc" />
+<rect x="2062.0" y="186.1" width="8.0" height="8.0" class="pdc" />
+<rect x="2562.4" y="197.0" width="8.0" height="8.0" class="pdc" />
+<rect x="2562.4" y="197.0" width="8.0" height="8.0" class="pdc" />
+<rect x="2562.4" y="284.4" width="8.0" height="8.0" class="pdc" />
+<rect x="2562.4" y="231.6" width="8.0" height="8.0" class="pdc" />
+<rect x="2386.0" y="279.6" width="8.0" height="8.0" class="pdc" />
+<rect x="2386.0" y="236.4" width="8.0" height="8.0" class="pdc" />
+<circle cx="1934.0" cy="166.3" r="5.5" class="icp"/>
+<circle cx="1934.0" cy="166.3" r="5.5" class="icp"/>
+<circle cx="2258.0" cy="262.0" r="5.5" class="icp"/>
+<circle cx="2493.2" cy="262.0" r="5.5" class="icp"/>
+<rect x="2062.0" y="329.9" width="8.0" height="8.0" class="pdc" />
+<rect x="2062.0" y="329.9" width="8.0" height="8.0" class="pdc" />
+<rect x="2562.4" y="319.0" width="8.0" height="8.0" class="pdc" />
+<rect x="2562.4" y="319.0" width="8.0" height="8.0" class="pdc" />
+<rect x="2562.4" y="284.4" width="8.0" height="8.0" class="pdc" />
+<rect x="2562.4" y="231.6" width="8.0" height="8.0" class="pdc" />
+<rect x="2386.0" y="279.6" width="8.0" height="8.0" class="pdc" />
+<rect x="2386.0" y="236.4" width="8.0" height="8.0" class="pdc" />
+<circle cx="1934.0" cy="357.7" r="5.5" class="icp"/>
+<circle cx="1934.0" cy="357.7" r="5.5" class="icp"/>
+<circle cx="2258.0" cy="262.0" r="5.5" class="icp"/>
+<circle cx="2493.2" cy="262.0" r="5.5" class="icp"/>
+<text x="2519.6" y="343.6" font-size="11.0" text-anchor="middle" class="note">shutter stored in the roof; dotted: closed</text>
+<rect x="1101.2" y="171.4" width="91.2" height="13.3" class="wep" />
+<polygon points="1106.0,171.4 1106.0,152.2 1132.4,139.7 1182.8,139.7 1202.0,153.4 1202.0,171.4" class="gun"/>
+<polygon points="1122.8,140.9 1074.8,140.0 1074.6,141.9 945.2,139.9 945.0,138.5 930.8,138.1 930.8,158.2 945.0,158.7 945.2,157.2 1074.6,163.0 1074.8,164.9 1122.8,166.9" class="gun"/>
+<line x1="930.8" y1="165.9" x2="122.0" y2="208.3" stroke="#b3261e" stroke-width="1.6" stroke-dasharray="9 5"/>
+<text x="530.0" y="152.6" font-size="11.5" text-anchor="middle" class="note">top gun, lowest line of fire</text>
+<polyline points="1257.2,216.4 1206.8,216.4" class="feed" />
+<polyline points="1274.0,188.8 1206.8,188.8" class="pw" />
+<circle cx="163.0" cy="262.0" r="5" class="lock"/>
+<circle cx="1204.4" cy="157.1" r="5" class="lock"/>
+<circle cx="1204.4" cy="157.1" r="5" class="lock"/>
+<circle cx="2243.6" cy="203.0" r="5" class="lock"/>
+<circle cx="2243.6" cy="203.0" r="5" class="lock"/>
+<circle cx="2243.6" cy="321.0" r="5" class="lock"/>
+<circle cx="2243.6" cy="321.0" r="5" class="lock"/>
+<line x1="1876.4" y1="362.8" x2="1876.4" y2="379.6" class="rad"/>
+<line x1="1888.4" y1="360.7" x2="1888.4" y2="377.5" class="rad"/>
+<line x1="1900.4" y1="358.5" x2="1900.4" y2="375.3" class="rad"/>
+<line x1="1912.4" y1="356.4" x2="1912.4" y2="373.2" class="rad"/>
+<line x1="1924.4" y1="354.2" x2="1924.4" y2="371.0" class="rad"/>
+<line x1="1936.4" y1="352.0" x2="1936.4" y2="368.8" class="rad"/>
+<line x1="1948.4" y1="349.9" x2="1948.4" y2="366.7" class="rad"/>
+<line x1="1960.4" y1="347.7" x2="1960.4" y2="364.5" class="rad"/>
+<line x1="1972.4" y1="345.6" x2="1972.4" y2="362.4" class="rad"/>
+<line x1="1984.4" y1="343.4" x2="1984.4" y2="360.2" class="rad"/>
+<line x1="1996.4" y1="341.2" x2="1996.4" y2="358.0" class="rad"/>
+<line x1="2008.4" y1="339.1" x2="2008.4" y2="355.9" class="rad"/>
+<text x="2018.0" y="357.2" font-size="11.5" text-anchor="start" class="note">radiators, extended</text>
+<polygon points="458.0,221.3 590.0,213.3 590.0,208.8 458.0,216.8" class="sen"/>
+<polygon points="458.0,302.7 590.0,310.7 590.0,315.2 458.0,307.2" class="sen"/>
+<polygon points="297.9,232.9 294.1,223.3 321.9,223.3 318.1,232.9" class="thr"/>
+<polygon points="297.9,291.1 294.1,300.7 321.9,300.7 318.1,291.1" class="thr"/>
+<polygon points="333.9,230.4 330.1,220.8 357.9,220.8 354.1,230.4" class="thr"/>
+<polygon points="333.9,293.6 330.1,303.2 357.9,303.2 354.1,293.6" class="thr"/>
+<polygon points="369.9,228.2 366.1,218.6 393.9,218.6 390.1,228.2" class="thr"/>
+<polygon points="369.9,295.8 366.1,305.4 393.9,305.4 390.1,295.8" class="thr"/>
+<polygon points="405.9,226.0 402.1,216.4 429.9,216.4 426.1,226.0" class="thr"/>
+<polygon points="405.9,298.0 402.1,307.6 429.9,307.6 426.1,298.0" class="thr"/>
+<polygon points="2289.9,207.2 2286.1,197.6 2313.9,197.6 2310.1,207.2" class="thr"/>
+<polygon points="2289.9,316.8 2286.1,326.4 2313.9,326.4 2310.1,316.8" class="thr"/>
+<polygon points="2325.9,207.7 2322.1,198.1 2349.9,198.1 2346.1,207.7" class="thr"/>
+<polygon points="2325.9,316.3 2322.1,325.9 2349.9,325.9 2346.1,316.3" class="thr"/>
+<polygon points="2361.9,208.3 2358.1,198.7 2385.9,198.7 2382.1,208.3" class="thr"/>
+<polygon points="2361.9,315.7 2358.1,325.3 2385.9,325.3 2382.1,315.7" class="thr"/>
+<polygon points="2397.9,208.8 2394.1,199.2 2421.9,199.2 2418.1,208.8" class="thr"/>
+<polygon points="2397.9,315.2 2394.1,324.8 2421.9,324.8 2418.1,315.2" class="thr"/>
+<line x1="1041.8" y1="317.0" x2="1041.8" y2="361.7" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1051.8" y="356.9" font-size="11.5" text-anchor="start" class="note">exit</text>
+<line x1="1151.0" y1="317.0" x2="1151.0" y2="375.2" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1161.0" y="370.4" font-size="11.5" text-anchor="start" class="note">exit</text>
+<line x1="1925.0" y1="317.0" x2="1925.0" y2="370.9" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1935.0" y="366.1" font-size="11.5" text-anchor="start" class="note">exit</text>
+<line x1="2034.2" y1="317.0" x2="2034.2" y2="351.2" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="2044.2" y="346.4" font-size="11.5" text-anchor="start" class="note">exit</text>
+<text x="130.0" y="192.1" font-size="12.5" text-anchor="end" class="deck">L1</text>
+<line x1="136" y1="188.1" x2="1051.6" y2="188.1" stroke="#ddd"/>
+<text x="130.0" y="229.0" font-size="12.5" text-anchor="end" class="deck">L2</text>
+<line x1="136" y1="225.0" x2="492.4" y2="225.0" stroke="#ddd"/>
+<text x="130.0" y="266.0" font-size="12.5" text-anchor="end" class="deck">L3</text>
+<line x1="136" y1="262.0" x2="166.0" y2="262.0" stroke="#ddd"/>
+<text x="130.0" y="303.0" font-size="12.5" text-anchor="end" class="deck">L4</text>
+<line x1="136" y1="299.0" x2="492.4" y2="299.0" stroke="#ddd"/>
+<text x="130.0" y="339.9" font-size="12.5" text-anchor="end" class="deck">L5</text>
+<line x1="136" y1="335.9" x2="1051.6" y2="335.9" stroke="#ddd"/>
+<text x="1538.0" y="146.4" font-size="11.5" text-anchor="middle" class="note">route A, on L1</text>
+<text x="1538.0" y="385.6" font-size="11.5" text-anchor="middle" class="note">route B, on L5</text>
+<text x="482.0" y="199.6" font-size="11.5" text-anchor="middle" class="note">corridor on L3</text>
+<text x="20.0" y="420.0" font-size="13.0" text-anchor="start" class="lbl">◀ FRONT</text>
+<text x="2720.0" y="420.0" font-size="13.0" text-anchor="end" class="lbl">BACK ▶</text>
+<rect x="170.0" y="400.0" width="120.0" height="5.0" class="" fill="#333"/>
+<rect x="290.0" y="400.0" width="120.0" height="5.0" class="" fill="#fff" stroke="#333"/>
+<text x="170.0" y="419.0" font-size="11.0" text-anchor="middle" >0</text>
+<text x="410.0" y="419.0" font-size="11.0" text-anchor="middle" >1 km</text>
+<polygon points="480.0,403.0 493.4,399.5 520.8,399.5 528.0,401.0 528.0,405.0 520.8,406.5 493.4,406.5" class="bay"/>
+<text x="536.0" y="408.0" font-size="11.0" text-anchor="start" >200 m destroyer</text>
+<text x="20.0" y="470.0" font-size="13.0" text-anchor="start" class="lbl">Cross-sections, seen from behind</text>
+<text x="20.0" y="487.0" font-size="12.0" text-anchor="start" class="note">Left flank on the left, right flank on the right. All five at the same scale.</text>
+<text x="270.0" y="526.0" font-size="12.5" text-anchor="middle" class="lbl">Front weapons</text>
+<text x="270.0" y="541.0" font-size="11.0" text-anchor="middle" class="note">x = -2.8 km from the middle of the ship</text>
+<polygon points="456.3,657.6 437.8,639.1 102.2,639.1 83.7,657.6 83.7,732.4 102.2,750.9 437.8,750.9 456.3,732.4" class="hull"/>
+<polygon points="102.2,639.1 437.8,639.1 444.8,646.1 95.2,646.1" class="armor"/>
+<polygon points="102.2,750.9 437.8,750.9 444.8,743.9 95.2,743.9" class="armor"/>
+<line x1="83.7" y1="676.1" x2="456.3" y2="676.1" class="grid"/>
+<line x1="83.7" y1="713.9" x2="456.3" y2="713.9" class="grid"/>
+<rect x="279.8" y="676.6" width="98.0" height="36.8" class="eng" />
+<text x="328.8" y="692.4" font-size="10.5" text-anchor="middle" font-weight="600">FRONT</text>
+<text x="328.8" y="705.0" font-size="10.5" text-anchor="middle" fill="#444">CAPACITORS</text>
+<rect x="162.2" y="676.6" width="98.0" height="36.8" class="eng" />
+<text x="211.2" y="692.4" font-size="10.5" text-anchor="middle" font-weight="600">FRONT</text>
+<text x="211.2" y="705.0" font-size="10.5" text-anchor="middle" fill="#444">CAPACITORS</text>
+<rect x="387.6" y="668.0" width="42.9" height="53.9" class="wep" />
+<text x="411.3" y="695.0" font-size="6.4" text-anchor="middle" font-weight="600" transform="rotate(-90 411.3 695.0)">FRONT WEAPONS</text>
+<rect x="109.5" y="668.0" width="42.9" height="53.9" class="wep" />
+<text x="133.2" y="695.0" font-size="6.4" text-anchor="middle" font-weight="600" transform="rotate(-90 133.2 695.0)">FRONT WEAPONS</text>
+<rect x="453.9" y="677.9" width="9.8" height="34.3" class="gun" />
+<rect x="461.2" y="691.6" width="61.2" height="6.9" class="gun" />
+<rect x="76.3" y="677.9" width="9.8" height="34.3" class="gun" />
+<rect x="17.5" y="691.6" width="61.2" height="6.9" class="gun" />
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(447.0,648.3) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(447.0,741.7) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(93.0,648.3) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(93.0,741.7) rotate(45)"/>
+<text x="775.0" y="526.0" font-size="12.5" text-anchor="middle" class="lbl">Top gun, hangars and cargo, in front of the citadel</text>
+<text x="775.0" y="541.0" font-size="11.0" text-anchor="middle" class="note">x = -1.0 km from the middle of the ship</text>
+<polygon points="995.0,627.2 965.8,598.1 584.2,598.1 555.0,627.2 555.0,762.8 584.2,791.9 965.8,791.9 995.0,762.8" class="hull"/>
+<polygon points="584.2,598.1 965.8,598.1 978.0,610.2 572.0,610.2" class="armor"/>
+<polygon points="584.2,791.9 965.8,791.9 978.0,779.8 572.0,779.8" class="armor"/>
+<line x1="555.0" y1="676.1" x2="995.0" y2="676.1" class="grid"/>
+<line x1="555.0" y1="713.9" x2="995.0" y2="713.9" class="grid"/>
+<line x1="555.0" y1="638.4" x2="995.0" y2="638.4" class="grid"/>
+<line x1="555.0" y1="751.6" x2="995.0" y2="751.6" class="grid"/>
+<rect x="784.8" y="676.6" width="107.8" height="74.5" class="bay" />
+<rect x="657.4" y="676.6" width="107.8" height="74.5" class="bay" />
+<rect x="842.4" y="638.9" width="50.2" height="36.8" class="cargo" />
+<rect x="657.4" y="638.9" width="50.2" height="36.8" class="cargo" />
+<rect x="902.4" y="638.9" width="41.6" height="112.2" class="ammo slot" />
+<rect x="606.0" y="638.9" width="41.6" height="112.2" class="ammo slot" />
+<rect x="715.0" y="616.1" width="120.0" height="59.5" class="wep" />
+<text x="775.0" y="643.3" font-size="10.5" text-anchor="middle" font-weight="600">TOP GUN</text>
+<text x="775.0" y="655.9" font-size="10.5" text-anchor="middle" fill="#444">WELL</text>
+<text x="838.7" y="717.5" font-size="10.5" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#dcdcdc;stroke-width:5px;stroke-linejoin:round">HANGAR</text>
+<text x="711.3" y="717.5" font-size="10.5" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#dcdcdc;stroke-width:5px;stroke-linejoin:round">HANGAR</text>
+<text x="867.5" y="660.2" font-size="8.2" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#e6d8c6;stroke-width:5px;stroke-linejoin:round">CARGO BAY</text>
+<text x="682.5" y="660.2" font-size="8.2" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#e6d8c6;stroke-width:5px;stroke-linejoin:round">CARGO BAY</text>
+<text x="926.9" y="695.0" font-size="10.5" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#f5d29c;stroke-width:5px;stroke-linejoin:round" transform="rotate(-90 926.9 695.0)">PDC MAGAZINE</text>
+<text x="630.5" y="695.0" font-size="10.5" text-anchor="middle" font-weight="600" style="paint-order:stroke;stroke:#f5d29c;stroke-width:5px;stroke-linejoin:round" transform="rotate(-90 630.5 695.0)">PDC MAGAZINE</text>
+<rect x="728.5" y="602.5" width="93.1" height="13.6" class="wep" />
+<polygon points="750.5,602.5 743.1,582.9 743.1,570.2 806.9,570.2 806.9,582.9 799.5,602.5" class="gun"/>
+<circle cx="775.0" cy="585.4" r="10.3" fill="#fff"/>
+<line x1="838.7" y1="751.6" x2="838.7" y2="814.0" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="711.3" y1="751.6" x2="711.3" y2="814.0" stroke="#555" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="775.0" y="817.9" font-size="11.5" text-anchor="middle" class="note">exits</text>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(980.4,612.6) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(980.4,777.4) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(569.6,612.6) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(569.6,777.4) rotate(45)"/>
+<text x="1405.0" y="526.0" font-size="12.5" text-anchor="middle" class="lbl">Main turrets and crew district</text>
+<text x="1405.0" y="541.0" font-size="11.0" text-anchor="middle" class="note">x = +1.1 km from the middle of the ship</text>
+<polygon points="1630.4,619.0 1598.5,587.2 1211.5,587.2 1179.6,619.0 1179.6,771.0 1211.5,802.8 1598.5,802.8 1630.4,771.0" class="hull"/>
+<polygon points="1211.5,587.2 1598.5,587.2 1612.0,600.7 1198.0,600.7" class="armor"/>
+<polygon points="1211.5,802.8 1598.5,802.8 1612.0,789.3 1198.0,789.3" class="armor"/>
+<line x1="1179.6" y1="676.1" x2="1630.4" y2="676.1" class="grid"/>
+<line x1="1179.6" y1="713.9" x2="1630.4" y2="713.9" class="grid"/>
+<line x1="1179.6" y1="638.4" x2="1630.4" y2="638.4" class="grid"/>
+<line x1="1179.6" y1="751.6" x2="1630.4" y2="751.6" class="grid"/>
+<rect x="1478.5" y="638.9" width="147.0" height="112.2" class="wep" />
+<rect x="1556.9" y="638.9" width="73.5" height="112.2" class="wep" style="fill:#d98f8f"/>
+<text x="1593.7" y="693.0" font-size="8.0" text-anchor="middle" font-weight="600">TURRET BASE</text>
+<text x="1593.7" y="702.6" font-size="8.0" text-anchor="middle" fill="#444">with the motor</text>
+<text x="1517.7" y="692.4" font-size="10.5" text-anchor="middle" font-weight="600">MACHINERY,</text>
+<text x="1517.7" y="705.0" font-size="10.5" text-anchor="middle" fill="#444">FEEDERS</text>
+<rect x="1184.5" y="638.9" width="147.0" height="112.2" class="wep" />
+<rect x="1179.6" y="638.9" width="73.5" height="112.2" class="wep" style="fill:#d98f8f"/>
+<text x="1216.3" y="693.0" font-size="8.0" text-anchor="middle" font-weight="600">TURRET BASE</text>
+<text x="1216.3" y="702.6" font-size="8.0" text-anchor="middle" fill="#444">with the motor</text>
+<text x="1292.3" y="692.4" font-size="10.5" text-anchor="middle" font-weight="600">MACHINERY,</text>
+<text x="1292.3" y="705.0" font-size="10.5" text-anchor="middle" fill="#444">FEEDERS</text>
+<rect x="1409.4" y="638.9" width="34.3" height="36.8" class="core" />
+<text x="1426.6" y="659.7" font-size="6.9" text-anchor="middle" font-weight="600">CDC EQ.</text>
+<rect x="1366.3" y="638.9" width="34.3" height="36.8" class="core" />
+<text x="1383.4" y="659.7" font-size="6.9" text-anchor="middle" font-weight="600">CDC EQ.</text>
+<rect x="1380.5" y="690.2" width="49.0" height="23.2" class="core" />
+<text x="1405.0" y="705.5" font-size="10.5" text-anchor="middle" font-weight="600">CDC</text>
+<rect x="1437.8" y="676.6" width="38.2" height="36.8" class="shop" />
+<text x="1456.9" y="698.7" font-size="10.5" text-anchor="middle" font-weight="600">MECH.</text>
+<rect x="1334.0" y="676.6" width="38.2" height="36.8" class="shop" />
+<text x="1353.1" y="698.7" font-size="10.5" text-anchor="middle" font-weight="600">MECH.</text>
+<rect x="1366.3" y="714.4" width="77.4" height="36.8" class="commons" />
+<text x="1405.0" y="736.4" font-size="10.5" text-anchor="middle" font-weight="600">★</text>
+<rect x="1449.8" y="638.9" width="26.2" height="36.8" class="eng" />
+<text x="1462.9" y="659.7" font-size="7.0" text-anchor="middle" font-weight="600">POWER</text>
+<rect x="1334.0" y="638.9" width="26.2" height="36.8" class="eng" />
+<text x="1347.1" y="659.7" font-size="7.0" text-anchor="middle" font-weight="600">POWER</text>
+<rect x="1449.8" y="714.4" width="26.2" height="36.8" class="eng" />
+<text x="1465.7" y="732.7" font-size="7.9" text-anchor="middle" font-weight="600" transform="rotate(-90 1465.7 732.7)">COOLING</text>
+<rect x="1334.0" y="714.4" width="26.2" height="36.8" class="eng" />
+<text x="1349.8" y="732.7" font-size="7.9" text-anchor="middle" font-weight="600" transform="rotate(-90 1349.8 732.7)">COOLING</text>
+<rect x="1414.8" y="605.6" width="58.8" height="29.4" class="eng" />
+<text x="1444.2" y="624.0" font-size="10.5" text-anchor="middle" font-weight="600">POWER A</text>
+<rect x="1336.4" y="605.6" width="58.8" height="29.4" class="eng" />
+<text x="1365.8" y="624.0" font-size="10.5" text-anchor="middle" font-weight="600">POWER A</text>
+<rect x="1414.8" y="755.0" width="58.8" height="29.4" class="eng" />
+<text x="1444.2" y="773.4" font-size="10.5" text-anchor="middle" font-weight="600">POWER B</text>
+<rect x="1336.4" y="755.0" width="58.8" height="29.4" class="eng" />
+<text x="1365.8" y="773.4" font-size="10.5" text-anchor="middle" font-weight="600">POWER B</text>
+<rect x="1625.5" y="628.9" width="6.9" height="132.3" class="gun" />
+<polygon points="1632.4,658.2 1653.9,665.6 1653.9,724.4 1632.4,731.8" class="gun"/>
+<rect x="1645.1" y="709.0" width="129.9" height="8.8" class="gun" />
+<rect x="1645.1" y="690.6" width="129.9" height="8.8" class="gun" />
+<rect x="1645.1" y="672.2" width="129.9" height="8.8" class="gun" />
+<rect x="1177.6" y="628.9" width="6.9" height="132.3" class="gun" />
+<polygon points="1177.6,658.2 1156.1,665.6 1156.1,724.4 1177.6,731.8" class="gun"/>
+<rect x="1035.0" y="709.0" width="129.9" height="8.8" class="gun" />
+<rect x="1035.0" y="690.6" width="129.9" height="8.8" class="gun" />
+<rect x="1035.0" y="672.2" width="129.9" height="8.8" class="gun" />
+<rect x="1181.6" y="599.9" width="446.9" height="190.1" class="cit" />
+<rect x="1396.4" y="752.1" width="17.2" height="36.8" class="ghost" />
+<rect x="1402.1" y="788.8" width="5.9" height="14.0" class="ghost" />
+<text x="1405.0" y="822.8" font-size="11.5" text-anchor="middle" class="note">dotted: dock hall and docking port, 175 m behind this cut</text>
+<rect x="1401.3" y="601.7" width="7.3" height="3.4" class="path" />
+<rect x="1401.3" y="784.9" width="7.3" height="3.4" class="path" />
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(1614.5,603.1) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(1614.5,786.9) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(1195.5,603.1) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(1195.5,786.9) rotate(45)"/>
+<text x="2025.0" y="526.0" font-size="12.5" text-anchor="middle" class="lbl">Five drives</text>
+<text x="2025.0" y="541.0" font-size="11.0" text-anchor="middle" class="note">x = +4.0 km from the middle of the ship</text>
+<polygon points="2243.1,657.6 2223.4,638.0 1826.5,638.0 1807.0,657.6 1807.0,732.4 1826.5,752.0 2223.4,752.0 2243.1,732.4" class="hull"/>
+<polygon points="1826.5,638.0 2223.4,638.0 2230.6,645.2 1819.4,645.2" class="armor"/>
+<polygon points="1826.5,752.0 2223.4,752.0 2230.6,744.8 1819.4,744.8" class="armor"/>
+<line x1="1807.0" y1="676.1" x2="2243.1" y2="676.1" class="grid"/>
+<line x1="1807.0" y1="713.9" x2="2243.1" y2="713.9" class="grid"/>
+<rect x="1988.2" y="653.4" width="73.5" height="83.3" class="hot" />
+<text x="2025.0" y="698.7" font-size="10.5" text-anchor="middle" font-weight="600">DRIVE 3</text>
+<rect x="2074.0" y="653.4" width="73.5" height="83.3" class="hot" />
+<text x="2110.8" y="698.7" font-size="10.5" text-anchor="middle" font-weight="600">DRIVE 2</text>
+<rect x="1902.5" y="653.4" width="73.5" height="83.3" class="hot" />
+<text x="1939.2" y="698.7" font-size="10.5" text-anchor="middle" font-weight="600">DRIVE 4</text>
+<rect x="2159.8" y="664.4" width="73.5" height="61.2" class="hot" />
+<text x="2196.5" y="698.7" font-size="10.5" text-anchor="middle" font-weight="600">DRIVE 1</text>
+<rect x="1816.8" y="664.4" width="73.5" height="61.2" class="hot" />
+<text x="1853.5" y="698.7" font-size="10.5" text-anchor="middle" font-weight="600">DRIVE 5</text>
+<circle cx="1853.5" cy="695.0" r="39.2" fill="none" stroke="#6a3a80" stroke-width="2"/>
+<circle cx="1939.2" cy="695.0" r="39.2" fill="none" stroke="#6a3a80" stroke-width="2"/>
+<circle cx="2025.0" cy="695.0" r="39.2" fill="none" stroke="#6a3a80" stroke-width="2"/>
+<circle cx="2110.8" cy="695.0" r="39.2" fill="none" stroke="#6a3a80" stroke-width="2"/>
+<circle cx="2196.5" cy="695.0" r="39.2" fill="none" stroke="#6a3a80" stroke-width="2"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(2233.2,647.8) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(2233.2,742.2) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(1816.8,647.8) rotate(45)"/>
+<rect x="-5" y="-5" width="10" height="10" class="pdc" transform="translate(1816.8,742.2) rotate(45)"/>
+<text x="2500.0" y="526.0" font-size="12.5" text-anchor="middle" class="lbl">Nozzle recess, from the back</text>
+<text x="2500.0" y="541.0" font-size="11.0" text-anchor="middle" class="note">Shutters 2 and 4 drawn closed</text>
+<rect x="2279.5" y="638.2" width="441.0" height="113.7" class="armor" style="stroke:#333;stroke-width:3"/>
+<rect x="2285.9" y="644.5" width="428.3" height="100.9" class="" fill="#4b5058"/>
+<circle cx="2328.5" cy="695.0" r="39.2" class="noz" stroke="#dcc2ea" stroke-width="2"/>
+<circle cx="2414.2" cy="695.0" r="39.2" class="noz" stroke="#dcc2ea" stroke-width="2"/>
+<rect x="2373.8" y="646.0" width="80.9" height="99.0" class="shield" />
+<line x1="2373.8" y1="732.6" x2="2454.7" y2="732.6" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2373.8" y1="720.2" x2="2454.7" y2="720.2" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2373.8" y1="707.9" x2="2454.7" y2="707.9" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2373.8" y1="695.5" x2="2454.7" y2="695.5" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2373.8" y1="683.1" x2="2454.7" y2="683.1" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2373.8" y1="670.7" x2="2454.7" y2="670.7" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2373.8" y1="658.4" x2="2454.7" y2="658.4" stroke="#8a6414" stroke-width=".8"/>
+<circle cx="2500.0" cy="695.0" r="39.2" class="noz" stroke="#dcc2ea" stroke-width="2"/>
+<circle cx="2585.8" cy="695.0" r="39.2" class="noz" stroke="#dcc2ea" stroke-width="2"/>
+<rect x="2545.3" y="646.0" width="80.9" height="99.0" class="shield" />
+<line x1="2545.3" y1="732.6" x2="2626.2" y2="732.6" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2545.3" y1="720.2" x2="2626.2" y2="720.2" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2545.3" y1="707.9" x2="2626.2" y2="707.9" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2545.3" y1="695.5" x2="2626.2" y2="695.5" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2545.3" y1="683.1" x2="2626.2" y2="683.1" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2545.3" y1="670.7" x2="2626.2" y2="670.7" stroke="#8a6414" stroke-width=".8"/>
+<line x1="2545.3" y1="658.4" x2="2626.2" y2="658.4" stroke="#8a6414" stroke-width=".8"/>
+<circle cx="2671.5" cy="695.0" r="39.2" class="noz" stroke="#dcc2ea" stroke-width="2"/>
+<rect x="2369.9" y="644.5" width="2.9" height="100.9" class="armor" />
+<rect x="2455.7" y="644.5" width="2.9" height="100.9" class="armor" />
+<rect x="2541.4" y="644.5" width="2.9" height="100.9" class="armor" />
+<rect x="2627.2" y="644.5" width="2.9" height="100.9" class="armor" />
+<rect x="2384.8" y="627.3" width="10.0" height="10.0" class="pdc" />
+<rect x="2605.2" y="627.3" width="10.0" height="10.0" class="pdc" />
+<rect x="2721.4" y="717.0" width="10.0" height="10.0" class="pdc" />
+<rect x="2721.4" y="663.0" width="10.0" height="10.0" class="pdc" />
+<rect x="2718.9" y="712.0" width="10.0" height="10.0" class="pdc" />
+<rect x="2718.9" y="668.0" width="10.0" height="10.0" class="pdc" />
+<circle cx="2726.4" cy="695.0" r="7" class="icp"/>
+<rect x="2384.8" y="752.7" width="10.0" height="10.0" class="pdc" />
+<rect x="2605.2" y="752.7" width="10.0" height="10.0" class="pdc" />
+<rect x="2268.6" y="717.0" width="10.0" height="10.0" class="pdc" />
+<rect x="2268.6" y="663.0" width="10.0" height="10.0" class="pdc" />
+<rect x="2271.1" y="712.0" width="10.0" height="10.0" class="pdc" />
+<rect x="2271.1" y="668.0" width="10.0" height="10.0" class="pdc" />
+<circle cx="2273.6" cy="695.0" r="7" class="icp"/>
+<text x="20.0" y="900.0" font-size="13.0" text-anchor="start" class="lbl">Crew district, plan of each deck</text>
+<text x="20.0" y="917.0" font-size="12.0" text-anchor="start" class="note">900 m long and 580 m wide on L3, between the two main turret wells. Front on the left, right flank at the top. 5.7 times larger than generation 1&#x27;s, and all rooms are to scale.</text>
+<text x="480.0" y="942.0" font-size="15.0" text-anchor="middle" class="deck">L2</text>
+<rect x="45.8" y="1203.4" width="868.5" height="33.1" class="" fill="#fff3c4"/>
+<rect x="45.8" y="1054.4" width="868.5" height="16.6" class="" fill="#fff3c4"/>
+<rect x="45.8" y="1369.0" width="868.5" height="16.6" class="" fill="#fff3c4"/>
+<rect x="231.6" y="1071.0" width="27.6" height="298.1" class="" fill="#fff3c4"/>
+<rect x="388.0" y="1071.0" width="27.6" height="298.1" class="" fill="#fff3c4"/>
+<rect x="544.4" y="1071.0" width="27.6" height="298.1" class="" fill="#fff3c4"/>
+<rect x="719.2" y="1071.0" width="27.6" height="298.1" class="" fill="#fff3c4"/>
+<rect x="45.8" y="1071.0" width="20.2" height="298.1" class="" fill="#fff3c4"/>
+<rect x="894.0" y="1071.0" width="20.2" height="298.1" class="" fill="#fff3c4"/>
+<rect x="66.0" y="953.2" width="828.0" height="98.4" class="eng" />
+<text x="480.0" y="999.2" font-size="13.0" text-anchor="middle" font-weight="600">LOCAL POWER</text>
+<text x="480.0" y="1014.8" font-size="13.0" text-anchor="middle" fill="#444">unmanned</text>
+<rect x="66.0" y="1388.4" width="828.0" height="98.4" class="eng" />
+<text x="480.0" y="1434.3" font-size="13.0" text-anchor="middle" font-weight="600">LOCAL POWER</text>
+<text x="480.0" y="1449.9" font-size="13.0" text-anchor="middle" fill="#444">unmanned</text>
+<rect x="66.0" y="1074.6" width="165.6" height="128.8" class="hab" />
+<text x="148.8" y="1126.3" font-size="15.0" text-anchor="middle" font-weight="600">LIFE</text>
+<text x="148.8" y="1144.3" font-size="15.0" text-anchor="middle" font-weight="600">SUPPORT</text>
+<text x="148.8" y="1162.3" font-size="15.0" text-anchor="middle" font-weight="600">180 × 140 m</text>
+<rect x="66.0" y="1236.6" width="165.6" height="128.8" class="hab" />
+<text x="148.8" y="1288.2" font-size="15.0" text-anchor="middle" font-weight="600">LIFE</text>
+<text x="148.8" y="1306.2" font-size="15.0" text-anchor="middle" font-weight="600">SUPPORT</text>
+<text x="148.8" y="1324.2" font-size="15.0" text-anchor="middle" font-weight="600">180 × 140 m</text>
+<rect x="259.2" y="1074.6" width="128.8" height="128.8" class="hab" />
+<text x="323.6" y="1135.3" font-size="15.0" text-anchor="middle" font-weight="600">MEDICAL</text>
+<text x="323.6" y="1153.3" font-size="15.0" text-anchor="middle" font-weight="600">140 × 140 m</text>
+<rect x="259.2" y="1236.6" width="128.8" height="128.8" class="hab" />
+<text x="323.6" y="1297.2" font-size="15.0" text-anchor="middle" font-weight="600">MEDICAL</text>
+<text x="323.6" y="1315.2" font-size="15.0" text-anchor="middle" font-weight="600">140 × 140 m</text>
+<rect x="415.6" y="1074.6" width="128.8" height="128.8" class="core" />
+<text x="480.0" y="1126.3" font-size="15.0" text-anchor="middle" font-weight="600">CDC</text>
+<text x="480.0" y="1144.3" font-size="15.0" text-anchor="middle" font-weight="600">EQUIPMENT</text>
+<text x="480.0" y="1162.3" font-size="15.0" text-anchor="middle" font-weight="600">140 × 140 m</text>
+<rect x="415.6" y="1236.6" width="128.8" height="128.8" class="core" />
+<text x="480.0" y="1288.2" font-size="15.0" text-anchor="middle" font-weight="600">CDC</text>
+<text x="480.0" y="1306.2" font-size="15.0" text-anchor="middle" font-weight="600">EQUIPMENT</text>
+<text x="480.0" y="1324.2" font-size="15.0" text-anchor="middle" font-weight="600">140 × 140 m</text>
+<rect x="572.0" y="1074.6" width="147.2" height="128.8" class="hab" />
+<text x="645.6" y="1135.3" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="645.6" y="1153.3" font-size="15.0" text-anchor="middle" font-weight="600">160 × 140 m</text>
+<rect x="572.0" y="1236.6" width="147.2" height="128.8" class="hab" />
+<text x="645.6" y="1297.2" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="645.6" y="1315.2" font-size="15.0" text-anchor="middle" font-weight="600">160 × 140 m</text>
+<rect x="746.8" y="1074.6" width="147.2" height="128.8" class="hab" />
+<text x="820.4" y="1135.3" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="820.4" y="1153.3" font-size="15.0" text-anchor="middle" font-weight="600">160 × 140 m</text>
+<rect x="746.8" y="1236.6" width="147.2" height="128.8" class="hab" />
+<text x="820.4" y="1297.2" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="820.4" y="1315.2" font-size="15.0" text-anchor="middle" font-weight="600">160 × 140 m</text>
+<rect x="47.6" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="390.8" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="557.3" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="900.4" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="47.6" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="390.8" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="557.3" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="900.4" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<text x="135.0" y="1224.0" font-size="11.0" text-anchor="middle" fill="#8a6d00" font-weight="600" letter-spacing="2">AVENUE</text>
+<text x="825.0" y="1224.0" font-size="11.0" text-anchor="middle" fill="#8a6d00" font-weight="600" letter-spacing="2">AVENUE</text>
+<text x="1370.0" y="942.0" font-size="15.0" text-anchor="middle" class="deck">L3</text>
+<rect x="935.8" y="1100.4" width="868.5" height="27.6" class="" fill="#fff3c4"/>
+<rect x="935.8" y="1312.0" width="868.5" height="27.6" class="" fill="#fff3c4"/>
+<rect x="1383.8" y="953.2" width="27.6" height="147.2" class="" fill="#fff3c4"/>
+<rect x="1383.8" y="1339.6" width="27.6" height="147.2" class="" fill="#fff3c4"/>
+<rect x="1471.2" y="1128.0" width="165.6" height="184.0" class="" fill="#fff3c4"/>
+<rect x="1121.6" y="1128.0" width="27.6" height="184.0" class="" fill="#fff3c4"/>
+<rect x="1268.8" y="1128.0" width="27.6" height="184.0" class="" fill="#fff3c4"/>
+<rect x="1443.6" y="1128.0" width="27.6" height="184.0" class="" fill="#fff3c4"/>
+<rect x="1636.8" y="1128.0" width="27.6" height="184.0" class="" fill="#fff3c4"/>
+<rect x="935.8" y="1128.0" width="20.2" height="184.0" class="" fill="#fff3c4"/>
+<rect x="1784.0" y="1128.0" width="20.2" height="184.0" class="" fill="#fff3c4"/>
+<rect x="956.0" y="1128.0" width="165.6" height="184.0" class="eroom" />
+<text x="1038.8" y="1207.2" font-size="15.0" text-anchor="middle" font-weight="600">ENGINEERS&#x27;</text>
+<text x="1038.8" y="1225.2" font-size="15.0" text-anchor="middle" font-weight="600">ROOM</text>
+<text x="1038.8" y="1243.2" font-size="15.0" text-anchor="middle" font-weight="600">180 × 200 m</text>
+<rect x="1149.2" y="1128.0" width="119.6" height="184.0" class="eroom" />
+<text x="1209.0" y="1207.2" font-size="15.0" text-anchor="middle" font-weight="600">ENGINEERING</text>
+<text x="1209.0" y="1225.2" font-size="15.0" text-anchor="middle" font-weight="600">CONTROL</text>
+<text x="1209.0" y="1243.2" font-size="15.0" text-anchor="middle" font-weight="600">130 × 200 m</text>
+<rect x="1296.4" y="1128.0" width="147.2" height="184.0" class="core" />
+<text x="1370.0" y="1216.2" font-size="15.0" text-anchor="middle" font-weight="600">CDC</text>
+<text x="1370.0" y="1234.2" font-size="15.0" text-anchor="middle" font-weight="600">160 × 200 m</text>
+<rect x="1526.4" y="1128.0" width="110.4" height="184.0" class="core" />
+<text x="1581.6" y="1207.8" font-size="14.4" text-anchor="middle" font-weight="600">CAPTAIN</text>
+<text x="1581.6" y="1225.0" font-size="14.4" text-anchor="middle" font-weight="600">120 × 200 m</text>
+<text x="1581.6" y="1242.3" font-size="14.4" text-anchor="middle" font-weight="600">one level up</text>
+<rect x="1664.4" y="1128.0" width="119.6" height="184.0" class="arm" />
+<text x="1724.2" y="1216.2" font-size="15.0" text-anchor="middle" font-weight="600">ARMORY</text>
+<text x="1724.2" y="1234.2" font-size="15.0" text-anchor="middle" font-weight="600">130 × 200 m</text>
+<rect x="956.0" y="953.2" width="427.8" height="143.5" class="shop" />
+<text x="1169.9" y="1012.2" font-size="15.0" text-anchor="middle" font-weight="600">MECHANICAL</text>
+<text x="1169.9" y="1030.2" font-size="15.0" text-anchor="middle" font-weight="600">MAINTENANCE</text>
+<text x="1169.9" y="1048.2" font-size="15.0" text-anchor="middle" font-weight="600">465 × 156 m</text>
+<rect x="956.0" y="1343.3" width="427.8" height="143.5" class="shop" />
+<text x="1169.9" y="1402.3" font-size="15.0" text-anchor="middle" font-weight="600">MECHANICAL</text>
+<text x="1169.9" y="1420.3" font-size="15.0" text-anchor="middle" font-weight="600">MAINTENANCE</text>
+<text x="1169.9" y="1438.3" font-size="15.0" text-anchor="middle" font-weight="600">465 × 156 m</text>
+<rect x="1411.4" y="953.2" width="372.6" height="143.5" class="shop" />
+<text x="1597.7" y="1012.2" font-size="15.0" text-anchor="middle" font-weight="600">ELECTRICAL</text>
+<text x="1597.7" y="1030.2" font-size="15.0" text-anchor="middle" font-weight="600">MAINTENANCE</text>
+<text x="1597.7" y="1048.2" font-size="15.0" text-anchor="middle" font-weight="600">405 × 156 m</text>
+<rect x="1411.4" y="1343.3" width="372.6" height="143.5" class="shop" />
+<text x="1597.7" y="1402.3" font-size="15.0" text-anchor="middle" font-weight="600">ELECTRICAL</text>
+<text x="1597.7" y="1420.3" font-size="15.0" text-anchor="middle" font-weight="600">MAINTENANCE</text>
+<text x="1597.7" y="1438.3" font-size="15.0" text-anchor="middle" font-weight="600">405 × 156 m</text>
+<rect x="1443.6" y="1187.8" width="7.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="1450.8" y="1187.8" width="7.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="1458.0" y="1187.8" width="7.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="1465.2" y="1187.8" width="7.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="1472.4" y="1187.8" width="25.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="1497.6" y="1187.8" width="7.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="1504.8" y="1187.8" width="7.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="1512.0" y="1187.8" width="7.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="1519.2" y="1187.8" width="7.2" height="64.4" class="" fill="#fff" stroke="#8a6d00"/>
+<rect x="937.6" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="1280.8" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="1447.3" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="1790.4" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="937.6" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="1280.8" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="1447.3" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="1790.4" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<text x="1204.4" y="1118.2" font-size="11.0" text-anchor="middle" fill="#8a6d00" font-weight="600" letter-spacing="2">AVENUE</text>
+<text x="1204.4" y="1329.8" font-size="11.0" text-anchor="middle" fill="#8a6d00" font-weight="600" letter-spacing="2">AVENUE</text>
+<text x="1397.6" y="1025.0" font-size="11.0" text-anchor="middle" fill="#8a6d00" font-weight="600" letter-spacing="2" transform="rotate(-90 1397.6 1025.0)">STREET</text>
+<text x="1397.6" y="1415.0" font-size="11.0" text-anchor="middle" fill="#8a6d00" font-weight="600" letter-spacing="2" transform="rotate(-90 1397.6 1415.0)">STREET</text>
+<text x="2260.0" y="942.0" font-size="15.0" text-anchor="middle" class="deck">L4</text>
+<rect x="1825.8" y="1203.4" width="296.2" height="33.1" class="" fill="#fff3c4"/>
+<rect x="2398.0" y="1203.4" width="296.2" height="33.1" class="" fill="#fff3c4"/>
+<rect x="1825.8" y="1054.4" width="868.5" height="16.6" class="" fill="#fff3c4"/>
+<rect x="1825.8" y="1369.0" width="868.5" height="16.6" class="" fill="#fff3c4"/>
+<rect x="1956.4" y="1071.0" width="27.6" height="298.1" class="" fill="#fff3c4"/>
+<rect x="2094.4" y="1071.0" width="27.6" height="298.1" class="" fill="#fff3c4"/>
+<rect x="2398.0" y="1071.0" width="27.6" height="298.1" class="" fill="#fff3c4"/>
+<rect x="2536.0" y="1071.0" width="27.6" height="298.1" class="" fill="#fff3c4"/>
+<rect x="1825.8" y="1071.0" width="20.2" height="298.1" class="" fill="#fff3c4"/>
+<rect x="2674.0" y="1071.0" width="20.2" height="298.1" class="" fill="#fff3c4"/>
+<rect x="1846.0" y="953.2" width="828.0" height="98.4" class="eng" />
+<text x="2260.0" y="999.2" font-size="13.0" text-anchor="middle" font-weight="600">TURRET COOLING</text>
+<text x="2260.0" y="1014.8" font-size="13.0" text-anchor="middle" fill="#444">unmanned</text>
+<rect x="1846.0" y="1388.4" width="828.0" height="98.4" class="eng" />
+<text x="2260.0" y="1434.3" font-size="13.0" text-anchor="middle" font-weight="600">TURRET COOLING</text>
+<text x="2260.0" y="1449.9" font-size="13.0" text-anchor="middle" fill="#444">unmanned</text>
+<rect x="1846.0" y="1074.6" width="110.4" height="128.8" class="hab" />
+<text x="1901.2" y="1135.3" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="1901.2" y="1153.3" font-size="15.0" text-anchor="middle" font-weight="600">120 × 140 m</text>
+<rect x="1846.0" y="1236.6" width="110.4" height="128.8" class="hab" />
+<text x="1901.2" y="1297.2" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="1901.2" y="1315.2" font-size="15.0" text-anchor="middle" font-weight="600">120 × 140 m</text>
+<rect x="1984.0" y="1074.6" width="110.4" height="128.8" class="hab" />
+<text x="2039.2" y="1135.3" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="2039.2" y="1153.3" font-size="15.0" text-anchor="middle" font-weight="600">120 × 140 m</text>
+<rect x="1984.0" y="1236.6" width="110.4" height="128.8" class="hab" />
+<text x="2039.2" y="1297.2" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="2039.2" y="1315.2" font-size="15.0" text-anchor="middle" font-weight="600">120 × 140 m</text>
+<rect x="2122.0" y="1074.6" width="276.0" height="290.7" class="commons" />
+<text x="2260.0" y="1207.2" font-size="15.0" text-anchor="middle" font-weight="600">★ CREW</text>
+<text x="2260.0" y="1225.2" font-size="15.0" text-anchor="middle" font-weight="600">COMMONS</text>
+<text x="2260.0" y="1243.2" font-size="15.0" text-anchor="middle" font-weight="600">300 × 316 m</text>
+<rect x="2425.6" y="1074.6" width="110.4" height="128.8" class="hab" />
+<text x="2480.8" y="1135.3" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="2480.8" y="1153.3" font-size="15.0" text-anchor="middle" font-weight="600">120 × 140 m</text>
+<rect x="2425.6" y="1236.6" width="110.4" height="128.8" class="hab" />
+<text x="2480.8" y="1297.2" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="2480.8" y="1315.2" font-size="15.0" text-anchor="middle" font-weight="600">120 × 140 m</text>
+<rect x="2563.6" y="1074.6" width="110.4" height="128.8" class="hab" />
+<text x="2618.8" y="1135.3" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="2618.8" y="1153.3" font-size="15.0" text-anchor="middle" font-weight="600">120 × 140 m</text>
+<rect x="2563.6" y="1236.6" width="110.4" height="128.8" class="hab" />
+<text x="2618.8" y="1297.2" font-size="15.0" text-anchor="middle" font-weight="600">QUARTERS</text>
+<text x="2618.8" y="1315.2" font-size="15.0" text-anchor="middle" font-weight="600">120 × 140 m</text>
+<rect x="1827.6" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="2170.8" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="2337.3" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="2680.4" y="1108.7" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="1827.6" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="2170.8" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="2337.3" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="2680.4" y="1319.4" width="12.0" height="12.0" class="" fill="#2f5f9e"/>
+<rect x="2350.2" y="1209.0" width="22.1" height="22.1" class="port" />
+<text x="2361.2" y="1245.0" font-size="10.5" text-anchor="middle" font-weight="600" style="fill:#4a3fb5">from the dock</text>
+<text x="1915.0" y="1224.0" font-size="11.0" text-anchor="middle" fill="#8a6d00" font-weight="600" letter-spacing="2">AVENUE</text>
+<text x="2605.0" y="1224.0" font-size="11.0" text-anchor="middle" fill="#8a6d00" font-weight="600" letter-spacing="2">AVENUE</text>
+<text x="20.0" y="1525.0" font-size="12.0" text-anchor="start" class="note">Yellow: corridors. No room leads into another: each one opens onto an avenue (30 to 36 m wide) or a 30 m cross street. Dark squares: lifts between L2 and L4. Purple square: lift from the dock hall on L5. Each deck is 154 m tall, so the rooms are envelopes. The number of floors and the crew count are open.</text>
+<rect x="20" y="1552" width="1920" height="530" fill="#fafafa" stroke="#ccc"/>
+<text x="40.0" y="1578.0" font-size="13.0" text-anchor="start" class="lbl">Deck spans</text>
+<text x="40.0" y="1608.0" font-size="12.0" text-anchor="start" font-weight="600">Carried over from decided choices</text>
+<text x="56.0" y="1634.0" font-size="12.0" text-anchor="start" >• Five main decks and two pseudo decks. The pseudo decks are armor and outer hull only.</text>
+<text x="56.0" y="1660.0" font-size="12.0" text-anchor="start" >• Main turrets in the middle of each flank, with a straight base and four interceptor hardpoints in line with each one, on L3.</text>
+<text x="56.0" y="1686.0" font-size="12.0" text-anchor="start" >• Crew on L2, L3 and L4 between the turret wells, with the CDC on L3 and the crew commons below it on L4.</text>
+<text x="56.0" y="1712.0" font-size="12.0" text-anchor="start" >• Route A on L1 and route B on L5, so that one shot from the side cannot cut both.</text>
+<text x="56.0" y="1738.0" font-size="12.0" text-anchor="start" >• The ship is modular. The interceptor hardpoints are there from the start, but empty. Interceptors are installed later.</text>
+<text x="56.0" y="1764.0" font-size="12.0" text-anchor="start" >• PDC magazines and front modules are mission slots. Heavy parts in the middle, light ends, five drives side by side.</text>
+<text x="40.0" y="1802.0" font-size="12.0" text-anchor="start" font-weight="600">New in generation 2.1</text>
+<text x="56.0" y="1828.0" font-size="12.0" text-anchor="start" >• Docking port underneath, hidden behind an armored hatch. Outer ring for stations, inner ring for ships. Its lift opens into the commons.</text>
+<text x="56.0" y="1854.0" font-size="12.0" text-anchor="start" >• Battery banks cut to a quarter.</text>
+<text x="40.0" y="1892.0" font-size="12.0" text-anchor="start" font-weight="600">New in generation 2.3</text>
+<text x="56.0" y="1918.0" font-size="12.0" text-anchor="start" >• Top gun: now the strongest weapon by far, a single barrel reaching 900 m in front of its pivot, with its own rounds, about 52 of them.</text>
+<text x="56.0" y="1944.0" font-size="12.0" text-anchor="start" >• Its weight, about 160 Mt with the well, brings the center of mass back to the main turrets.</text>
+<text x="56.0" y="1970.0" font-size="12.0" text-anchor="start" >• Passive arrays on the flanks, the four slanted edges, the top and the bottom. Active lock directors for every weapon, many at the back.</text>
+<text x="40.0" y="2008.0" font-size="12.0" text-anchor="start" font-weight="600">Still open</text>
+<text x="56.0" y="2034.0" font-size="12.0" text-anchor="start" >• Number and placing of the defence points outside the rear deck. Space reserved for the main turrets to grow.</text>
+<text x="56.0" y="2060.0" font-size="12.0" text-anchor="start" >• Number of floors and crew count. Pseudo deck thickness (drawn as 12.5% of the hull&#x27;s half height).</text>
+<text x="980.0" y="1608.0" font-size="12.0" text-anchor="start" font-weight="600">New in generation 2</text>
+<text x="996.0" y="1634.0" font-size="12.0" text-anchor="start" >• The crew core becomes a crew district: 900 m long, with avenues and cross streets. No room leads into another.</text>
+<text x="996.0" y="1660.0" font-size="12.0" text-anchor="start" >• The captain&#x27;s room is one level above the CDC, with stairs up from it, to show rank.</text>
+<text x="996.0" y="1686.0" font-size="12.0" text-anchor="start" >• Top gun buried in the slope in front of the citadel, to cover straight ahead. Fed by battery bank A.</text>
+<text x="996.0" y="1712.0" font-size="12.0" text-anchor="start" >• Larger quarters, on two decks, so one hit cannot take everyone who is off watch.</text>
+<text x="996.0" y="1738.0" font-size="12.0" text-anchor="start" >• Larger crew commons, still under the CDC. The central avenue and the four middle lifts open into it.</text>
+<text x="996.0" y="1764.0" font-size="12.0" text-anchor="start" >• New: armory, engineers&#x27; room, and mechanical and electrical maintenance, one of each beside each main turret.</text>
+<text x="996.0" y="1790.0" font-size="12.0" text-anchor="start" >• Electrical maintenance is below local power. Mechanical maintenance is beside the turret machinery.</text>
+<text x="996.0" y="1816.0" font-size="12.0" text-anchor="start" >• Main magazines shorter and wider, farther from the crew (divided in generation 2.2).</text>
+<text x="980.0" y="1854.0" font-size="12.0" text-anchor="start" font-weight="600">New in generation 2.2</text>
+<text x="996.0" y="1880.0" font-size="12.0" text-anchor="start" >• Large modules divided into cells with 30 m corridors, so each one can be reached and one hit cannot take it all.</text>
+<text x="996.0" y="1906.0" font-size="12.0" text-anchor="start" >• Workshops in the middle of the citadel, from the hangars to the crew district, through armored gates.</text>
+<text x="996.0" y="1932.0" font-size="12.0" text-anchor="start" >• Main gun ammunition only beside the turret wells: about 3,600 rounds of 50 m.</text>
+<text x="996.0" y="1958.0" font-size="12.0" text-anchor="start" >• The other cells are modular: cargo by default. The workshops&#x27; old place is one light cargo hold with movable partitions.</text>
+<text x="996.0" y="1984.0" font-size="12.0" text-anchor="start" >• Cargo rings on top, behind armored hatches: a large one for the whole front hold, a smaller one over each back cargo bay.</text>
+<text x="1980.0" y="1578.0" font-size="13.0" text-anchor="start" class="lbl">L3 from the left flank: the captain is one level above the CDC</text>
+<text x="1980.0" y="1595.0" font-size="12.0" text-anchor="start" class="note">Stairs go up from the CDC. They are drawn at the scale of the blocks, far larger than real.</text>
+<rect x="1976.8" y="1676.5" width="736.3" height="117.0" class="" fill="#fffdf3" stroke="#ccc"/>
+<rect x="1976.8" y="1788.8" width="736.3" height="4.7" class="" fill="#e8c84a"/>
+<rect x="1994.0" y="1676.5" width="140.4" height="117.0" class="eroom" />
+<text x="2064.2" y="1731.5" font-size="14.0" text-anchor="middle" font-weight="600">ENGINEERS&#x27;</text>
+<text x="2064.2" y="1748.3" font-size="14.0" text-anchor="middle" font-weight="600">ROOM</text>
+<rect x="2157.8" y="1676.5" width="101.4" height="117.0" class="eroom" />
+<text x="2208.5" y="1731.5" font-size="14.0" text-anchor="middle" font-weight="600">ENGINEERING</text>
+<text x="2208.5" y="1748.3" font-size="14.0" text-anchor="middle" font-weight="600">CONTROL</text>
+<rect x="2282.6" y="1719.8" width="124.8" height="73.7" class="core" />
+<text x="2345.0" y="1761.5" font-size="14.0" text-anchor="middle" font-weight="600">CDC</text>
+<rect x="2477.6" y="1676.5" width="93.6" height="38.6" class="core" />
+<text x="2524.4" y="1700.7" font-size="14.0" text-anchor="middle" font-weight="600">CAPTAIN</text>
+<rect x="2594.6" y="1676.5" width="101.4" height="117.0" class="arm" />
+<text x="2645.3" y="1739.9" font-size="14.0" text-anchor="middle" font-weight="600">ARMORY</text>
+<rect x="2407.4" y="1747.0" width="6.1" height="6.3" class="" fill="#8a6d00"/>
+<rect x="2413.5" y="1743.0" width="6.1" height="6.3" class="" fill="#8a6d00"/>
+<rect x="2419.6" y="1739.0" width="6.1" height="6.3" class="" fill="#8a6d00"/>
+<rect x="2425.7" y="1735.0" width="6.1" height="6.3" class="" fill="#8a6d00"/>
+<rect x="2431.8" y="1731.1" width="21.4" height="6.3" class="" fill="#8a6d00"/>
+<rect x="2453.2" y="1727.1" width="6.1" height="6.3" class="" fill="#8a6d00"/>
+<rect x="2459.3" y="1723.1" width="6.1" height="6.3" class="" fill="#8a6d00"/>
+<rect x="2465.4" y="1719.1" width="6.1" height="6.3" class="" fill="#8a6d00"/>
+<rect x="2471.5" y="1715.1" width="6.1" height="6.3" class="" fill="#8a6d00"/>
+<text x="2501.0" y="1770.1" font-size="11.5" text-anchor="middle" class="note">open space</text>
+<text x="1976.8" y="1811.5" font-size="12.0" text-anchor="start" class="lbl">◀ FRONT</text>
+<rect x="22.0" y="2102.0" width="18.0" height="12.0" class="wep" />
+<text x="48.0" y="2112.0" font-size="11.5" text-anchor="start" >Weapons</text>
+<rect x="114.8" y="2102.0" width="18.0" height="12.0" class="ammo" />
+<text x="140.8" y="2112.0" font-size="11.5" text-anchor="start" >Ammunition</text>
+<rect x="226.8" y="2102.0" width="18.0" height="12.0" class="bay" />
+<text x="252.8" y="2112.0" font-size="11.5" text-anchor="start" >Hangars</text>
+<rect x="319.6" y="2102.0" width="18.0" height="12.0" class="wshop" />
+<text x="345.6" y="2112.0" font-size="11.5" text-anchor="start" >Workshops</text>
+<rect x="425.2" y="2102.0" width="18.0" height="12.0" class="cargo" />
+<text x="451.2" y="2112.0" font-size="11.5" text-anchor="start" >Cargo</text>
+<rect x="505.2" y="2102.0" width="18.0" height="12.0" class="hab" />
+<text x="531.2" y="2112.0" font-size="11.5" text-anchor="start" >Crew</text>
+<rect x="578.8" y="2102.0" width="18.0" height="12.0" class="eng" />
+<text x="604.8" y="2112.0" font-size="11.5" text-anchor="start" >Engineering</text>
+<rect x="697.2" y="2102.0" width="18.0" height="12.0" class="buf" />
+<text x="723.2" y="2112.0" font-size="11.5" text-anchor="start" >Reaction mass</text>
+<rect x="828.4" y="2102.0" width="18.0" height="12.0" class="hot" />
+<text x="854.4" y="2112.0" font-size="11.5" text-anchor="start" >Hot zone</text>
+<rect x="927.6" y="2102.0" width="18.0" height="12.0" class="sen" />
+<text x="953.6" y="2112.0" font-size="11.5" text-anchor="start" >Passive sensors</text>
+<rect x="1071.6" y="2102.0" width="18.0" height="12.0" class="dock" />
+<text x="1097.6" y="2112.0" font-size="11.5" text-anchor="start" >Docking</text>
+<rect x="1164.4" y="2102.0" width="18.0" height="12.0" class="spare" />
+<text x="1190.4" y="2112.0" font-size="11.5" text-anchor="start" >Light module, free to use</text>
+<rect x="1372.4" y="2102.0" width="18.0" height="12.0" class="ammo slot" />
+<text x="1398.4" y="2112.0" font-size="11.5" text-anchor="start" >Mission-module slot</text>
+<rect x="1542.0" y="2102.0" width="18.0" height="12.0" class="commons" />
+<text x="1568.0" y="2112.0" font-size="11.5" text-anchor="start" >★ Crew commons: the heart of the crew</text>
+<rect x="1826.8" y="2102.0" width="18.0" height="12.0" class="core" />
+<text x="1852.8" y="2112.0" font-size="11.5" text-anchor="start" >Command</text>
+<rect x="1919.6" y="2102.0" width="18.0" height="12.0" class="arm" />
+<text x="1945.6" y="2112.0" font-size="11.5" text-anchor="start" >Armory</text>
+<rect x="2006.0" y="2102.0" width="18.0" height="12.0" class="eroom" />
+<text x="2032.0" y="2112.0" font-size="11.5" text-anchor="start" >Engineering rooms</text>
+<rect x="2162.8" y="2102.0" width="18.0" height="12.0" class="shop" />
+<text x="2188.8" y="2112.0" font-size="11.5" text-anchor="start" >Maintenance</text>
+<rect x="2281.2" y="2102.0" width="18.0" height="12.0" class="armor" />
+<text x="2307.2" y="2112.0" font-size="11.5" text-anchor="start" >Pseudo deck, recess armor</text>
+<rect x="2489.2" y="2102.0" width="18.0" height="12.0" class="shield" />
+<text x="2515.2" y="2112.0" font-size="11.5" text-anchor="start" >Sliding shutter</text>
+<line x1="20" y1="2131" x2="42" y2="2131" class="cit"/>
+<text x="48.0" y="2135.0" font-size="11.5" text-anchor="start" >Citadel armor</text>
+<rect x="153.2" y="2125.0" width="18.0" height="12.0" class="path" />
+<text x="179.2" y="2135.0" font-size="11.5" text-anchor="start" >Corridor</text>
+<rect x="252.4" y="2125.0" width="18.0" height="12.0" class="ghost" />
+<text x="278.4" y="2135.0" font-size="11.5" text-anchor="start" >Beside the cut</text>
+<circle cx="399" cy="2131" r="5.5" class="gun"/>
+<text x="416.0" y="2135.0" font-size="11.5" text-anchor="start" >Guns</text>
+<circle cx="472" cy="2131" r="5.5" class="icp"/>
+<text x="489.6" y="2135.0" font-size="11.5" text-anchor="start" >Interceptor hardpoint</text>
+<circle cx="655" cy="2131" r="5.5" class="pdc"/>
+<text x="672.0" y="2135.0" font-size="11.5" text-anchor="start" >Defence point (PDC)</text>
+<circle cx="824" cy="2131" r="5.5" class="thr"/>
+<text x="841.6" y="2135.0" font-size="11.5" text-anchor="start" >Thruster</text>
+</svg>

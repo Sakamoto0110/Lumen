@@ -1,0 +1,26 @@
+# Resolve the project's portable identity only for the standalone DevOps presets.
+# Editor, exporter and campaign builds can pass a specific PIXIE_SDK_ROOT.
+function(lumen_resolve_devops_sdk output)
+    file(READ "${CMAKE_CURRENT_SOURCE_DIR}/.pixie-code/sdk.json" requirement)
+    string(JSON sdk_id GET "${requirement}" sdkId)
+    string(SUBSTRING "${sdk_id}" 0 8 prefix)
+    file(GLOB manifests "${LUMEN_DEVOPS_STORE}/*/${prefix}-*/sdk.json")
+    set(matches "")
+    foreach(manifest IN LISTS manifests)
+        file(READ "${manifest}" catalog)
+        string(JSON candidate GET "${catalog}" sdkId)
+        string(JSON distribution GET "${catalog}" distributionClass)
+        if(candidate STREQUAL sdk_id AND distribution STREQUAL "local-private")
+            get_filename_component(root "${manifest}" DIRECTORY)
+            list(APPEND matches "${root}")
+        endif()
+    endforeach()
+    list(LENGTH matches count)
+    if(NOT count EQUAL 1)
+        message(FATAL_ERROR
+            "Found ${count} DevOps packages for ${sdk_id} under ${LUMEN_DEVOPS_STORE}. "
+            "Select one explicitly with -DPIXIE_SDK_ROOT=<absolute path>.")
+    endif()
+    message(STATUS "Lumen DevOps SDK: ${matches}")
+    set(${output} "${matches}" PARENT_SCOPE)
+endfunction()

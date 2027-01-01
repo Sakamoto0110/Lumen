@@ -1,0 +1,353 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1946" width="1536" height="1946" font-family="Segoe UI, Arial, sans-serif">
+<title>Titan: proposta 2.8, armas em triângulo nos lados e radiadores em cima</title>
+<style>text{fill:#222;font-size:14px}.h{font-size:21px;font-weight:600}.v{font-size:16px;font-weight:600}.n{font-size:13.5px;fill:#555}.b{font-weight:600}.hull{fill:#f6f6f6;stroke:#333;stroke-width:3;stroke-linejoin:round}.in{fill:none;stroke:#999;stroke-dasharray:5 4}
+.wep{fill:#eab3b3;stroke:#a33}.eng{fill:#d3e6b5;stroke:#5b7f2a}.etc{fill:#e9ebee;stroke:#aab}.gun{fill:#d9605a;stroke:#7d2420}.cit{fill:none;stroke:#8a929b;stroke-width:1.8;stroke-dasharray:11 5}.bar{fill:#333}.pack{fill:#ff7a3c;fill-opacity:.18;stroke:#c2480f;stroke-width:1.6}
+.fin{stroke:#c2480f;stroke-width:2.6}.closed{stroke:#c2480f;stroke-width:1.4;stroke-dasharray:4 3;fill:#ff7a3c;fill-opacity:.12}.fan{fill:#ff7a3c;fill-opacity:.75;stroke:#c2480f}.opt{fill:none;stroke:#c2480f;stroke-dasharray:3 3}.mark{fill:none;stroke:#e00000;stroke-width:1.6;stroke-dasharray:7 4}.see{stroke:#2f5f9e;stroke-width:1.6;stroke-dasharray:6 4}.pdc{fill:#2f5f9e}.table{fill:#fff;stroke:#5b3fb5;stroke-width:2}.tri{fill:none;stroke:#7F77DD;stroke-width:1.6}.joint{fill:#5b3fb5}.well{fill:#d9d4f7;stroke:#5b3fb5;stroke-width:1.4}.icp{fill:none;stroke:#333;stroke-width:2.5}.sen{fill:#8b5a14}.buf{fill:#aee2d9;stroke:#2a8577}.cargo{fill:#e6d8c6;stroke:#9a7d55}.ammo{fill:#f5d29c;stroke:#a06a1a}</style>
+<rect width="1536" height="1946" fill="#fff"/>
+<text x="30.0" y="34.0" text-anchor="start" class="h">Titan: armas em triângulo nos lados e radiadores em cima</text>
+<text x="30.0" y="57.0" text-anchor="start" class="n">PROPOSTA 2.8, de 30/12/2026, ainda não aprovada. Parte da geração 2.7.</text>
+<text x="30.0" y="92.0" text-anchor="start" class="v">Lado esquerdo da nave. Frente à esquerda. O lado direito é igual, espelhado.</text>
+<polygon points="40.0,191.6 167.5,175.9 1493.5,175.9 1493.5,624.7 167.5,624.7 40.0,609.0" class="hull"/>
+<polyline points="40.0,254.0 167.5,242.2 1493.5,242.2" class="in"/>
+<polyline points="40.0,546.6 167.5,558.4 1493.5,558.4" class="in"/>
+<line x1="894.2" y1="175.9" x2="894.2" y2="140.2" class="fin"/>
+<line x1="919.8" y1="175.9" x2="919.8" y2="140.2" class="fin"/>
+<line x1="945.2" y1="175.9" x2="945.2" y2="140.2" class="fin"/>
+<line x1="970.8" y1="175.9" x2="970.8" y2="140.2" class="fin"/>
+<line x1="996.2" y1="175.9" x2="996.2" y2="140.2" class="fin"/>
+<line x1="1021.8" y1="175.9" x2="1021.8" y2="140.2" class="fin"/>
+<line x1="1047.2" y1="175.9" x2="1047.2" y2="140.2" class="fin"/>
+<line x1="1072.8" y1="175.9" x2="1072.8" y2="140.2" class="fin"/>
+<line x1="1098.2" y1="175.9" x2="1098.2" y2="140.2" class="fin"/>
+<line x1="1123.8" y1="175.9" x2="1123.8" y2="140.2" class="fin"/>
+<line x1="1149.2" y1="175.9" x2="1149.2" y2="140.2" class="fin"/>
+<line x1="1174.8" y1="175.9" x2="1174.8" y2="140.2" class="fin"/>
+<line x1="193.0" y1="175.9" x2="193.0" y2="140.2" class="fin"/>
+<line x1="218.5" y1="175.9" x2="218.5" y2="140.2" class="fin"/>
+<line x1="244.0" y1="175.9" x2="244.0" y2="140.2" class="fin"/>
+<line x1="269.5" y1="175.9" x2="269.5" y2="140.2" class="fin"/>
+<line x1="1353.2" y1="175.9" x2="1353.2" y2="140.2" class="fin"/>
+<line x1="1378.8" y1="175.9" x2="1378.8" y2="140.2" class="fin"/>
+<line x1="1404.2" y1="175.9" x2="1404.2" y2="140.2" class="fin"/>
+<line x1="1429.8" y1="175.9" x2="1429.8" y2="140.2" class="fin"/>
+<line x1="1455.2" y1="175.9" x2="1455.2" y2="140.2" class="fin"/>
+<circle cx="91.0" cy="217.3" r="5.0" class="pdc"/>
+<circle cx="91.0" cy="583.3" r="5.0" class="pdc"/>
+<circle cx="295.0" cy="209.1" r="5.0" class="pdc"/>
+<circle cx="295.0" cy="591.5" r="5.0" class="pdc"/>
+<circle cx="499.0" cy="209.1" r="5.0" class="pdc"/>
+<circle cx="499.0" cy="591.5" r="5.0" class="pdc"/>
+<circle cx="703.0" cy="209.1" r="5.0" class="pdc"/>
+<circle cx="703.0" cy="591.5" r="5.0" class="pdc"/>
+<circle cx="907.0" cy="209.1" r="5.0" class="pdc"/>
+<circle cx="907.0" cy="591.5" r="5.0" class="pdc"/>
+<circle cx="1111.0" cy="209.1" r="5.0" class="pdc"/>
+<circle cx="1111.0" cy="591.5" r="5.0" class="pdc"/>
+<circle cx="1315.0" cy="209.1" r="5.0" class="pdc"/>
+<circle cx="1315.0" cy="591.5" r="5.0" class="pdc"/>
+<circle cx="626.5" cy="400.3" r="23.5" class="icp"/>
+<circle cx="748.9" cy="400.3" r="23.5" class="icp"/>
+<circle cx="1320.1" cy="400.3" r="23.5" class="icp"/>
+<circle cx="1442.5" cy="400.3" r="23.5" class="icp"/>
+<circle cx="667.3" cy="303.4" r="16.3" class="sen"/>
+<circle cx="1401.7" cy="497.2" r="16.3" class="sen"/>
+<polygon points="1131.1,360.3 1074.5,303.7 994.5,303.7 937.9,360.3 937.9,440.3 994.5,496.9 1074.5,496.9 1131.1,440.3" class="gun"/>
+<rect x="794.8" y="421.7" width="163.2" height="20.4" class="gun"/>
+<rect x="794.8" y="390.1" width="163.2" height="20.4" class="gun"/>
+<rect x="794.8" y="358.5" width="163.2" height="20.4" class="gun"/>
+<circle cx="228.7" cy="295.8" r="51.0" class="table"/>
+<rect x="85.6" y="305.4" width="143.1" height="9.2" class="gun"/>
+<rect x="85.6" y="276.9" width="143.1" height="9.2" class="gun"/>
+<rect x="200.1" y="271.5" width="57.1" height="48.6" class="gun"/>
+<polygon points="198.1,295.8 244.0,269.2 244.0,322.3" class="tri"/>
+<circle cx="198.1" cy="295.8" r="5.1" class="joint"/>
+<circle cx="244.0" cy="269.2" r="5.1" class="joint"/>
+<circle cx="244.0" cy="322.3" r="5.1" class="joint"/>
+<text x="228.7" y="363.8" text-anchor="middle" class="b">arma de 3</text>
+<circle cx="371.5" cy="504.9" r="51.0" class="table"/>
+<rect x="295.0" y="495.7" width="76.5" height="6.1" class="gun"/>
+<rect x="295.0" y="477.3" width="76.5" height="6.1" class="gun"/>
+<rect x="353.1" y="473.9" width="36.7" height="31.2" class="gun"/>
+<rect x="325.6" y="533.4" width="45.9" height="4.1" class="gun"/>
+<rect x="361.3" y="526.8" width="20.4" height="17.3" class="gun"/>
+<polygon points="371.5,535.5 398.0,489.6 345.0,489.6" class="tri"/>
+<circle cx="371.5" cy="535.5" r="5.1" class="joint"/>
+<circle cx="398.0" cy="489.6" r="5.1" class="joint"/>
+<circle cx="345.0" cy="489.6" r="5.1" class="joint"/>
+<text x="371.5" y="572.9" text-anchor="middle" class="b">uma de 2 e uma de 1</text>
+<circle cx="514.3" cy="295.8" r="51.0" class="table"/>
+<rect x="371.2" y="305.4" width="143.1" height="9.2" class="gun"/>
+<rect x="371.2" y="276.9" width="143.1" height="9.2" class="gun"/>
+<rect x="485.7" y="271.5" width="57.1" height="48.6" class="gun"/>
+<polygon points="483.7,295.8 529.6,269.2 529.6,322.3" class="tri"/>
+<circle cx="483.7" cy="295.8" r="5.1" class="joint"/>
+<circle cx="529.6" cy="269.2" r="5.1" class="joint"/>
+<circle cx="529.6" cy="322.3" r="5.1" class="joint"/>
+<text x="514.3" y="363.8" text-anchor="middle" class="b">arma de 3</text>
+<circle cx="657.1" cy="504.9" r="51.0" class="table"/>
+<rect x="580.6" y="502.8" width="45.9" height="4.1" class="gun"/>
+<rect x="616.3" y="496.2" width="20.4" height="17.3" class="gun"/>
+<rect x="626.5" y="476.3" width="45.9" height="4.1" class="gun"/>
+<rect x="662.2" y="469.7" width="20.4" height="17.3" class="gun"/>
+<rect x="626.5" y="529.3" width="45.9" height="4.1" class="gun"/>
+<rect x="662.2" y="522.7" width="20.4" height="17.3" class="gun"/>
+<polygon points="626.5,504.9 672.4,478.3 672.4,531.4" class="tri"/>
+<circle cx="626.5" cy="504.9" r="5.1" class="joint"/>
+<circle cx="672.4" cy="478.3" r="5.1" class="joint"/>
+<circle cx="672.4" cy="531.4" r="5.1" class="joint"/>
+<text x="657.1" y="572.9" text-anchor="middle" class="b">três de 1</text>
+<text x="1034.5" y="529.0" text-anchor="middle" class="b">torreta central</text>
+<text x="687.7" y="367.7" text-anchor="middle" class="n">interceptadores</text>
+<text x="1381.3" y="367.7" text-anchor="middle" class="n">interceptadores</text>
+<text x="231.2" y="132.2" text-anchor="middle" class="n">radiador do canhão de cima</text>
+<text x="1034.5" y="132.2" text-anchor="middle" class="n">radiadores das torretas</text>
+<text x="1404.2" y="132.2" text-anchor="middle" class="n">radiador da arma traseira</text>
+<text x="30.0" y="684.7" text-anchor="start" class="v">Vista de cima, com os poços dos conjuntos dentro do casco</text>
+<polygon points="40.0,727.7 76.0,724.7 1012.0,724.7 1012.0,1408.7 76.0,1408.7 40.0,1405.7" class="hull"/>
+<rect x="419.8" y="872.3" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="1178.3" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="778.7" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="1271.9" width="88.2" height="82.8" class="ammo"/>
+<rect x="122.8" y="872.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="122.8" y="1178.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="122.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="122.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="872.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="1178.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="872.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="1178.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="419.8" y="872.3" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="1178.3" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="778.7" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="1271.9" width="88.2" height="82.8" class="ammo"/>
+<rect x="122.8" y="872.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="122.8" y="1178.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="122.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="122.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="872.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="1178.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="872.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="1178.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="569.2" y="742.7" width="237.6" height="216.0" class="wep"/>
+<rect x="569.2" y="1174.7" width="237.6" height="216.0" class="wep"/>
+<rect x="419.8" y="872.3" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="1178.3" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="778.7" width="88.2" height="82.8" class="ammo"/>
+<rect x="419.8" y="1271.9" width="88.2" height="82.8" class="ammo"/>
+<rect x="122.8" y="872.3" width="88.2" height="82.8" class="ammo"/>
+<rect x="122.8" y="1178.3" width="88.2" height="82.8" class="ammo"/>
+<rect x="122.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="122.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="872.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="1178.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="221.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="872.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="1178.3" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="778.7" width="88.2" height="82.8" class="cargo"/>
+<rect x="320.8" y="1271.9" width="88.2" height="82.8" class="cargo"/>
+<rect x="94.0" y="742.7" width="90.0" height="30.6" class="buf"/>
+<rect x="94.0" y="1360.1" width="90.0" height="30.6" class="buf"/>
+<rect x="187.6" y="742.7" width="90.0" height="30.6" class="buf"/>
+<rect x="187.6" y="1360.1" width="90.0" height="30.6" class="buf"/>
+<rect x="281.2" y="742.7" width="90.0" height="30.6" class="buf"/>
+<rect x="281.2" y="1360.1" width="90.0" height="30.6" class="buf"/>
+<rect x="374.8" y="742.7" width="90.0" height="30.6" class="buf"/>
+<rect x="374.8" y="1360.1" width="90.0" height="30.6" class="buf"/>
+<rect x="468.4" y="742.7" width="90.0" height="30.6" class="buf"/>
+<rect x="468.4" y="1360.1" width="90.0" height="30.6" class="buf"/>
+<rect x="817.6" y="742.7" width="86.4" height="30.6" class="buf"/>
+<rect x="817.6" y="1360.1" width="86.4" height="30.6" class="buf"/>
+<rect x="907.6" y="742.7" width="86.4" height="30.6" class="buf"/>
+<rect x="907.6" y="1360.1" width="86.4" height="30.6" class="buf"/>
+<rect x="81.4" y="724.7" width="75.6" height="100.8" class="well"/>
+<rect x="88.6" y="708.5" width="61.2" height="16.2" class="gun"/>
+<rect x="81.4" y="1307.9" width="75.6" height="100.8" class="well"/>
+<rect x="88.6" y="1408.7" width="61.2" height="16.2" class="gun"/>
+<rect x="182.2" y="724.7" width="75.6" height="100.8" class="well"/>
+<rect x="189.4" y="708.5" width="61.2" height="16.2" class="gun"/>
+<rect x="182.2" y="1307.9" width="75.6" height="100.8" class="well"/>
+<rect x="189.4" y="1408.7" width="61.2" height="16.2" class="gun"/>
+<rect x="283.0" y="724.7" width="75.6" height="100.8" class="well"/>
+<rect x="290.2" y="708.5" width="61.2" height="16.2" class="gun"/>
+<rect x="283.0" y="1307.9" width="75.6" height="100.8" class="well"/>
+<rect x="290.2" y="1408.7" width="61.2" height="16.2" class="gun"/>
+<rect x="383.8" y="724.7" width="75.6" height="100.8" class="well"/>
+<rect x="391.0" y="708.5" width="61.2" height="16.2" class="gun"/>
+<rect x="383.8" y="1307.9" width="75.6" height="100.8" class="well"/>
+<rect x="391.0" y="1408.7" width="61.2" height="16.2" class="gun"/>
+<rect x="814.0" y="793.1" width="115.2" height="43.2" class="buf"/>
+<rect x="814.0" y="1297.1" width="115.2" height="43.2" class="buf"/>
+<rect x="614.2" y="703.1" width="147.6" height="21.6" class="gun"/>
+<rect x="614.2" y="1408.7" width="147.6" height="21.6" class="gun"/>
+<rect x="581.8" y="886.7" width="212.4" height="57.6" class="pack"/>
+<line x1="589.0" y1="944.3" x2="589.0" y2="886.7" class="fin"/>
+<line x1="607.0" y1="944.3" x2="607.0" y2="886.7" class="fin"/>
+<line x1="625.0" y1="944.3" x2="625.0" y2="886.7" class="fin"/>
+<line x1="643.0" y1="944.3" x2="643.0" y2="886.7" class="fin"/>
+<line x1="661.0" y1="944.3" x2="661.0" y2="886.7" class="fin"/>
+<line x1="679.0" y1="944.3" x2="679.0" y2="886.7" class="fin"/>
+<line x1="697.0" y1="944.3" x2="697.0" y2="886.7" class="fin"/>
+<line x1="715.0" y1="944.3" x2="715.0" y2="886.7" class="fin"/>
+<line x1="733.0" y1="944.3" x2="733.0" y2="886.7" class="fin"/>
+<line x1="751.0" y1="944.3" x2="751.0" y2="886.7" class="fin"/>
+<line x1="769.0" y1="944.3" x2="769.0" y2="886.7" class="fin"/>
+<line x1="787.0" y1="944.3" x2="787.0" y2="886.7" class="fin"/>
+<rect x="581.8" y="1189.1" width="212.4" height="57.6" class="pack"/>
+<line x1="589.0" y1="1246.7" x2="589.0" y2="1189.1" class="fin"/>
+<line x1="607.0" y1="1246.7" x2="607.0" y2="1189.1" class="fin"/>
+<line x1="625.0" y1="1246.7" x2="625.0" y2="1189.1" class="fin"/>
+<line x1="643.0" y1="1246.7" x2="643.0" y2="1189.1" class="fin"/>
+<line x1="661.0" y1="1246.7" x2="661.0" y2="1189.1" class="fin"/>
+<line x1="679.0" y1="1246.7" x2="679.0" y2="1189.1" class="fin"/>
+<line x1="697.0" y1="1246.7" x2="697.0" y2="1189.1" class="fin"/>
+<line x1="715.0" y1="1246.7" x2="715.0" y2="1189.1" class="fin"/>
+<line x1="733.0" y1="1246.7" x2="733.0" y2="1189.1" class="fin"/>
+<line x1="751.0" y1="1246.7" x2="751.0" y2="1189.1" class="fin"/>
+<line x1="769.0" y1="1246.7" x2="769.0" y2="1189.1" class="fin"/>
+<line x1="787.0" y1="1246.7" x2="787.0" y2="1189.1" class="fin"/>
+<rect x="581.8" y="821.9" width="212.4" height="57.6" class="pack"/>
+<line x1="589.0" y1="879.5" x2="589.0" y2="821.9" class="fin"/>
+<line x1="607.0" y1="879.5" x2="607.0" y2="821.9" class="fin"/>
+<line x1="625.0" y1="879.5" x2="625.0" y2="821.9" class="fin"/>
+<line x1="643.0" y1="879.5" x2="643.0" y2="821.9" class="fin"/>
+<line x1="661.0" y1="879.5" x2="661.0" y2="821.9" class="fin"/>
+<line x1="679.0" y1="879.5" x2="679.0" y2="821.9" class="fin"/>
+<line x1="697.0" y1="879.5" x2="697.0" y2="821.9" class="fin"/>
+<line x1="715.0" y1="879.5" x2="715.0" y2="821.9" class="fin"/>
+<line x1="733.0" y1="879.5" x2="733.0" y2="821.9" class="fin"/>
+<line x1="751.0" y1="879.5" x2="751.0" y2="821.9" class="fin"/>
+<line x1="769.0" y1="879.5" x2="769.0" y2="821.9" class="fin"/>
+<line x1="787.0" y1="879.5" x2="787.0" y2="821.9" class="fin"/>
+<rect x="581.8" y="1253.9" width="212.4" height="57.6" class="pack"/>
+<line x1="589.0" y1="1311.5" x2="589.0" y2="1253.9" class="fin"/>
+<line x1="607.0" y1="1311.5" x2="607.0" y2="1253.9" class="fin"/>
+<line x1="625.0" y1="1311.5" x2="625.0" y2="1253.9" class="fin"/>
+<line x1="643.0" y1="1311.5" x2="643.0" y2="1253.9" class="fin"/>
+<line x1="661.0" y1="1311.5" x2="661.0" y2="1253.9" class="fin"/>
+<line x1="679.0" y1="1311.5" x2="679.0" y2="1253.9" class="fin"/>
+<line x1="697.0" y1="1311.5" x2="697.0" y2="1253.9" class="fin"/>
+<line x1="715.0" y1="1311.5" x2="715.0" y2="1253.9" class="fin"/>
+<line x1="733.0" y1="1311.5" x2="733.0" y2="1253.9" class="fin"/>
+<line x1="751.0" y1="1311.5" x2="751.0" y2="1253.9" class="fin"/>
+<line x1="769.0" y1="1311.5" x2="769.0" y2="1253.9" class="fin"/>
+<line x1="787.0" y1="1311.5" x2="787.0" y2="1253.9" class="fin"/>
+<rect x="86.8" y="976.7" width="68.4" height="73.8" class="pack"/>
+<line x1="94.0" y1="1050.5" x2="94.0" y2="976.7" class="fin"/>
+<line x1="112.0" y1="1050.5" x2="112.0" y2="976.7" class="fin"/>
+<line x1="130.0" y1="1050.5" x2="130.0" y2="976.7" class="fin"/>
+<line x1="148.0" y1="1050.5" x2="148.0" y2="976.7" class="fin"/>
+<rect x="86.8" y="1082.9" width="68.4" height="73.8" class="pack"/>
+<line x1="94.0" y1="1156.7" x2="94.0" y2="1082.9" class="fin"/>
+<line x1="112.0" y1="1156.7" x2="112.0" y2="1082.9" class="fin"/>
+<line x1="130.0" y1="1156.7" x2="130.0" y2="1082.9" class="fin"/>
+<line x1="148.0" y1="1156.7" x2="148.0" y2="1082.9" class="fin"/>
+<rect x="905.8" y="976.7" width="86.4" height="73.8" class="pack"/>
+<line x1="913.0" y1="1050.5" x2="913.0" y2="976.7" class="fin"/>
+<line x1="931.0" y1="1050.5" x2="931.0" y2="976.7" class="fin"/>
+<line x1="949.0" y1="1050.5" x2="949.0" y2="976.7" class="fin"/>
+<line x1="967.0" y1="1050.5" x2="967.0" y2="976.7" class="fin"/>
+<line x1="985.0" y1="1050.5" x2="985.0" y2="976.7" class="fin"/>
+<rect x="905.8" y="1082.9" width="86.4" height="73.8" class="pack"/>
+<line x1="913.0" y1="1156.7" x2="913.0" y2="1082.9" class="fin"/>
+<line x1="931.0" y1="1156.7" x2="931.0" y2="1082.9" class="fin"/>
+<line x1="949.0" y1="1156.7" x2="949.0" y2="1082.9" class="fin"/>
+<line x1="967.0" y1="1156.7" x2="967.0" y2="1082.9" class="fin"/>
+<line x1="985.0" y1="1156.7" x2="985.0" y2="1082.9" class="fin"/>
+<text x="871.6" y="819.7" text-anchor="middle" class="n">água nova</text>
+<text x="871.6" y="1323.7" text-anchor="middle" class="n">água nova</text>
+<text x="346.0" y="1071.7" text-anchor="middle" class="n">meio da nave</text>
+<text x="1057.0" y="744.7" text-anchor="start" class="v">Como ler</text>
+<text x="1057.0" y="770.7" text-anchor="start" class="">Roxo: os poços dos conjuntos, com 280 m de fundo.</text>
+<text x="1057.0" y="796.7" text-anchor="start" class="">Laranja: os radiadores, como na planta anterior.</text>
+<text x="1057.0" y="822.7" text-anchor="start" class="">Verde-água: o cinturão de água e os tanques novos.</text>
+<text x="1057.0" y="848.7" text-anchor="start" class="">Bege e amarelo: carga e munição atrás dos poços.</text>
+<text x="1057.0" y="874.7" text-anchor="start" class="">Pontos azuis: PDCs. Marrons: sensores de mira.</text>
+<text x="1057.0" y="900.7" text-anchor="start" class=""></text>
+<text x="1057.0" y="926.7" text-anchor="start" class="v">O que muda na nave</text>
+<text x="1057.0" y="952.7" text-anchor="start" class="">• Quatro conjuntos de cada lado, em ziguezague.</text>
+<text x="1057.0" y="978.7" text-anchor="start" class="">• Nenhum cano alcança a arma vizinha.</text>
+<text x="1057.0" y="1004.7" text-anchor="start" class="">• Interceptadores, sensores e luzes ficam no lugar.</text>
+<text x="1057.0" y="1030.7" text-anchor="start" class="">• A água que sai do cinturão vai para tanques novos,</text>
+<text x="1057.0" y="1056.7" text-anchor="start" class="">   nos andares quase vazios de cima e de baixo.</text>
+<text x="43.6" y="1486.7" text-anchor="start" class="v">Corte no terceiro conjunto, visto de trás</text>
+<polygon points="745.6,1608.7 698.8,1561.9 108.4,1561.9 61.6,1608.7 61.6,1831.9 108.4,1878.7 698.8,1878.7 745.6,1831.9" class="hull"/>
+<polygon points="733.0,1613.9 700.8,1581.7 106.4,1581.7 74.2,1613.9 74.2,1826.7 106.4,1858.9 700.8,1858.9 733.0,1826.7" class="in"/>
+<rect x="515.2" y="1637.9" width="82.8" height="54.0" class="cargo"/>
+<rect x="209.2" y="1637.9" width="82.8" height="54.0" class="cargo"/>
+<rect x="515.2" y="1693.3" width="82.8" height="54.0" class="cargo"/>
+<rect x="209.2" y="1693.3" width="82.8" height="54.0" class="cargo"/>
+<rect x="515.2" y="1748.7" width="82.8" height="54.0" class="cargo"/>
+<rect x="209.2" y="1748.7" width="82.8" height="54.0" class="cargo"/>
+<rect x="608.8" y="1637.9" width="82.8" height="54.0" class="cargo"/>
+<rect x="115.6" y="1637.9" width="82.8" height="54.0" class="cargo"/>
+<rect x="608.8" y="1693.3" width="82.8" height="54.0" class="cargo"/>
+<rect x="115.6" y="1693.3" width="82.8" height="54.0" class="cargo"/>
+<rect x="608.8" y="1748.7" width="82.8" height="54.0" class="cargo"/>
+<rect x="115.6" y="1748.7" width="82.8" height="54.0" class="cargo"/>
+<rect x="410.1" y="1693.3" width="94.3" height="109.4" class="etc"/>
+<rect x="302.8" y="1693.3" width="94.3" height="109.4" class="etc"/>
+<rect x="410.1" y="1637.9" width="94.3" height="54.0" class="etc"/>
+<rect x="302.8" y="1637.9" width="94.3" height="54.0" class="etc"/>
+<rect x="697.0" y="1637.9" width="30.6" height="164.9" class="buf"/>
+<rect x="79.6" y="1637.9" width="30.6" height="164.9" class="buf"/>
+<rect x="644.8" y="1608.7" width="100.8" height="75.6" class="well"/>
+<rect x="650.2" y="1610.5" width="9.0" height="72.0" class="table"/>
+<rect x="659.2" y="1642.9" width="77.4" height="7.2" class="joint"/>
+<rect x="659.2" y="1624.2" width="77.4" height="7.2" class="joint"/>
+<rect x="659.2" y="1661.6" width="77.4" height="7.2" class="joint"/>
+<rect x="736.6" y="1615.9" width="25.2" height="61.2" class="gun"/>
+<rect x="61.6" y="1608.7" width="100.8" height="75.6" class="well"/>
+<rect x="148.0" y="1610.5" width="9.0" height="72.0" class="table"/>
+<rect x="70.6" y="1642.9" width="77.4" height="7.2" class="joint"/>
+<rect x="70.6" y="1624.2" width="77.4" height="7.2" class="joint"/>
+<rect x="70.6" y="1661.6" width="77.4" height="7.2" class="joint"/>
+<rect x="45.4" y="1615.9" width="25.2" height="61.2" class="gun"/>
+<text x="43.6" y="1508.7" text-anchor="start" class="n">Turntable no fundo, hardpoints em cima dela, arma do lado de fora.</text>
+<text x="650.2" y="1780.0" text-anchor="middle" class="n">carga</text>
+<text x="157.0" y="1780.0" text-anchor="middle" class="n">carga</text>
+<text x="796.0" y="1486.7" text-anchor="start" class="v">Corte no meio das torretas centrais, visto de trás</text>
+<polygon points="1498.0,1608.7 1451.2,1561.9 860.8,1561.9 814.0,1608.7 814.0,1831.9 860.8,1878.7 1451.2,1878.7 1498.0,1831.9" class="hull"/>
+<polygon points="1485.4,1613.9 1453.2,1581.7 858.8,1581.7 826.6,1613.9 826.6,1826.7 858.8,1858.9 1453.2,1858.9 1485.4,1826.7" class="in"/>
+<rect x="1264.0" y="1637.9" width="216.0" height="164.9" class="wep"/>
+<rect x="832.0" y="1637.9" width="216.0" height="164.9" class="wep"/>
+<rect x="1162.5" y="1713.1" width="50.4" height="2.9" class="etc"/>
+<rect x="1099.1" y="1713.1" width="50.4" height="2.9" class="etc"/>
+<rect x="1120.0" y="1718.9" width="72.0" height="4.3" class="etc"/>
+<rect x="1204.2" y="1717.4" width="56.2" height="5.8" class="etc"/>
+<rect x="1051.6" y="1717.4" width="56.2" height="5.8" class="etc"/>
+<rect x="1099.1" y="1724.6" width="113.8" height="4.3" class="etc"/>
+<rect x="1091.2" y="1699.4" width="129.6" height="10.8" class="buf"/>
+<rect x="1091.2" y="1694.4" width="129.6" height="3.6" class="etc"/>
+<rect x="1091.2" y="1730.4" width="129.6" height="8.6" class="buf"/>
+<rect x="1221.9" y="1637.9" width="38.5" height="54.0" class="eng"/>
+<rect x="1051.6" y="1637.9" width="38.5" height="54.0" class="eng"/>
+<rect x="1221.9" y="1748.7" width="38.5" height="54.0" class="eng"/>
+<rect x="1051.6" y="1748.7" width="38.5" height="54.0" class="eng"/>
+<rect x="1170.4" y="1588.9" width="86.4" height="43.2" class="eng"/>
+<rect x="1055.2" y="1588.9" width="86.4" height="43.2" class="eng"/>
+<rect x="1170.4" y="1808.5" width="86.4" height="43.2" class="eng"/>
+<rect x="1055.2" y="1808.5" width="86.4" height="43.2" class="eng"/>
+<polygon points="1487.2,1646.5 1519.6,1666.3 1519.6,1774.3 1487.2,1794.1" class="gun"/>
+<rect x="1278.4" y="1536.7" width="57.6" height="25.2" class="fan"/>
+<rect x="1278.4" y="1561.9" width="57.6" height="25.2" class="closed"/>
+<rect x="1343.2" y="1536.7" width="57.6" height="25.2" class="fan"/>
+<rect x="1343.2" y="1561.9" width="57.6" height="25.2" class="closed"/>
+<polygon points="824.8,1646.5 792.4,1666.3 792.4,1774.3 824.8,1794.1" class="gun"/>
+<rect x="976.0" y="1536.7" width="57.6" height="25.2" class="fan"/>
+<rect x="976.0" y="1561.9" width="57.6" height="25.2" class="closed"/>
+<rect x="911.2" y="1536.7" width="57.6" height="25.2" class="fan"/>
+<rect x="911.2" y="1561.9" width="57.6" height="25.2" class="closed"/>
+<text x="1372.0" y="1727.5" text-anchor="middle" class="n">torreta</text>
+<text x="940.0" y="1727.5" text-anchor="middle" class="n">torreta</text>
+<rect x="40.0" y="1912.7" width="180.0" height="5.0" class="bar"/>
+<text x="230.0" y="1920.7" text-anchor="start" class="n">500 m (vista de cima e cortes)</text>
+</svg>

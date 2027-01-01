@@ -1,0 +1,8 @@
+{
+  "id": "links-de-secao",
+  "name": "Links de seção",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Faz os links de seção dos documentos do Lumen pularem para o título certo. Não altera nenhum arquivo.",
+  "isDesktopOnly": false
+}

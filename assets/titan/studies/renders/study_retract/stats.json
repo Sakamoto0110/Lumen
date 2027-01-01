@@ -1,0 +1,1701 @@
+{
+ "weapons": [
+  {
+   "name": "Top_Gun",
+   "kind": "top",
+   "at": [
+    -930,
+    0,
+    399.4
+   ],
+   "state": "change",
+   "sink": 172.0,
+   "hits": {
+    "Loading_Hall_Front": 52,
+    "Cargo_Bay_Front__1a": 3
+   },
+   "below": 70
+  },
+  {
+   "name": "Main_Turret_R",
+   "kind": "main",
+   "at": [
+    1100.0,
+    950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 160.0,
+   "hits": {
+    "Water_Belt_Front__5a": 42
+   },
+   "below": 460
+  },
+  {
+   "name": "Front_Gun_R",
+   "kind": "front",
+   "at": [
+    -2775,
+    760.5,
+    0
+   ],
+   "state": "fits",
+   "sink": 122.0,
+   "hits": {},
+   "below": 130
+  },
+  {
+   "name": "ICP_R_1",
+   "kind": "icp",
+   "at": [
+    300.0,
+    950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 84.0,
+   "hits": {
+    "Water_Belt_Front__4a": 34
+   },
+   "below": 65
+  },
+  {
+   "name": "ICP_R_2",
+   "kind": "icp",
+   "at": [
+    540.0,
+    950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 84.0,
+   "hits": {
+    "Water_Belt_Front__5a": 34
+   },
+   "below": 65,
+   "barrels": true
+  },
+  {
+   "name": "ICP_R_3",
+   "kind": "icp",
+   "at": [
+    1660.0,
+    950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 84.0,
+   "hits": {
+    "Water_Belt_Back__1a": 34,
+    "Water_Belt_Back__2a": 2
+   },
+   "below": 65
+  },
+  {
+   "name": "ICP_R_4",
+   "kind": "icp",
+   "at": [
+    1900.0,
+    950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 84.0,
+   "hits": {
+    "Water_Belt_Back__2a": 34
+   },
+   "below": 500
+  },
+  {
+   "name": "Main_Turret_L",
+   "kind": "main",
+   "at": [
+    1100.0,
+    -950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 160.0,
+   "hits": {
+    "Water_Belt_Front__5a": 42
+   },
+   "below": 460
+  },
+  {
+   "name": "Front_Gun_L",
+   "kind": "front",
+   "at": [
+    -2775,
+    -760.5,
+    0
+   ],
+   "state": "fits",
+   "sink": 122.0,
+   "hits": {},
+   "below": 130
+  },
+  {
+   "name": "ICP_L_1",
+   "kind": "icp",
+   "at": [
+    300.0,
+    -950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 84.0,
+   "hits": {
+    "Water_Belt_Front__4a": 34
+   },
+   "below": 65
+  },
+  {
+   "name": "ICP_L_2",
+   "kind": "icp",
+   "at": [
+    540.0,
+    -950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 84.0,
+   "hits": {
+    "Water_Belt_Front__5a": 34
+   },
+   "below": 65,
+   "barrels": true
+  },
+  {
+   "name": "ICP_L_3",
+   "kind": "icp",
+   "at": [
+    1660.0,
+    -950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 84.0,
+   "hits": {
+    "Water_Belt_Back__1a": 34,
+    "Water_Belt_Back__2a": 2
+   },
+   "below": 65
+  },
+  {
+   "name": "ICP_L_4",
+   "kind": "icp",
+   "at": [
+    1900.0,
+    -950.0,
+    0
+   ],
+   "state": "change",
+   "sink": 84.0,
+   "hits": {
+    "Water_Belt_Back__2a": 34
+   },
+   "below": 500
+  },
+  {
+   "name": "PDC_01_TR",
+   "kind": "pdc",
+   "at": [
+    -4560,
+    335.1,
+    90.4
+   ],
+   "state": "fits",
+   "sink": 76.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_01_BR",
+   "kind": "pdc",
+   "at": [
+    -4560,
+    335.1,
+    -90.4
+   ],
+   "state": "fits",
+   "sink": 76.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_01_TL",
+   "kind": "pdc",
+   "at": [
+    -4560,
+    -335.1,
+    90.4
+   ],
+   "state": "fits",
+   "sink": 76.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_01_BL",
+   "kind": "pdc",
+   "at": [
+    -4560,
+    -335.1,
+    -90.4
+   ],
+   "state": "fits",
+   "sink": 76.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_02_TR",
+   "kind": "pdc",
+   "at": [
+    -4350,
+    407.0,
+    108.6
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 65
+  },
+  {
+   "name": "PDC_02_BR",
+   "kind": "pdc",
+   "at": [
+    -4350,
+    407.0,
+    -108.6
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 65
+  },
+  {
+   "name": "PDC_02_TL",
+   "kind": "pdc",
+   "at": [
+    -4350,
+    -407.0,
+    108.6
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 65
+  },
+  {
+   "name": "PDC_02_BL",
+   "kind": "pdc",
+   "at": [
+    -4350,
+    -407.0,
+    -108.6
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 65
+  },
+  {
+   "name": "PDC_03_TR",
+   "kind": "pdc",
+   "at": [
+    -3950,
+    495.0,
+    129.5
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 190
+  },
+  {
+   "name": "PDC_03_BR",
+   "kind": "pdc",
+   "at": [
+    -3950,
+    495.0,
+    -129.5
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 190
+  },
+  {
+   "name": "PDC_03_TL",
+   "kind": "pdc",
+   "at": [
+    -3950,
+    -495.0,
+    129.5
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 190
+  },
+  {
+   "name": "PDC_03_BL",
+   "kind": "pdc",
+   "at": [
+    -3950,
+    -495.0,
+    -129.5
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 190
+  },
+  {
+   "name": "PDC_04_TR",
+   "kind": "pdc",
+   "at": [
+    -3550,
+    583.0,
+    150.3
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 105
+  },
+  {
+   "name": "PDC_04_BR",
+   "kind": "pdc",
+   "at": [
+    -3550,
+    583.0,
+    -150.3
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 105
+  },
+  {
+   "name": "PDC_04_TL",
+   "kind": "pdc",
+   "at": [
+    -3550,
+    -583.0,
+    150.3
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 105
+  },
+  {
+   "name": "PDC_04_BL",
+   "kind": "pdc",
+   "at": [
+    -3550,
+    -583.0,
+    -150.3
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 105
+  },
+  {
+   "name": "PDC_05_TR",
+   "kind": "pdc",
+   "at": [
+    -3150,
+    671.0,
+    171.2
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 230
+  },
+  {
+   "name": "PDC_05_BR",
+   "kind": "pdc",
+   "at": [
+    -3150,
+    671.0,
+    -171.2
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 230
+  },
+  {
+   "name": "PDC_05_TL",
+   "kind": "pdc",
+   "at": [
+    -3150,
+    -671.0,
+    171.2
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 230
+  },
+  {
+   "name": "PDC_05_BL",
+   "kind": "pdc",
+   "at": [
+    -3150,
+    -671.0,
+    -171.2
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 230
+  },
+  {
+   "name": "PDC_06_TR",
+   "kind": "pdc",
+   "at": [
+    -2750,
+    724.7,
+    191.7
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 305
+  },
+  {
+   "name": "PDC_06_BR",
+   "kind": "pdc",
+   "at": [
+    -2750,
+    724.7,
+    -191.7
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 305
+  },
+  {
+   "name": "PDC_06_TL",
+   "kind": "pdc",
+   "at": [
+    -2750,
+    -724.7,
+    191.7
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 305
+  },
+  {
+   "name": "PDC_06_BL",
+   "kind": "pdc",
+   "at": [
+    -2750,
+    -724.7,
+    -191.7
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 305
+  },
+  {
+   "name": "PDC_07_TR",
+   "kind": "pdc",
+   "at": [
+    -2350,
+    757.8,
+    212.1
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_07_BR",
+   "kind": "pdc",
+   "at": [
+    -2350,
+    757.8,
+    -212.1
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_07_TL",
+   "kind": "pdc",
+   "at": [
+    -2350,
+    -757.8,
+    212.1
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_07_BL",
+   "kind": "pdc",
+   "at": [
+    -2350,
+    -757.8,
+    -212.1
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_08_TR",
+   "kind": "pdc",
+   "at": [
+    -1950,
+    790.9,
+    232.5
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 80
+  },
+  {
+   "name": "PDC_08_BR",
+   "kind": "pdc",
+   "at": [
+    -1950,
+    790.9,
+    -232.5
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 80
+  },
+  {
+   "name": "PDC_08_TL",
+   "kind": "pdc",
+   "at": [
+    -1950,
+    -790.9,
+    232.5
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 80
+  },
+  {
+   "name": "PDC_08_BL",
+   "kind": "pdc",
+   "at": [
+    -1950,
+    -790.9,
+    -232.5
+   ],
+   "state": "fits",
+   "sink": 68.0,
+   "hits": {},
+   "below": 80
+  },
+  {
+   "name": "PDC_09_TR",
+   "kind": "pdc",
+   "at": [
+    -1550,
+    819.2,
+    272.7
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 85
+  },
+  {
+   "name": "PDC_09_BR",
+   "kind": "pdc",
+   "at": [
+    -1550,
+    819.2,
+    -272.7
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 85
+  },
+  {
+   "name": "PDC_09_TL",
+   "kind": "pdc",
+   "at": [
+    -1550,
+    -819.2,
+    272.7
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 85
+  },
+  {
+   "name": "PDC_09_BL",
+   "kind": "pdc",
+   "at": [
+    -1550,
+    -819.2,
+    -272.7
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 85
+  },
+  {
+   "name": "PDC_10_TR",
+   "kind": "pdc",
+   "at": [
+    -1150,
+    846.9,
+    315.8
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 125
+  },
+  {
+   "name": "PDC_10_BR",
+   "kind": "pdc",
+   "at": [
+    -1150,
+    846.9,
+    -315.8
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 125
+  },
+  {
+   "name": "PDC_10_TL",
+   "kind": "pdc",
+   "at": [
+    -1150,
+    -846.9,
+    315.8
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 125
+  },
+  {
+   "name": "PDC_10_BL",
+   "kind": "pdc",
+   "at": [
+    -1150,
+    -846.9,
+    -315.8
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 125
+  },
+  {
+   "name": "PDC_11_TR",
+   "kind": "pdc",
+   "at": [
+    -750,
+    874.6,
+    358.8
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 165
+  },
+  {
+   "name": "PDC_11_BR",
+   "kind": "pdc",
+   "at": [
+    -750,
+    874.6,
+    -358.8
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 165
+  },
+  {
+   "name": "PDC_11_TL",
+   "kind": "pdc",
+   "at": [
+    -750,
+    -874.6,
+    358.8
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 165
+  },
+  {
+   "name": "PDC_11_BL",
+   "kind": "pdc",
+   "at": [
+    -750,
+    -874.6,
+    -358.8
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 165
+  },
+  {
+   "name": "PDC_12_TR",
+   "kind": "pdc",
+   "at": [
+    -350,
+    885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_12_BR",
+   "kind": "pdc",
+   "at": [
+    -350,
+    885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_12_TL",
+   "kind": "pdc",
+   "at": [
+    -350,
+    -885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_12_BL",
+   "kind": "pdc",
+   "at": [
+    -350,
+    -885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_13_TR",
+   "kind": "pdc",
+   "at": [
+    50,
+    885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_13_BR",
+   "kind": "pdc",
+   "at": [
+    50,
+    885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_13_TL",
+   "kind": "pdc",
+   "at": [
+    50,
+    -885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_13_BL",
+   "kind": "pdc",
+   "at": [
+    50,
+    -885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_14_TR",
+   "kind": "pdc",
+   "at": [
+    450,
+    885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_14_BR",
+   "kind": "pdc",
+   "at": [
+    450,
+    885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_14_TL",
+   "kind": "pdc",
+   "at": [
+    450,
+    -885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_14_BL",
+   "kind": "pdc",
+   "at": [
+    450,
+    -885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_15_TR",
+   "kind": "pdc",
+   "at": [
+    850,
+    885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_15_BR",
+   "kind": "pdc",
+   "at": [
+    850,
+    885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_15_TL",
+   "kind": "pdc",
+   "at": [
+    850,
+    -885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_15_BL",
+   "kind": "pdc",
+   "at": [
+    850,
+    -885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_16_TR",
+   "kind": "pdc",
+   "at": [
+    1250,
+    885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_16_BR",
+   "kind": "pdc",
+   "at": [
+    1250,
+    885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_16_TL",
+   "kind": "pdc",
+   "at": [
+    1250,
+    -885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_16_BL",
+   "kind": "pdc",
+   "at": [
+    1250,
+    -885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_17_TR",
+   "kind": "pdc",
+   "at": [
+    1650,
+    885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_17_BR",
+   "kind": "pdc",
+   "at": [
+    1650,
+    885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_17_TL",
+   "kind": "pdc",
+   "at": [
+    1650,
+    -885.0,
+    375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_17_BL",
+   "kind": "pdc",
+   "at": [
+    1650,
+    -885.0,
+    -375.0
+   ],
+   "state": "fits",
+   "sink": 66.0,
+   "hits": {},
+   "below": 110
+  },
+  {
+   "name": "PDC_18_TR",
+   "kind": "pdc",
+   "at": [
+    2050,
+    878.7,
+    367.2
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_18_BR",
+   "kind": "pdc",
+   "at": [
+    2050,
+    878.7,
+    -367.2
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_18_TL",
+   "kind": "pdc",
+   "at": [
+    2050,
+    -878.7,
+    367.2
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_18_BL",
+   "kind": "pdc",
+   "at": [
+    2050,
+    -878.7,
+    -367.2
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 500
+  },
+  {
+   "name": "PDC_19_TR",
+   "kind": "pdc",
+   "at": [
+    2450,
+    828.3,
+    304.8
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 95
+  },
+  {
+   "name": "PDC_19_BR",
+   "kind": "pdc",
+   "at": [
+    2450,
+    828.3,
+    -304.8
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 95
+  },
+  {
+   "name": "PDC_19_TL",
+   "kind": "pdc",
+   "at": [
+    2450,
+    -828.3,
+    304.8
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 95
+  },
+  {
+   "name": "PDC_19_BL",
+   "kind": "pdc",
+   "at": [
+    2450,
+    -828.3,
+    -304.8
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 95
+  },
+  {
+   "name": "PDC_20_TR",
+   "kind": "pdc",
+   "at": [
+    2850,
+    777.9,
+    242.4
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 25
+  },
+  {
+   "name": "PDC_20_BR",
+   "kind": "pdc",
+   "at": [
+    2850,
+    777.9,
+    -242.4
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 25
+  },
+  {
+   "name": "PDC_20_TL",
+   "kind": "pdc",
+   "at": [
+    2850,
+    -777.9,
+    242.4
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 25
+  },
+  {
+   "name": "PDC_20_BL",
+   "kind": "pdc",
+   "at": [
+    2850,
+    -777.9,
+    -242.4
+   ],
+   "state": "fits",
+   "sink": 70.0,
+   "hits": {},
+   "below": 25
+  },
+  {
+   "name": "PDC_21_TR",
+   "kind": "pdc",
+   "at": [
+    3250,
+    804.5,
+    209.5
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 55
+  },
+  {
+   "name": "PDC_21_BR",
+   "kind": "pdc",
+   "at": [
+    3250,
+    804.5,
+    -209.5
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 55
+  },
+  {
+   "name": "PDC_21_TL",
+   "kind": "pdc",
+   "at": [
+    3250,
+    -804.5,
+    209.5
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 55
+  },
+  {
+   "name": "PDC_21_BL",
+   "kind": "pdc",
+   "at": [
+    3250,
+    -804.5,
+    -209.5
+   ],
+   "state": "fits",
+   "sink": 69.0,
+   "hits": {},
+   "below": 55
+  },
+  {
+   "name": "Rear_PDC_01",
+   "kind": "pdc",
+   "at": [
+    2900,
+    -300,
+    278.0
+   ],
+   "state": "change",
+   "sink": 66.0,
+   "hits": {
+    "Cargo_Bay_Back__2b": 24
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_02",
+   "kind": "pdc",
+   "at": [
+    2900,
+    300,
+    278.0
+   ],
+   "state": "change",
+   "sink": 66.0,
+   "hits": {
+    "Cargo_Bay_Back__2b": 24
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_03",
+   "kind": "pdc",
+   "at": [
+    4985,
+    -450,
+    232
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_04",
+   "kind": "pdc",
+   "at": [
+    4985,
+    450,
+    232
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_05",
+   "kind": "pdc",
+   "at": [
+    4985,
+    900,
+    -110
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_06",
+   "kind": "pdc",
+   "at": [
+    4985,
+    900,
+    110
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_07",
+   "kind": "pdc",
+   "at": [
+    4250,
+    890.0,
+    -90
+   ],
+   "state": "none",
+   "sink": 66.0,
+   "hits": {
+    "Drive_Outer": 30
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_08",
+   "kind": "pdc",
+   "at": [
+    4250,
+    890.0,
+    90
+   ],
+   "state": "none",
+   "sink": 66.0,
+   "hits": {
+    "Drive_Outer": 30
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_ICP_09",
+   "kind": "icp",
+   "at": [
+    2350,
+    -400,
+    377.0
+   ],
+   "state": "fits",
+   "sink": 97.0,
+   "hits": {},
+   "below": 45
+  },
+  {
+   "name": "Rear_ICP_10",
+   "kind": "icp",
+   "at": [
+    2350,
+    400,
+    377.0
+   ],
+   "state": "fits",
+   "sink": 97.0,
+   "hits": {},
+   "below": 45
+  },
+  {
+   "name": "Rear_ICP_11",
+   "kind": "icp",
+   "at": [
+    3700,
+    890.0,
+    0
+   ],
+   "state": "none",
+   "sink": 84.0,
+   "hits": {
+    "Drive_Outer": 44
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_ICP_12",
+   "kind": "icp",
+   "at": [
+    4680,
+    900,
+    0
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_13",
+   "kind": "pdc",
+   "at": [
+    2950,
+    -600,
+    -269.0
+   ],
+   "state": "change",
+   "sink": 65.0,
+   "hits": {
+    "PDC_Magazine_Back__4a": 27
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_14",
+   "kind": "pdc",
+   "at": [
+    2950,
+    600,
+    -269.0
+   ],
+   "state": "change",
+   "sink": 65.0,
+   "hits": {
+    "PDC_Magazine_Back__4a": 27
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_15",
+   "kind": "pdc",
+   "at": [
+    4985,
+    -450,
+    -232
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_16",
+   "kind": "pdc",
+   "at": [
+    4985,
+    450,
+    -232
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_17",
+   "kind": "pdc",
+   "at": [
+    4985,
+    -900,
+    -110
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_18",
+   "kind": "pdc",
+   "at": [
+    4985,
+    -900,
+    110
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_19",
+   "kind": "pdc",
+   "at": [
+    4250,
+    -890.0,
+    -90
+   ],
+   "state": "none",
+   "sink": 66.0,
+   "hits": {
+    "Drive_Outer": 30
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_PDC_20",
+   "kind": "pdc",
+   "at": [
+    4250,
+    -890.0,
+    90
+   ],
+   "state": "none",
+   "sink": 66.0,
+   "hits": {
+    "Drive_Outer": 30
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_ICP_21",
+   "kind": "icp",
+   "at": [
+    2800,
+    -600,
+    -296.0
+   ],
+   "state": "change",
+   "sink": 87.0,
+   "hits": {
+    "PDC_Magazine_Back__4a": 27
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_ICP_22",
+   "kind": "icp",
+   "at": [
+    2800,
+    600,
+    -296.0
+   ],
+   "state": "change",
+   "sink": 87.0,
+   "hits": {
+    "PDC_Magazine_Back__4a": 27
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_ICP_23",
+   "kind": "icp",
+   "at": [
+    3700,
+    -890.0,
+    0
+   ],
+   "state": "none",
+   "sink": 84.0,
+   "hits": {
+    "Drive_Outer": 44
+   },
+   "below": 0
+  },
+  {
+   "name": "Rear_ICP_24",
+   "kind": "icp",
+   "at": [
+    4680,
+    -900,
+    0
+   ],
+   "state": "none",
+   "sink": null,
+   "hits": {},
+   "below": 0
+  }
+ ],
+ "barrel_tip": 560,
+ "move": [
+  [
+   -800,
+   -900
+  ],
+  [
+   -560,
+   -660
+  ]
+ ],
+ "stations": [
+  [
+   -5000,
+   180,
+   60,
+   25
+  ],
+  [
+   -4400,
+   420,
+   130,
+   48
+  ],
+  [
+   -3000,
+   740,
+   215,
+   72
+  ],
+  [
+   -1900,
+   840,
+   280,
+   90
+  ],
+  [
+   -600.0,
+   950,
+   440,
+   130
+  ],
+  [
+   2000.0,
+   950,
+   440,
+   130
+  ],
+  [
+   3000,
+   800,
+   260,
+   82
+  ],
+  [
+   3500,
+   890,
+   240,
+   80
+  ],
+  [
+   4500,
+   890,
+   225,
+   80
+  ]
+ ],
+ "recess": [
+  4500,
+  5060,
+  900,
+  232
+ ]
+}

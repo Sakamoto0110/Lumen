@@ -1,0 +1,1254 @@
+# Minhas ideias para o jogo
+
+Escreva em qualquer trecho, na ordem que preferir. Deixe imagens, plantas, modelos e outros arquivos em [Intermediates](Intermediates/). Se já souber a que item um arquivo pertence, pode mencionar o nome dele na resposta.
+
+[Índice dos 134 itens](#índice-dos-134-itens) · [Respostas registradas](#respostas-registradas) · [Pergunta em destaque nas notas · 4.1](#4-decks-de-comando) · [Notas livres](#5-outras-ideias)
+
+## 1. Como o jogo continua
+
+ao final de cada contrato, novos contratos surgem, relações com facções alteram, relações entre npc alteram, e durante os contratos, melhorias na nave sao feitas, reparos, reabastecimento, nao sei se teria um verdadeiro final
+
+## 2. Como o jogo começa
+
+e um brief de como seria o começo do jogo:
+
+protagonista: foi contratado por uma grande coorporação para ser o chefe do cdc de uma nave de escolta que recentemente um contrato nao saiu como esperado, e pelas decisoes do antigo chefe do cdc, o cdc foi atingido por um projetil de alta velocidade, matando o antigo chefe, e quase matando a comandante dos radares, visivelmente pelas cicatrizes no rosto e pelo rancor que ela ficou.
+
+nave: uma nave de grande porte com grande poder de fogo, porem devido ao ultimo evento, sofreu avarias graves e varios sistemas foram comprometidos, e outros estao INOPs no começo aguardando reparos
+
+tripulação: capitao: explica como a coorporacao funciona, e obrigacoes e liberdades de cada um (amigavel, profissional e frio quando nescessario), (cdc) encarregada dos radares: rancor pelo protagonista pois o ultimo chefe dela quase matou ela ( rancorosa ), mecanico: lida com os sistemas mecanicos da nave ( neutro ), logistica1: mulher jovem e animada, cuida dos suprimentos medicos e comida ( entusiasmada, ela e o capitao focam em guiar o player inicialmente ), logistica2: cuida da munição e partes nescessarias para reparos mid flight ( mais centrada, objetiva e seria )
+
+## 3. A nave em 3D
+
+algumas mudanças drasticas, a nave precisou crescer, e migraremos para 3d, mas a premissa do gameloop mantem, ainda to migrando a simulação pro 3d
+
+[Modelo em perspectiva](Intermediates/images/V12-nave-3d.png) · [Planta em vista superior](Intermediates/blueprints/V13-vista-superior.png)
+
+## 4. Decks de comando
+
+provavelmente vao ser 7 decks de comando agora, 5 deles analogicos, e 2 no fundo digitais, por mais q seja uma nave de defesa, ainda tem um mega canhao na frente
+
+
+> **4.1 · Pergunta do agente · 19/12/2026 · Em aberto**
+>
+> Na experiência do jogador, qual é a diferença entre um deck analógico e um digital?
+
+
+**Minha resposta**
+
+
+## 5. Outras ideias
+
+
+## Índice dos 134 itens
+
+**Revisão do agente · 19/12/2026** · Os números originais permanecem de 1 a 134. O destaque 4.1 das notas de dezembro é sobre os decks. O item 4 de novembro é sobre o primeiro contrato.
+
+**8 respondidas** · **26 parciais** · **90 em aberto** · 3 adiadas · 3 condicionais · 1 verificação técnica · 2 registros · 1 espaço livre.
+
+Pode responder em português abaixo de qualquer item. Nos parciais, basta acrescentar o que quiser sobre a parte que falta. O link *Detalhes* leva às fontes e ao histórico da revisão.
+
+### Respostas registradas
+
+Já há resposta para os itens [2](#2-flow-in-the-other-branches), [5](#5-checkpoint-placement), [6](#6-restoring-progress), [9](#9-quiet-cdc-work), [12](#12-remaining-roster-details), [13](#13-a-specific-handoff-to-an-assistant), [76](#76-the-longer-effects-of-an-extreme-event) e [91](#91-what-makes-this-crew-feel-like-family). Os itens [7](#7-small-contract-eligibility) e [70](#70-escort-relay-disclosure) são registros de contexto. O [item 36](#36-free-notes-and-corrections) continua livre para anotações.
+
+### Assuntos
+
+| Itens 1–58 | Itens 59–134 |
+|---|---|
+| [1–8 · Abertura e primeiro contrato](#opening-and-first-contract) | [59–65 · Contratos e custos](#contract-conditions-and-economic-consequences) |
+| [9–14 · Tripulação e cotidiano](#crew-authority-and-daily-life) | [66–73 · Instituições e viagens](#institutions-travel-and-contact-verification) |
+| [15–18 · Titan e equipamentos](#titan-equipment-and-simulation) | [74–77 · Narrativa e repercussões](#narrative-and-aftermath) |
+| [19–24 · Contratos, portos e dinheiro](#contracts-ports-and-money) | [78–80 · Interface e edição](#interface-and-authoring) |
+| [25–29 · Universo, rotas e contatos](#universe-routes-and-contacts) | [81–88 · Primeira viagem](#the-first-trip-in-playable-detail) |
+| [30–32 · História e consequências](#story-knowledge-and-consequences) | [89–95 · Convívio e responsabilidades](#crew-governance-and-life-aboard) |
+| [33–35 · Experiência e PixieEngine](#experience-and-pixieengine) | [96–104 · Equipamentos e limites](#operating-limits-and-equipment-behavior) |
+| [36 · Notas livres e correções](#new-material-and-corrections) | [105–111 · Pagamentos e serviços](#payments-port-services-and-persistent-consequences) |
+| [37–43 · Abertura e missão](#opening-and-mission-details) | [112–120 · Comércio e comunicação](#trade-networks-institutions-and-communications) |
+| [44–49 · História da tripulação](#crew-history-and-decisions) | [121–127 · Perspectiva dos personagens](#character-perspective-and-consequences-over-time) |
+| [50–58 · Operação da nave](#ship-operation-and-failure) | [128–134 · Escopo da engine](#engine-scope-and-qualification) |
+
+A [nota sobre os decks](#4-decks-de-comando) registra uma configuração provável. O [item 15](#15-physical-connection-between-decks-and-levels) trata da ligação física e o [item 52](#52-the-effect-of-switching-combat-decks) trata da troca de posição.
+
+## Opening and first contract
+
+The Titan carries supplies from A to B over six cycles and two checkpoints. Accepting the pirate detour grants active cooling at checkpoint 1. The encounter after checkpoint 2 teaches its use. [Opening](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/01-experience-command-and-life.md#arrival-briefing-and-range-familiarization) · [First contract](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/02-universe-routes-and-contracts.md#the-first-contract)
+
+### 1. Cooling feedback in the final encounter
+
+**Parcial** · [Detalhes](Intermediates/docs/001-008-opening.md#item-1) · Revisada em 19/12/2026
+
+O autor considera indicadores visuais ou uma vista térmica. A escolha depende do espaço disponível na interface.
+
+**Seu texto**
+
+Depends a bit of the HUD size, some options
+light indicator like buttons: blinking means require cooling, full bright means requires a lot of cooling and depending on component means different things like started to wear, is close to stall or jam, etc
+another option is a thermal view, also, this is never discussed but the thermal view and radar could share the same panel, beeing able to switch
+
+**Escolha em aberto.** Qual das opções combina melhor com a experiência que você imagina para o jogador?
+
+### 2. Flow in the other branches
+
+**Respondida** · [Detalhes](Intermediates/docs/001-008-opening.md#item-2) · Revisada em 19/12/2026
+
+O autor excluiu essa responsabilidade do primeiro módulo. O exemplo do laboratório fica como referência histórica.
+
+**Pergunta original.** How should the first module distribute flow to the other two components when one is prioritized?
+
+**Sua resposta**
+
+the first module is not responsible to re distribute the flow
+
+### 3. Initial cooling state
+
+**Em aberto** · [Detalhes](Intermediates/docs/001-008-opening.md#item-3) · Revisada em 19/12/2026
+
+**Seu texto**
+
+dont understood, balanced?
+
+**Esclarecimento.** A pergunta se refere ao estado do painel antes da primeira ação do jogador. Quando ele abre o painel, o que já aparece selecionado, se houver uma seleção inicial?
+
+### 4. Pirate target identification
+
+**Parcial** · [Detalhes](Intermediates/docs/001-008-opening.md#item-4) · Revisada em 19/12/2026
+
+**Contexto.** The short detour targets the small pirate outpost and every ship in the offending group.
+
+**Sua resposta**
+
+the capitain will have the coords of more or less the region, eventually the radar will catch the ships, all of then will have similar transponders ( not equals, but similarities )
+
+**Ponto pendente.** Ainda não foi definido se o jogo comunica a confirmação do objetivo ao jogador e, em caso afirmativo, como.
+
+### 5. Checkpoint placement
+
+**Respondida** · [Detalhes](Intermediates/docs/001-008-opening.md#item-5) · Revisada em 19/12/2026
+
+Os dois postos estão situados no relato abaixo. O eventual atraso fica no [item 84](#84-a-delay-on-the-six-cycle-route).
+
+**Pergunta original.** Where in the six-cycle schedule does each stop fall?
+
+**Sua resposta**
+
+c = cycle
+cp = checkpoint
+
+start - c1 - c2 - c3 - cp - c1 - c2 - c3 - cp
+
+combat and engagements accours between cycles, other missions may require more cycles, and besides c1, other cycles may be interrupted by sudden engagement
+
+### 6. Restoring progress
+
+**Respondida** · [Detalhes](Intermediates/docs/001-008-opening.md#item-6) · Revisada em 19/12/2026
+
+O exemplo abaixo já define o que é retomado no posto. O gatilho da gravação é outra decisão.
+
+**Pergunta original.** If the player can resume at an outpost, what state should that resume preserve?
+
+**Sua resposta**
+
+as it was saved ( if goes to the outpost and quits, it will keep the values that was when arrived, if it refuels everything, and quits, it retains full )
+
+### 7. Small-contract eligibility
+
+**Registro** · [Detalhes](Intermediates/docs/001-008-opening.md#item-7)
+
+**Contexto.** The crew paid to fit a basic cannon quickly so the Titan could be authorized for small contracts again. Item 39 covers the separate readiness trial.
+
+### 8. Control before the CDC
+
+**Adiada** · [Detalhes](Intermediates/docs/001-008-opening.md#item-8) · Revisada em 19/12/2026
+
+A nave cresceu e a simulação está migrando para 3D. Na chegada à Titan, a responsável pelos suprimentos recebe o protagonista e indica o CDC. A sequência não fixa quando o controle passa ao jogador.
+
+**Para depois.** Ainda falta definir a primeira ação jogável. O interior percorrível é uma questão separada no [item 130](#130-what-a-traversable-interior-would-require).
+
+## Crew, authority and daily life
+
+Use a particular shift, conversation or incident if one comes to mind. [Crew and routine](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/01-experience-command-and-life.md)
+
+### 9. Quiet CDC work
+
+**Respondida** · [Detalhes](Intermediates/docs/009-014-crew.md#item-9)
+
+**Contexto.** Automation is the usual starting point for turret operation and the chief can intervene.
+
+**Pergunta original.** During one quiet work period on a typical escort, what does the player actually do at the CDC?
+
+**Sua resposta**
+
+calibrate sensors, calibrate turrets, talk to npc, do chores, check supliments and ammo, take care of yourself
+
+### 10. A routine interrupted by an alert
+
+**Parcial** · [Detalhes](Intermediates/docs/009-014-crew.md#item-10) · Revisada em 19/12/2026
+
+Numa emergência, o jogador vai ao CDC investigar.
+
+**Sua resposta**
+
+goes to cdc to see whats the problem
+
+**Ponto pendente.** Quando a emergência termina, o que acontece com a atividade que o jogador deixou pela metade?
+
+### 11. Missing a contract briefing
+
+**Parcial** · [Detalhes](Intermediates/docs/009-014-crew.md#item-11) · Revisada em 19/12/2026
+
+Fora de missão, as ofertas são apresentadas no café da manhã. Quando o jogador falta à reunião, um contrato é escolhido automaticamente.
+
+**Sua resposta**
+
+the contract is auto selected
+
+**Ponto pendente.** Como o jogador descobre qual contrato foi escolhido na sua ausência?
+
+### 12. Remaining roster details
+
+**Respondida** · [Detalhes](Intermediates/docs/009-014-crew.md#item-12) · Revisada em 19/12/2026
+
+Os demais tripulantes são principalmente ajudantes. A relação entre mecânico e engenheiro fica no [item 44](#44-engineer-and-mechanic-responsibilities).
+
+**Pergunta original.** Who else belongs on the roster, or what personal detail about an established crew member is ready to record?
+
+**Sua resposta**
+
+the other crewmembers are not that relevant, they are more helpers for the main rooster
+
+### 13. A specific handoff to an assistant
+
+**Respondida** · [Detalhes](Intermediates/docs/009-014-crew.md#item-13) · Revisada em 19/12/2026
+
+O exemplo abaixo já inclui a condição que encerra a tarefa. O conflito de agenda entre departamentos fica no [item 92](#92-two-assignments-for-one-crew-member).
+
+**Pergunta original.** Describe one situation where an assistant can take over a station, and where their authority stops.
+
+**Sua resposta**
+
+tell the assistent to keep monitoring motor and keep it in stable performace to avoid overheating ( when the motor already is in a unstable state ), so the assistent is dismisseed after the motor is stable again ( this involves tweaks )
+
+### 14. After a power request is refused
+
+**Em aberto** · [Detalhes](Intermediates/docs/009-014-crew.md#item-14)
+
+**Contexto.** The engineer can refuse a CDC request when the reserve is near critical.
+
+**Pergunta.** What can the CDC chief do after that refusal?
+
+## Titan, equipment and simulation
+
+Describe a part through what the crew sees and does when it works well or starts going wrong. [Titan and systems](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/03-titan-and-ship-systems.md)
+
+### 15. Physical connection between decks and levels
+
+**Parcial** · [Detalhes](Intermediates/docs/015-018-titan.md#item-15) · Revisada em 19/12/2026
+
+A configuração mais recente prevê, provisoriamente, sete decks de comando, cinco analógicos e dois digitais “no fundo”. A [planta atual](Intermediates/blueprints/V13-vista-superior.png) mostra níveis físicos. A antiga divisão de seis posições espelhadas é histórica.
+
+**Ponto pendente.** Na Titan ampliada, que ligação existe entre um deck de comando e os espaços da nave que ele atende?
+
+### 16. Response to a high-G warning
+
+**Em aberto** · [Detalhes](Intermediates/docs/015-018-titan.md#item-16)
+
+**Contexto.** The commander maneuvers the ship. Ignoring a warning can damage or destroy guns.
+
+**Pergunta.** What can the CDC chief do during the warning to protect the affected equipment?
+
+### 17. A concrete case of motor overload
+
+**Em aberto** · [Detalhes](Intermediates/docs/015-018-titan.md#item-17)
+
+**Contexto.** The opening generator is weaker and the transmission is unreliable. Overload can occur with the controller on. With it off, rotation is manual.
+
+**Pergunta.** What specific rotation request or change in load should make the player encounter an overload?
+
+### 18. Barrel coverage
+
+**Em aberto** · [Detalhes](Intermediates/docs/015-018-titan.md#item-18)
+
+**Contexto.** The first module can target the barrel. The inspected Lab cools its rear through the active circuit.
+
+**Pergunta.** What part of the opening barrel should receive powered cooling?
+
+## Contracts, ports and money
+
+The corporation's share and setbacks come out before the crew balances spending. A single contract is enough to illustrate how a rule could work. [Contracts and settlement](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/02-universe-routes-and-contracts.md#contract-settlement-and-the-crews-budget)
+
+### 19. Authority over the remaining budget
+
+**Adiada** · [Detalhes](Intermediates/docs/019-024-contracts.md#item-19)
+
+**Contexto.** You are still considering a contract-dependent rule, with possible chance and a plausible narrative explanation in very ambiguous cases.
+
+**Para depois.** Return to this when you have a particular spending decision whose outcome you want to define.
+
+### 20. Mandatory expenses and adjustable allocations
+
+**Em aberto** · [Detalhes](Intermediates/docs/019-024-contracts.md#item-20)
+
+**Contexto.** The corporation and the costs of setbacks are accounted for first. The rest is divided among ship maintenance, operating supplies, provisions, improvements, third parties and officer pay.
+
+**Pergunta.** Within those six remaining allocations, which costs have to be covered before the crew can redirect funds?
+
+### 21. The cost of a setback
+
+**Em aberto** · [Detalhes](Intermediates/docs/019-024-contracts.md#item-21)
+
+**Contexto.** Side effects and setbacks have a place in the payment order.
+
+**Pergunta.** Give one in-game example of a setback that reduces the contract proceeds.
+
+### 22. CDC influence on route choices
+
+**Em aberto** · [Detalhes](Intermediates/docs/019-024-contracts.md#item-22)
+
+**Contexto.** The captain consults department heads. An established case pits nearby maintenance against risking a longer trip to buy armament at a larger port.
+
+**Pergunta.** When the heads disagree, what does the player's input change about the route decision?
+
+### 23. Offer eligibility
+
+**Em aberto** · [Detalhes](Intermediates/docs/019-024-contracts.md#item-23) · Revisada em 19/12/2026
+
+Novas ofertas surgem ao fim de um contrato. A reunião no café da manhã serve para apresentá-las. A seleção automática por ausência fica no [item 11](#11-missing-a-contract-briefing).
+
+**Pergunta.** O que determina quais ofertas ficam disponíveis para a tripulação?
+
+### 24. Ending a job early
+
+**Em aberto** · [Detalhes](Intermediates/docs/019-024-contracts.md#item-24)
+
+**Contexto.** Contract endings can change relationships, and ship work can take place during a contract.
+
+**Pergunta.** If a job is interrupted or abandoned, what persists into the next opportunity?
+
+## Universe, routes and contacts
+
+A single region or encounter can answer several of these over time. [Universe and routes](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/02-universe-routes-and-contracts.md) · [Contacts and scale](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/04-contacts-scale-and-cdc.md)
+
+### 25. Crossing a zone boundary
+
+**Parcial** · [Detalhes](Intermediates/docs/025-029-universe.md#item-25)
+
+**Contexto.** A zona negra is beyond beacons and has high piracy and patrol activity. A zona preta is well beyond signals, with no regular patrols and only exceptional patrol presence.
+
+**Ponto pendente.** What can the crew still communicate or verify when entering either of these zones?
+
+### 26. Criteria behind ship classes
+
+**Em aberto** · [Detalhes](Intermediates/docs/025-029-universe.md#item-26) · Opcional
+
+**Contexto.** Titans and Raptors have exceptional firepower below flagships. Raptors are the faster stealth variant, often with one weapon. Flagships are advanced military platforms, and megaships usually carry defensive armament.
+
+**Pergunta.** If there is a formal classification in the setting, which criteria determine the category of a new ship?
+
+### 27. Daily life away from the Titan
+
+**Em aberto** · [Detalhes](Intermediates/docs/025-029-universe.md#item-27) · Opcional
+
+**Pergunta.** Describe an ordinary day at a location you already picture.
+
+### 28. What counts as aggression
+
+**Em aberto** · [Detalhes](Intermediates/docs/025-029-universe.md#item-28)
+
+**Contexto.** A distant contact can be dangerous without proof of hostility. The party that approaches first may be treated as the intruder. Some contracts permit a response only after an attack.
+
+**Pergunta.** In one encounter, what action counts as an approach or attack for the rule that applies there?
+
+### 29. Distant-to-local representation
+
+**Em aberto** · [Detalhes](Intermediates/docs/025-029-universe.md#item-29) · Revisada em 19/12/2026
+
+A representação de entidades distantes continua sendo uma intenção. A migração da simulação para 3D está em andamento.
+
+**Pergunta.** O que o jogador deve perceber como contínuo na passagem de uma representação distante para uma local?
+
+## Story, knowledge and consequences
+
+Use the author version for spoilers you want recorded. [Story and character knowledge](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/05-story-and-character-knowledge.md)
+
+### 30. Who learns what after an incident
+
+**Parcial** · [Detalhes](Intermediates/docs/030-032-story.md#item-30) · Opcional · Revisada em 19/12/2026
+
+Há um exemplo na história da patrulha. O capitão tem informações prévias e pretende dar uma versão dos fatos. O que se sabe e o que entra no registro oficial podem divergir.
+
+**Ponto pendente.** Nesse episódio, como a informação chega a um personagem que ainda não a tinha? O destino da versão oficial fica no item 77.
+
+### 31. Player agency at the turning point
+
+**Em aberto** · [Detalhes](Intermediates/docs/030-032-story.md#item-31)
+
+**Contexto.** The captain orders the escorted vessel destroyed, knows what it carries through company ties and plans a later account. The rupture reveals the people aboard.
+
+**Pergunta.** What action is actually available to the player when the captain gives the order?
+
+### 32. Long-term stakes
+
+**Parcial** · [Detalhes](Intermediates/docs/030-032-story.md#item-32) · Opcional · Revisada em 19/12/2026
+
+Contratos alteram a nave e as relações com facções e entre NPCs. Um final definitivo continua incerto.
+
+**Ponto pendente.** Qual dessas mudanças acumuladas deve importar mais para o jogador depois de vários contratos, ou há outra que você tem em mente?
+
+## Experience and PixieEngine
+
+Describe the experience or an observed limitation in your own terms. The technical assessment can trace it to game logic, tools or the Engine. [PixieEngine assessment](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/06-pixieengine-capability-assessment.md)
+
+### 33. What the turret camera needs to show
+
+**Em aberto** · [Detalhes](Intermediates/docs/033-035-experience.md#item-33) · Revisada em 19/12/2026
+
+O 3D da simulação está confirmado. A [imagem da nave](Intermediates/images/V12-nave-3d.png) é uma captura do modelo em edição. A vista do jogador continua em discussão.
+
+**Pergunta.** Que experiência uma câmera vinculada à nave permitiria que as outras vistas não oferecem?
+
+### 34. Radar precision evidence
+
+**Verificação técnica** · [Detalhes](Intermediates/docs/033-035-experience.md#item-34) · Revisada em 19/12/2026
+
+O relato sobre precisão e a avaliação técnica são de uma revisão anterior à migração para 3D. As duas imagens atuais mostram a nave e a planta.
+
+**Evidência.** Se já houver um registro do problema, vincular aqui a versão, a cena e o sintoma observado. Não há exigência de produzir um teste novo.
+
+### 35. Controls visible together in combat
+
+**Em aberto** · [Detalhes](Intermediates/docs/033-035-experience.md#item-35) · Revisada em 19/12/2026
+
+Os painéis do laboratório servem de referência. A divisão provável entre decks analógicos e digitais ainda não determina a interface do jogador.
+
+**Pergunta.** Em um momento de muita atividade, que informações precisam continuar visíveis juntas?
+
+## New material and corrections
+
+### 36. Free notes and corrections
+
+**Notas livres** · [Detalhes](Intermediates/docs/036-notes.md#item-36)
+
+**Anotações.** Escreva aqui qualquer ideia, correção ou referência que ainda não tenha um lugar próprio.
+
+## Opening and mission details
+
+These questions develop the state of the ship at arrival and the specific events of the first delivery. [First contract](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/02-universe-routes-and-contracts.md#the-first-contract)
+
+### 37. Starting equipment still to identify
+
+**Parcial** · [Detalhes](Intermediates/docs/037-043-mission.md#item-37) · Revisada em 19/12/2026
+
+A Titan começa avariada e com sistemas indisponíveis. A nave ampliada e sua função defensiva estão descritas nas notas 3 e 4. A planta não retrata necessariamente a condição da nave ao embarcar.
+
+**Ponto pendente.** Na chegada do protagonista, o que a tripulação já pode fazer e o que ainda está indisponível por causa do incidente?
+
+### 38. Finishing the range exercise
+
+**Em aberto** · [Detalhes](Intermediates/docs/037-043-mission.md#item-38)
+
+**Contexto.** The range teaches rotation response, shared power and heat on the starter equipment.
+
+**Pergunta.** What event or action marks the end of the exercise and moves the player forward?
+
+### 39. Readiness-trial outcome
+
+**Em aberto** · [Detalhes](Intermediates/docs/037-043-mission.md#item-39)
+
+**Contexto.** The corporation tests readiness with an A-to-B supply run over six cycles and two stops.
+
+**Pergunta.** What does the corporation evaluate at delivery to determine the outcome of this particular trial?
+
+### 40. The last encounter's place in the world
+
+**Em aberto** · [Detalhes](Intermediates/docs/037-043-mission.md#item-40)
+
+**Contexto.** Stronger enemies after checkpoint 2 make cooling necessary. The encounter is intended to be manageable.
+
+**Pergunta.** Who are those later enemies in the setting, or what brings them to the final leg?
+
+### 41. How time advances within a cycle
+
+**Em aberto** · [Detalhes](Intermediates/docs/037-043-mission.md#item-41)
+
+**Contexto.** The order of activities is already defined. Checkpoint intervals are measured in cycles.
+
+**Pergunta.** During sleep, waiting or other downtime, how should time advance from the player's point of view?
+
+### 42. A pirate ship that leaves the encounter
+
+**Em aberto** · [Detalhes](Intermediates/docs/037-043-mission.md#item-42)
+
+**Contexto.** The detour objective includes all ships of the specified pirate group.
+
+**Pergunta.** How should the quest count progress if one of those ships escapes before the encounter ends?
+
+### 43. Accessing outpost lore
+
+**Em aberto** · [Detalhes](Intermediates/docs/037-043-mission.md#item-43)
+
+**Contexto.** Lore at an outpost is optional.
+
+**Pergunta.** How does an interested player find or read that lore during a stop?
+
+## Crew history and decisions
+
+The captain, the engineer and the upbeat logistics chief bought the Titan together. Individual episodes can establish how they came to work together and how others joined. [Crew and authority](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/01-experience-command-and-life.md)
+
+### 44. Engineer and mechanic responsibilities
+
+**Em aberto** · [Detalhes](Intermediates/docs/044-049-crew-history.md#item-44)
+
+**Contexto.** The engineer controls power decisions. The earlier cast describes a mechanic who handles mechanical systems.
+
+**Pergunta.** Do these describe one person or different crew members, and where is the boundary between their duties?
+
+### 45. Why the founders bought the Titan
+
+**Em aberto** · [Detalhes](Intermediates/docs/044-049-crew-history.md#item-45) · Opcional
+
+**Contexto.** The captain, the upbeat logistics chief and the engineer bought it fifteen years before the opening, then gradually improved it.
+
+**Pergunta.** What did the three hope to do when they bought the ship?
+
+### 46. How the radar commander's relationship changes
+
+**Em aberto** · [Detalhes](Intermediates/docs/044-049-crew-history.md#item-46)
+
+**Contexto.** She was nearly killed in the previous incident, bears visible scars and already shows resentment when she meets the protagonist.
+
+**Pergunta.** What experience could change how she feels about the new CDC chief?
+
+### 47. The crew's response to involuntary absence
+
+**Em aberto** · [Detalhes](Intermediates/docs/044-049-crew-history.md#item-47)
+
+**Contexto.** An extreme event can block attendance for up to two cycles. The captain eventually tries to talk with the protagonist.
+
+**Pergunta.** What do the other crew members understand and how do they respond to the forced absence?
+
+### 48. The purpose of leisure
+
+**Em aberto** · [Detalhes](Intermediates/docs/044-049-crew-history.md#item-48) · Opcional
+
+**Contexto.** The player can talk with NPCs, exercise and take care of themselves during leisure.
+
+**Pergunta.** Pick one leisure choice and describe what you want it to mean or change for the player.
+
+### 49. Questioning a direct order
+
+**Em aberto** · [Detalhes](Intermediates/docs/044-049-crew-history.md#item-49)
+
+**Contexto.** The captain retains overall responsibility and can delegate firing authority to the CDC.
+
+**Pergunta.** What happens in an ordinary assignment if the CDC chief challenges or refuses a direct order?
+
+## Ship operation and failure
+
+Use a routine operating case or a failure you already picture. The goal is to connect the parts of the ship to choices the crew can make. [Titan and systems](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/03-titan-and-ship-systems.md)
+
+### 50. Priority when electrical supply is short
+
+**Em aberto** · [Detalhes](Intermediates/docs/050-058-ship.md#item-50)
+
+**Contexto.** Multiple systems share power. The engineer can refuse a request and the Lab has its own proportional supply rule.
+
+**Pergunta.** Which loads get priority in the complete game when simultaneous demand exceeds supply?
+
+### 51. What happens to the drives under deck demand
+
+**Em aberto** · [Detalhes](Intermediates/docs/050-058-ship.md#item-51)
+
+**Contexto.** Running every turret at full power can compromise the drives.
+
+**Pergunta.** What effect does that have on propulsion in play, and what indicates that the drives have recovered?
+
+### 52. The effect of switching combat decks
+
+**Em aberto** · [Detalhes](Intermediates/docs/050-058-ship.md#item-52) · Revisada em 19/12/2026
+
+O padrão geral é automático. A [nota 4.1](#4-decks-de-comando) trata da diferença entre os tipos de deck. Este item trata da passagem de uma posição a outra, inclusive entre posições do mesmo tipo.
+
+**Pergunta.** Quando o jogador muda de posição, o que muda no que ele vê ou pode fazer?
+
+### 53. Hands-on maintenance during travel
+
+**Em aberto** · [Detalhes](Intermediates/docs/050-058-ship.md#item-53)
+
+**Contexto.** The crew pays for maintenance, and repairs and upgrades can happen during contracts. The first cooling installation is handled by the game.
+
+**Pergunta.** In one ordinary repair during travel, what part, if any, belongs to the player?
+
+### 54. Coolant as a later supply
+
+**Adiada** · [Detalhes](Intermediates/docs/050-058-ship.md#item-54)
+
+**Contexto.** The first module has unlimited coolant availability. Liquid coolant replenishment and further controls are intended later.
+
+**Para depois.** What change introduces finite coolant as a resource the crew has to replenish?
+
+### 55. Consequences across modules
+
+**Em aberto** · [Detalhes](Intermediates/docs/050-058-ship.md#item-55) · Revisada em 19/12/2026
+
+A nave cresceu. A [planta](Intermediates/blueprints/V13-vista-superior.png) mostra espaços e níveis, sem estabelecer como os serviços dependem uns dos outros.
+
+**Pergunta.** Give a fictional ship example where damage to one module interrupts service to another.
+
+### 56. Using a backup
+
+**Em aberto** · [Detalhes](Intermediates/docs/050-058-ship.md#item-56) · Revisada em 19/12/2026
+
+A ideia de redundância vem de uma concepção anterior. As anotações de uma planta não confirmam por si só uma regra de jogo.
+
+**Pergunta.** In a specific failure, what causes the backup to take over?
+
+### 57. What turret upgrades let the crew adjust
+
+**Em aberto** · [Detalhes](Intermediates/docs/050-058-ship.md#item-57)
+
+**Contexto.** The basic cannon uses base, motor, turntable and one barrel with tuned values. The campaign introduces active cooling as a grant.
+
+**Pergunta.** Once a later turret improvement is installed, which aspects should the player be able to tune or choose?
+
+### 58. The CDC's role in a hangar launch
+
+**Em aberto** · [Detalhes](Intermediates/docs/050-058-ship.md#item-58) · Revisada em 19/12/2026
+
+A concepção anterior situava hangares no meio. A Titan ampliada tem uma nova planta, e a relação entre os níveis e os decks de comando ainda está aberta.
+
+**Pergunta.** For a launch you already picture, which decision falls to the CDC chief?
+
+## Contract conditions and economic consequences
+
+Follow a concrete job from the briefing to the next assignment if its details are already clear. [Contracts and settlement](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/02-universe-routes-and-contracts.md)
+
+### 59. Authority to accept a contract
+
+**Em aberto** · [Detalhes](Intermediates/docs/059-065-settlement.md#item-59) · Revisada em 19/12/2026
+
+Se o jogador perder a reunião, a seleção é automática. A dúvida aqui é sobre uma reunião com os oficiais presentes, separada da decisão de rota do item 22.
+
+**Pergunta.** Se os oficiais presentes discordarem sobre aceitar um contrato, quem tem a palavra final?
+
+### 60. Cargo information before departure
+
+**Em aberto** · [Detalhes](Intermediates/docs/059-065-settlement.md#item-60)
+
+**Contexto.** Cargo may be confidential or illegal. A captain's company ties can give information beyond the brief in a specific narrative case.
+
+**Pergunta.** What does the CDC chief normally learn about the cargo when a contract is presented?
+
+### 61. How a port runs its stock
+
+**Em aberto** · [Detalhes](Intermediates/docs/059-065-settlement.md#item-61)
+
+**Contexto.** Checkpoint stops provide fuel and may offer ammunition if they have it. Different ports can support different work.
+
+**Pergunta.** What determines the supplies available at a particular outpost on arrival?
+
+### 62. An example of spending changing a relationship
+
+**Em aberto** · [Detalhes](Intermediates/docs/059-065-settlement.md#item-62) · Opcional
+
+**Contexto.** You established that balancing expenses can influence relationships among NPCs.
+
+**Pergunta.** Give one spending choice that would change how two crew members regard each other and what each cares about in that decision.
+
+### 63. When the crew learns the costs
+
+**Em aberto** · [Detalhes](Intermediates/docs/059-065-settlement.md#item-63)
+
+**Contexto.** Gross pay and costs are both high. The eight settlement categories have an established order.
+
+**Pergunta.** Which expenses are disclosed before acceptance and which are discovered at settlement?
+
+### 64. How results affect faction standing
+
+**Em aberto** · [Detalhes](Intermediates/docs/059-065-settlement.md#item-64)
+
+**Contexto.** Relationships with factions can change when a contract ends.
+
+**Pergunta.** What result in one concrete job changes a faction's attitude, and toward whom?
+
+### 65. Variety beyond the first jobs
+
+**Parcial** · [Detalhes](Intermediates/docs/059-065-settlement.md#item-65) · Opcional · Revisada em 19/12/2026
+
+O autor já descreveu a decisão entre duas entregas para lados opostos na mesma lua. A posição desse exemplo na campanha continua indefinida.
+
+**Ponto pendente.** Que decisão diferencia um contrato posterior da primeira entrega, se você já tiver outro exemplo em mente?
+
+## Institutions, travel and contact verification
+
+An example from one route or encounter can establish how a rule works in context. [Universe and routes](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/02-universe-routes-and-contracts.md) · [Contacts and scale](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/04-contacts-scale-and-cdc.md)
+
+### 66. Relations among the major powers
+
+**Parcial** · [Detalhes](Intermediates/docs/066-073-institutions.md#item-66) · Revisada em 19/12/2026
+
+O caso das entregas na mesma lua mostra interesses empresariais opostos afetando o trabalho da tripulação.
+
+**Ponto pendente.** Nesse exemplo, como se relacionam as instituições que querem resultados opostos?
+
+### 67. Internal enforcement in a corporate zone
+
+**Em aberto** · [Detalhes](Intermediates/docs/066-073-institutions.md#item-67)
+
+**Contexto.** Interplanetary law cannot intervene in corporate territory.
+
+**Pergunta.** Who handles a dispute inside one of those territories and what authority do they use?
+
+### 68. What beacons do and who maintains them
+
+**Em aberto** · [Detalhes](Intermediates/docs/066-073-institutions.md#item-68)
+
+**Contexto.** Beacon or signal coverage is one of the features distinguishing the route zones.
+
+**Pergunta.** How would a normal ship use a beacon, and who provides the service?
+
+### 69. When the Titan loses radar visibility
+
+**Em aberto** · [Detalhes](Intermediates/docs/066-073-institutions.md#item-69)
+
+**Contexto.** The protagonist's Titan can disappear from radar despite lacking stealth classification. A Raptor can remain off radar until it engages.
+
+**Pergunta.** What circumstance should cause the Titan itself to disappear from a track?
+
+### 70. Escort relay disclosure
+
+**Registro** · [Detalhes](Intermediates/docs/066-073-institutions.md#item-70)
+
+**Contexto.** An identification attempt aimed at the escorted ship's transponder can reach the linked relay and reveal ship type. The cargo manifest is a separate question.
+
+### 71. Conflicting contact evidence
+
+**Em aberto** · [Detalhes](Intermediates/docs/066-073-institutions.md#item-71)
+
+**Contexto.** A transponder is a claim. The Lab can present a conflict between what is claimed and what is seen.
+
+**Pergunta.** In the complete game, what evidence, if any, lets the CDC chief resolve a conflict like that?
+
+### 72. Travel limits between stops
+
+**Em aberto** · [Detalhes](Intermediates/docs/066-073-institutions.md#item-72)
+
+**Contexto.** Missions use nodes, mostly ports and stations. Some alternate routes are shorter, and approaches near moons and planets can be dangerous.
+
+**Pergunta.** What limits the Titan's ability to reach the next stop without resupply or other services?
+
+### 73. An ordinary trade-route inspection
+
+**Em aberto** · [Detalhes](Intermediates/docs/066-073-institutions.md#item-73)
+
+**Contexto.** Trade routes have frequent manifest checks. The rules and authorities differ across territories.
+
+**Pergunta.** What can the crew observe or do during one routine inspection?
+
+## Narrative and aftermath
+
+Record what is true in the setting and, where it matters, which character or player perspective has access to it. [Story and character knowledge](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/05-story-and-character-knowledge.md)
+
+### 74. What the protagonist knows before arrival
+
+**Em aberto** · [Detalhes](Intermediates/docs/074-077-aftermath.md#item-74)
+
+**Contexto.** The predecessor was killed, the radar commander was injured and the captain leaves the exact story undisclosed at first.
+
+**Pergunta.** What has the protagonist already heard before boarding the Titan?
+
+### 75. How the captain shows support
+
+**Parcial** · [Detalhes](Intermediates/docs/074-077-aftermath.md#item-75) · Opcional · Revisada em 19/12/2026
+
+O capitão tenta confortar o protagonista de forma sincera. O apoio pode aumentar o peso do ocorrido.
+
+**Ponto pendente.** Se já tiver a cena em mente, que gesto ou fala expressa esse apoio?
+
+### 76. The longer effects of an extreme event
+
+**Respondida** · [Detalhes](Intermediates/docs/074-077-aftermath.md#item-76) · Revisada em 19/12/2026
+
+**Pergunta original.** What changes should the player notice over the following cycles as the event affects the protagonist?
+
+Depois de um acontecimento extremo, a opção de aceitar o convite para o café pode ficar indisponível por até dois ciclos. O capitão acaba tentando conversar. Os dois ciclos limitam a indisponibilidade da opção, sem fixar a duração do sofrimento.
+
+### 77. Who hears the account of the patrol incident
+
+**Parcial** · [Detalhes](Intermediates/docs/074-077-aftermath.md#item-77) · Revisada em 19/12/2026
+
+Há uma versão que o capitão pretende apresentar. A intenção dele não estabelece o conteúdo do relato que chegará a terceiros.
+
+**Ponto pendente.** Quem ouve o relato e que versão chega a essa pessoa?
+
+## Interface and authoring
+
+Describe what the player or author needs to do. The Engine assessment can then trace that need to the relevant tooling or runtime. [PixieEngine assessment](../docs/game-design/referencias/space-escort-2026-11-26/docs/space-escort/chapters/06-pixieengine-capability-assessment.md)
+
+### 78. Feedback through different channels
+
+**Em aberto** · [Detalhes](Intermediates/docs/078-080-interface.md#item-78) · Opcional
+
+**Contexto.** The early console direction considers caution and warning signals. Their exact presentation is open.
+
+**Pergunta.** Which warnings should remain recognizable with the sound off or color cues unavailable?
+
+### 79. Simultaneous scene views
+
+**Condicional** · [Detalhes](Intermediates/docs/078-080-interface.md#item-79) · Revisada em 19/12/2026
+
+A avaliação antiga descreve uma versão 2D do editor. O projeto migra para 3D, e a necessidade de vistas simultâneas continua em aberto.
+
+**Pergunta.** Se a experiência exigir mais de uma vista ao mesmo tempo, quais precisam permanecer visíveis juntas?
+
+### 80. PixieEditor authoring priorities
+
+**Em aberto** · [Detalhes](Intermediates/docs/078-080-interface.md#item-80) · Revisada em 19/12/2026
+
+A inspeção antiga do editor pertence àquela revisão. A nave cresceu e a simulação passa para 3D.
+
+**Pergunta.** Que tarefa de preparação ou revisão da Titan ampliada você gostaria de realizar diretamente no editor?
+
+## The first trip in playable detail
+
+### 81. The crew's short introduction to the console
+
+**Em aberto** · [Detalhes](Intermediates/docs/081-088-first-trip.md#item-81)
+
+**Contexto.** The new chief already knows how to operate a CDC. The opening briefing covers this ship's particular nuances.
+
+**Pergunta.** Which controls or readings do the crew actually explain before the firing-range visit?
+
+### 82. Help the player can return to
+
+**Em aberto** · [Detalhes](Intermediates/docs/081-088-first-trip.md#item-82) · Opcional
+
+**Contexto.** The initial briefing is intentionally brief and the player learns by operating the cannon.
+
+**Pergunta.** What can the player review later if they forget what an instrument or control means?
+
+### 83. Leaving a checkpoint outpost
+
+**Em aberto** · [Detalhes](Intermediates/docs/081-088-first-trip.md#item-83)
+
+**Contexto.** The checkpoints are working stops with refueling, possible ammunition, lore and quests.
+
+**Pergunta.** Who decides when the Titan leaves an outpost, and how does that appear to the player?
+
+### 84. A delay on the six-cycle route
+
+**Em aberto** · [Detalhes](Intermediates/docs/081-088-first-trip.md#item-84) · Revisada em 19/12/2026
+
+A resposta ao [item 5](#5-checkpoint-placement) situa o primeiro posto após três ciclos e o segundo após mais três. O trecho entre o segundo posto e B não tem duração definida.
+
+**Pergunta.** Se uma parada ou o desvio levar mais tempo do que o previsto, o que acontece com o prazo da entrega?
+
+### 85. Recovery before delivery
+
+**Em aberto** · [Detalhes](Intermediates/docs/081-088-first-trip.md#item-85)
+
+**Contexto.** The first contract is a manageable readiness trial and heat matters during the run.
+
+**Pergunta.** If the Titan cannot continue after an operating failure, what recovery can the crew attempt before the delivery ends?
+
+### 86. Who provides the cooling module
+
+**Parcial** · [Detalhes](Intermediates/docs/081-088-first-trip.md#item-86) · Opcional · Revisada em 19/12/2026
+
+O primeiro posto fornece o adiantamento quando a tripulação aceita a tarefa. A entrega do benefício já está situada.
+
+**Ponto pendente.** Dentro da história, quem autoriza esse adiantamento?
+
+### 87. Reporting the detour result
+
+**Em aberto** · [Detalhes](Intermediates/docs/081-088-first-trip.md#item-87)
+
+**Contexto.** The objective covers the pirate outpost and its ships. The module is already granted when the crew accepts.
+
+**Pergunta.** How does the port learn whether the Titan completed the detour?
+
+### 88. The logistics handoff at delivery
+
+**Em aberto** · [Detalhes](Intermediates/docs/081-088-first-trip.md#item-88)
+
+**Contexto.** The conclusion teaches replenishment of fuel and ammunition. Liquid coolant becomes a later concern.
+
+**Pergunta.** When the Titan reaches B, what actual logistics action or decision does the player learn to make?
+
+## Crew governance and life aboard
+
+### 89. The radar commander's account of the earlier hit
+
+**Em aberto** · [Detalhes](Intermediates/docs/089-095-life-aboard.md#item-89) · Opcional
+
+**Contexto.** Her scars and resentment are established. The previous chief's decisions led to the hit.
+
+**Pergunta.** If she eventually describes it, what part of the incident does she remember or emphasize?
+
+### 90. Returning to a watch
+
+**Em aberto** · [Detalhes](Intermediates/docs/089-095-life-aboard.md#item-90) · Revisada em 19/12/2026
+
+O [item 13](#13-a-specific-handoff-to-an-assistant) já traz um exemplo de tarefa temporária e de quando ela termina.
+
+**Pergunta.** Ao reassumir o posto, o que o chefe do CDC precisa saber sobre o período em que esteve ausente?
+
+### 91. What makes this crew feel like family
+
+**Respondida** · [Detalhes](Intermediates/docs/089-095-life-aboard.md#item-91) · Opcional · Revisada em 19/12/2026
+
+**Pergunta original.** What ordinary habit or interaction shows that sense of family before the plot puts it under pressure?
+
+O café da manhã coletivo é um hábito da tripulação. O capitão reserva esse tempo para que conversem sobre problemas pessoais e necessidades da nave. A importância da presença de cada pessoa aparece também no efeito de faltar por escolha própria.
+
+### 92. Two assignments for one crew member
+
+**Em aberto** · [Detalhes](Intermediates/docs/089-095-life-aboard.md#item-92)
+
+**Contexto.** The Titan has at most fifteen crew, about half of them assistants.
+
+**Pergunta.** When two departments need the same person at once, how is the conflict resolved?
+
+### 93. Appointments aboard a privately owned ship
+
+**Parcial** · [Detalhes](Intermediates/docs/089-095-life-aboard.md#item-93) · Revisada em 19/12/2026
+
+A corporação contrata o protagonista. O capitão, a responsável pelos suprimentos e o engenheiro compraram a Titan juntos.
+
+**Ponto pendente.** Que peso os coproprietários têm na escolha de quem ocupa cada cargo?
+
+### 94. When someone leaves for good
+
+**Em aberto** · [Detalhes](Intermediates/docs/089-095-life-aboard.md#item-94) · Opcional
+
+**Contexto.** The crew has a long shared history aboard the Titan.
+
+**Pergunta.** If a long-serving crew member leaves, how can the ship replace their function?
+
+### 95. When provisions run low
+
+**Em aberto** · [Detalhes](Intermediates/docs/089-095-life-aboard.md#item-95)
+
+**Contexto.** Water, food and other stores have a dedicated budget category and a logistics chief is responsible for supplies.
+
+**Pergunta.** What changes in shipboard life when provisions run low during a contract?
+
+## Operating limits and equipment behavior
+
+### 96. A cooling forecast and a current limit
+
+**Em aberto** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-96)
+
+**Contexto.** The Lab can display cooling capacity and current heat rejection. The first module gives the player force and priority controls.
+
+**Pergunta.** How should the CDC distinguish a forecast cooling shortfall from an actual operating limit?
+
+### 97. Several reasons for a slow response
+
+**Em aberto** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-97)
+
+**Contexto.** The console needs to convey the effects of power, wear and heat. Requested and achieved values are distinct in the Lab.
+
+**Pergunta.** When two limits affect an action at the same time, what reason or reasons should the player see?
+
+### 98. Thermal, structural and wear views
+
+**Parcial** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-98) · Revisada em 19/12/2026
+
+Há uma intenção de separar as vistas e uma possibilidade de compartilhar o painel. A revisão da nave não define o alcance de cada vista.
+
+**Ponto pendente.** Que dúvida do jogador cada vista deve esclarecer na Titan ampliada?
+
+### 99. Threats in an unattended sector
+
+**Em aberto** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-99) · Revisada em 19/12/2026
+
+A descrição anterior cobre a saída de uma posição sem atividade. Os sete decks são uma hipótese, e a divisão analógico/digital não define o comportamento dos postos desocupados.
+
+**Pergunta.** What should an unattended sector do when a new contact arrives?
+
+### 100. Failures that need repair
+
+**Em aberto** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-100)
+
+**Contexto.** The ship can carry compromised or INOP equipment. The Lab has several distinct operating and thermal states.
+
+**Pergunta.** Which equipment failures should clear through recovery in operation, and which need deliberate repair?
+
+### 101. Condition between completed assignments
+
+**Parcial** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-101) · Revisada em 19/12/2026
+
+O [item 6](#6-restoring-progress) já explica a retomada de uma partida no posto. Aqui o que importa é a passagem de um contrato concluído para o seguinte.
+
+**Ponto pendente.** Quais condições da nave permanecem ao aceitar o próximo trabalho?
+
+### 102. Equipment compatibility before installation
+
+**Em aberto** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-102) · Revisada em 19/12/2026
+
+O projeto da Titan cresceu e há previsão de melhorias durante os contratos. As imagens mostram uma configuração de referência.
+
+**Pergunta.** What tells the crew whether a particular upgrade can fit or work on the ship before committing to it?
+
+### 103. When a station can override automation
+
+**Parcial** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-103) · Revisada em 19/12/2026
+
+A intervenção do jogador é opcional em situações já descritas. Não há equivalência confirmada entre os tipos de deck e o grau de automação.
+
+**Ponto pendente.** Which automatic decisions can the CDC chief deliberately override in a normal assignment?
+
+### 104. An input waiting to take effect
+
+**Em aberto** · [Detalhes](Intermediates/docs/096-104-equipment.md#item-104)
+
+**Contexto.** Commands and achieved values are exposed separately in the Lab. The game may have delayed effects between systems.
+
+**Pergunta.** How should the player tell when a command was accepted and is waiting to take effect?
+
+## Payments, port services and persistent consequences
+
+### 105. Paying costs before settlement
+
+**Em aberto** · [Detalhes](Intermediates/docs/105-111-payments.md#item-105)
+
+**Contexto.** The crew bears resupply and maintenance costs. Checkpoint stops can offer fuel and ammunition before the contract ends.
+
+**Pergunta.** What funds or arrangements let the crew pay for a stop before settlement?
+
+### 106. When the proceeds fall short
+
+**Em aberto** · [Detalhes](Intermediates/docs/105-111-payments.md#item-106)
+
+**Contexto.** The contract has a stated payment order and some expenses can be balanced from the remainder.
+
+**Pergunta.** What can the crew do if the available money is insufficient to cover the costs they must pay?
+
+### 107. Who assesses a setback
+
+**Em aberto** · [Detalhes](Intermediates/docs/105-111-payments.md#item-107)
+
+**Contexto.** Setbacks can reduce the gross proceeds. Item 21 asks for an example of a charge.
+
+**Pergunta.** Who decides whether a particular setback becomes a charge against the crew?
+
+### 108. Outside services used by the crew
+
+**Em aberto** · [Detalhes](Intermediates/docs/105-111-payments.md#item-108) · Opcional
+
+**Contexto.** Third-party payments are an established category in the settlement order.
+
+**Pergunta.** Describe one service the crew hires from someone outside the ship. When would the crew need it?
+
+### 109. Compensation for co-owners and officers
+
+**Em aberto** · [Detalhes](Intermediates/docs/105-111-payments.md#item-109)
+
+**Contexto.** The ship has three co-owners, and officers' pay is a separate settlement category.
+
+**Pergunta.** Does owning a share of the Titan affect what a crew member receives financially when a contract settles?
+
+### 110. Found equipment and cargo
+
+**Condicional** · [Detalhes](Intermediates/docs/105-111-payments.md#item-110) · Opcional
+
+**Contexto.** The first cooling module is an advance from an outpost. Later improvements can be funded as part of progression.
+
+**Se for o caso.** If the crew ever keeps equipment or cargo recovered in the course of a job, who can claim it in the setting?
+
+### 111. Returning to a port after helping it
+
+**Em aberto** · [Detalhes](Intermediates/docs/105-111-payments.md#item-111) · Opcional
+
+**Contexto.** The first detour addresses a disruption to freight traffic. The first outpost provides the cooling module when the crew accepts the quest.
+
+**Pergunta.** Which effects of a completed job should still be visible if the crew later revisits that port?
+
+## Trade networks, institutions and communications
+
+### 112. How current a route chart is
+
+**Em aberto** · [Detalhes](Intermediates/docs/112-120-trade.md#item-112)
+
+**Contexto.** Routes use nodes and the crew compares port services and risk before traveling.
+
+**Pergunta.** How does the crew learn that a route or service shown on a chart has changed since the last briefing?
+
+### 113. What a freight corridor connects
+
+**Parcial** · [Detalhes](Intermediates/docs/112-120-trade.md#item-113) · Opcional · Revisada em 19/12/2026
+
+A primeira viagem já situa uma entrega de suprimentos e uma rota de carga. Falta a demanda contínua do destino.
+
+**Ponto pendente.** Que necessidade no destino mantém esse fluxo de carga ao longo do tempo?
+
+### 114. The employer's public identity
+
+**Parcial** · [Detalhes](Intermediates/docs/112-120-trade.md#item-114) · Opcional · Revisada em 19/12/2026
+
+A corporação atua na escolta e no transporte de alto valor. A atividade conhecida da empresa não determina o que ela divulga publicamente.
+
+**Ponto pendente.** Como ela descreve o próprio trabalho para clientes, tripulantes e público?
+
+### 115. Where jurisdiction is disputed
+
+**Em aberto** · [Detalhes](Intermediates/docs/112-120-trade.md#item-115)
+
+**Contexto.** Faction and corporate zones have different legal status. Corporate territory excludes interplanetary intervention.
+
+**Pergunta.** How are territorial boundaries recognized when two institutions claim the same stretch of space?
+
+### 116. What a system means in patrol language
+
+**Em aberto** · [Detalhes](Intermediates/docs/112-120-trade.md#item-116)
+
+**Contexto.** The zone description allows exceptional patrol investigations said to be unrelated to the system.
+
+**Pergunta.** What does system refer to in that description?
+
+### 117. Docking a vessel of Titan scale
+
+**Parcial** · [Detalhes](Intermediates/docs/112-120-trade.md#item-117) · Revisada em 19/12/2026
+
+Poucos portos conseguem atender uma Titan tão avariada quanto a do começo. O projeto cresceu, mas o caso de chegada continua sendo excepcional.
+
+**Ponto pendente.** Em uma escala comum, o que o tamanho atual da Titan exige do porto para atracar e receber suprimentos?
+
+### 118. Information arriving late
+
+**Em aberto** · [Detalhes](Intermediates/docs/112-120-trade.md#item-118)
+
+**Contexto.** Ships can establish contact over very large distances, and coverage varies by zone.
+
+**Pergunta.** When communication is available, what information can arrive too late to be useful during an encounter?
+
+### 119. The region around the test port
+
+**Parcial** · [Detalhes](Intermediates/docs/112-120-trade.md#item-119) · Opcional · Revisada em 19/12/2026
+
+Já existe um grande porto perto da lua, com muitos microportos e assentamentos de teste na região.
+
+**Ponto pendente.** Como o movimento de carga e a vida cotidiana se encaixam nesse ambiente?
+
+### 120. Who makes and services major components
+
+**Em aberto** · [Detalhes](Intermediates/docs/112-120-trade.md#item-120) · Opcional
+
+**Contexto.** The crew installs and improves equipment over time, and some ports support work that smaller ports cannot.
+
+**Pergunta.** Who supplies major Titan components in the setting, and who is qualified to service them?
+
+## Character perspective and consequences over time
+
+### 121. The protagonist outside the CDC
+
+**Parcial** · [Detalhes](Intermediates/docs/121-127-perspectives.md#item-121) · Opcional · Revisada em 19/12/2026
+
+A experiência na base lunar é valorizada pelo capitão. É o primeiro trabalho do protagonista no espaço profundo.
+
+**Ponto pendente.** Fora do CDC, como esse passado aparece na maneira de conviver com a tripulação?
+
+### 122. Scenes beyond the protagonist's perspective
+
+**Em aberto** · [Detalhes](Intermediates/docs/121-127-perspectives.md#item-122)
+
+**Contexto.** The story keeps author knowledge and player knowledge distinct, especially during the patrol incident.
+
+**Pergunta.** Does the player ever directly see an event the protagonist is absent from, and what would make that useful?
+
+### 123. Questions the story keeps private
+
+**Parcial** · [Detalhes](Intermediates/docs/121-127-perspectives.md#item-123) · Opcional · Revisada em 19/12/2026
+
+O capitão não conta tudo na chegada e há uma revelação prevista mais adiante. O autor pode reservar informações que ainda não deseje registrar.
+
+**Ponto pendente.** Se quiser registrar só o limite da revelação, quando o jogador pode começar a descobrir o que ficou reservado?
+
+### 124. A past decision returning in dialogue
+
+**Em aberto** · [Detalhes](Intermediates/docs/121-127-perspectives.md#item-124) · Opcional
+
+**Contexto.** Contract results and spending choices can affect NPC relationships.
+
+**Pergunta.** What past action would you want a crew member to bring up again several contracts later?
+
+### 125. How the player perceives a relationship change
+
+**Parcial** · [Detalhes](Intermediates/docs/121-127-perspectives.md#item-125) · Revisada em 19/12/2026
+
+O rancor inicial é perceptível e algumas escolhas podem alterar relações. O interesse aqui é perceber a mudança depois que ela acontece.
+
+**Ponto pendente.** Como o jogador percebe que uma pessoa passou a ver outra de maneira diferente?
+
+### 126. What led to the predecessor's fatal incident
+
+**Em aberto** · [Detalhes](Intermediates/docs/121-127-perspectives.md#item-126) · Opcional
+
+**Contexto.** The previous chief's decisions led to the CDC hit. The exact decisions and fuller circumstances are open.
+
+**Pergunta.** If you already picture the event, what decision of the predecessor set it in motion?
+
+### 127. When the Titan can no longer work
+
+**Em aberto** · [Detalhes](Intermediates/docs/121-127-perspectives.md#item-127)
+
+**Contexto.** The game is organized around continuing contracts. An obligatory ending remains undecided.
+
+**Pergunta.** If the ship is no longer fit to take contracts, what, if anything, can the player do next?
+
+## Engine scope and qualification
+
+### 128. Who plays aboard the Titan
+
+**Em aberto** · [Detalhes](Intermediates/docs/128-134-engine.md#item-128) · Opcional
+
+**Pergunta.** Is the intended experience for a single player, or do you have a role in mind for additional players?
+
+### 129. First input and display targets
+
+**Em aberto** · [Detalhes](Intermediates/docs/128-134-engine.md#item-129) · Opcional · Revisada em 19/12/2026
+
+A simulação migra para 3D. Os painéis anteriores são referências e não estabelecem dispositivos nem telas obrigatórias.
+
+**Pergunta.** Quais formas de entrada e de exibição você imagina para a primeira experiência jogável?
+
+### 130. What a traversable interior would require
+
+**Condicional** · [Detalhes](Intermediates/docs/128-134-engine.md#item-130) · Revisada em 19/12/2026
+
+A passagem para 3D foi confirmada. A possibilidade de percorrer o interior da Titan continua em aberto, independentemente da [primeira ação](#8-control-before-the-cdc).
+
+**Pergunta.** Se o jogador puder percorrer o interior na abertura, quais espaços e transições da chegada até o CDC precisam ser jogáveis?
+
+### 131. A representative heavy workload
+
+**Parcial** · [Detalhes](Intermediates/docs/128-134-engine.md#item-131) · Revisada em 19/12/2026
+
+Há referências de encontros densos no laboratório. A nova escala da Titan e o 3D mudam o contexto da avaliação. O extremo de teste não define a experiência final.
+
+**Ponto pendente.** Na cena mais movimentada que você imagina em 3D, o que acontece ao mesmo tempo do ponto de vista do jogador?
+
+### 132. What survives replacing an installed part
+
+**Em aberto** · [Detalhes](Intermediates/docs/128-134-engine.md#item-132)
+
+**Contexto.** Equipment changes are part of progression. The first active cooling installation is handled by the game.
+
+**Pergunta.** When replacing or refitting a part, which state should remain attached to the ship and which should belong to the new component?
+
+### 133. The evidence needed to diagnose a problem
+
+**Em aberto** · [Detalhes](Intermediates/docs/128-134-engine.md#item-133) · Opcional
+
+**Contexto.** The Lab already exposes per-part state, warnings and camera or radar readouts. The campaign will combine additional sources of state.
+
+**Pergunta.** When you find a surprising result in a test, what readings or recent events would you want captured together to explain it?
+
+### 134. The first playable proof of Engine fit
+
+**Em aberto** · [Detalhes](Intermediates/docs/128-134-engine.md#item-134) · Revisada em 19/12/2026
+
+A abertura e a primeira entrega são referências documentadas. A simulação está migrando para 3D. Nenhum cenário foi aprovado como critério de avaliação dessa etapa.
+
+**Pergunta.** Que experiência observável na versão 3D seria suficiente para avaliar se a engine atende à próxima etapa do jogo?

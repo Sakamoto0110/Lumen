@@ -1,0 +1,43 @@
+# Blender backups: Git keeps the history
+*.blend1
+*.blend2
+__pycache__/
+# Raw frames that the build scripts render before they are composed into sheets
+assets/titan/renders/work/
+assets/titan/studies/renders/work/
+
+# Open tabs and panels of the Obsidian vault in gdd/. Its other settings are shared
+/gdd/.obsidian/workspace*.json
+
+# Local Pixie SDK, build outputs, and prototype evidence
+/.local/
+/build/
+/bin/
+
+# Local checkouts, installed adapters and personal state. Only project tracking
+# belongs under .governance in a shared checkout.
+/worktrees/
+/.claude/
+/.agents/
+/.governance/*
+!/.governance/tracking/
+.env
+.env.*
+!.env.example
+
+# The original NPC lab also contains unrelated experiments and recordings.
+# Ship the source rig and four comparison levels. A sixth, long-hair
+# fixture is used by import and motion tests only.
+/assets/npcs/NPC-2.8-20261229/*
+!/assets/npcs/NPC-2.8-20261229/Depth/
+!/assets/npcs/NPC-2.8-20261229/Depth-Hair/
+!/assets/npcs/NPC-2.8-20261229/Depth-Long/
+/assets/npcs/NPC-2.8-20261229/Depth-Long/*
+!/assets/npcs/NPC-2.8-20261229/Depth-Long/Iris-long.glb
+/assets/npcs/NPC-2.8-20261229/Depth/*
+!/assets/npcs/NPC-2.8-20261229/Depth/Iris-depth.glb
+/assets/npcs/NPC-2.8-20261229/Depth-Hair/*
+!/assets/npcs/NPC-2.8-20261229/Depth-Hair/Iris-depth.glb
+!/assets/npcs/NPC-2.8-20261229/Depth-Hair/Iris-game.glb
+!/assets/npcs/NPC-2.8-20261229/Depth-Hair/Iris-distance.glb
+!/assets/npcs/NPC-2.8-20261229/Depth-Hair/Iris-crowd.glb

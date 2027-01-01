@@ -1,0 +1,101 @@
+{
+ "note": "Muzzle of each weapon set, in the frame of the part that elevates its barrels (the part's origin is its pivot). glTF axes, metres, unit direction. Read from the exported files. Main turrets: the middle barrel.",
+ "muzzles": [
+  {
+   "station": "main_starboard",
+   "partModel": "models/starboard-turret-elevation.glb",
+   "position_m": [
+    -309.333,
+    -0.0,
+    -466.812
+   ],
+   "direction": [
+    -0.55238,
+    -0.0,
+    -0.833592
+   ],
+   "referenceBarrel": "Main_Turret_Barrel_R_2",
+   "barrelLength_m": 560.0
+  },
+  {
+   "station": "main_port",
+   "partModel": "models/port-turret-elevation.glb",
+   "position_m": [
+    -309.333,
+    0.0,
+    466.812
+   ],
+   "direction": [
+    -0.55238,
+    0.0,
+    0.833592
+   ],
+   "referenceBarrel": "Main_Turret_Barrel_L_2",
+   "barrelLength_m": 560.0
+  },
+  {
+   "station": "front_starboard",
+   "partModel": "models/front-starboard-gun-elevation.glb",
+   "position_m": [
+    -188.354,
+    0.0,
+    -270.966
+   ],
+   "direction": [
+    -0.570771,
+    0.0,
+    -0.821109
+   ],
+   "referenceBarrel": "Front_Gun_Barrel_R",
+   "barrelLength_m": 330.0
+  },
+  {
+   "station": "front_port",
+   "partModel": "models/front-port-gun-elevation.glb",
+   "position_m": [
+    -188.354,
+    0.0,
+    270.966
+   ],
+   "direction": [
+    -0.570771,
+    0.0,
+    0.821109
+   ],
+   "referenceBarrel": "Front_Gun_Barrel_L",
+   "barrelLength_m": 330.0
+  },
+  {
+   "station": "rear_gun",
+   "partModel": "models/rear-gun-cradle.glb",
+   "position_m": [
+    899.595,
+    26.987,
+    0.002
+   ],
+   "direction": [
+    0.99955,
+    0.029986,
+    2e-06
+   ],
+   "referenceBarrel": "Rear_Gun_Barrel",
+   "barrelLength_m": 900.0
+  },
+  {
+   "station": "top_gun",
+   "partModel": "models/top-gun-cradle.glb",
+   "position_m": [
+    -899.595,
+    26.987,
+    0.0
+   ],
+   "direction": [
+    -0.99955,
+    0.029986,
+    0.0
+   ],
+   "referenceBarrel": "Top_Gun_Barrel",
+   "barrelLength_m": 900.0
+  }
+ ]
+}

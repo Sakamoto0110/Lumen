@@ -1,0 +1,45 @@
+{
+  "requiredDocuments": [
+    ".governance/tracking/GUIDE.md",
+    "README.md"
+  ],
+  "tracking": {
+    "version": 1,
+    "documents": [
+      {
+        "path": "ROADMAP.md",
+        "kind": "roadmap"
+      },
+      {
+        "path": ".governance/tracking/TODO.md",
+        "kind": "todo"
+      },
+      {
+        "path": "docs/FINDINGS.md",
+        "kind": "findings"
+      },
+      {
+        "path": "docs/ISSUES.md",
+        "kind": "issues"
+      },
+      {
+        "path": "docs/VALIDATION_REQUIREMENTS.md",
+        "kind": "requirements"
+      },
+      {
+        "path": "docs/VALIDATIONS.md",
+        "kind": "validations"
+      },
+      {
+        "path": "docs/CHANGELOG.md",
+        "kind": "changelog"
+      },
+      {
+        "path": "docs/HISTORY.md",
+        "kind": "history"
+      }
+    ],
+    "foundation": true
+  },
+  "scopeId": "lumen"
+}

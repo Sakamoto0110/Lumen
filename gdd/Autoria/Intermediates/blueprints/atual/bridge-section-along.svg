@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1544 700" width="1544" height="700">
+<title>Ponte · corte ao longo da nave</title>
+<style>text{fill:#222;font-family:'Segoe UI',Arial,sans-serif}.t{font-size:25px;font-weight:600}.sub{font-size:16.5px;fill:#555}.b{font-size:16px;font-weight:600}.n{font-size:14px;fill:#555}
+.floor{fill:#eef1f4;stroke:none}.void{fill:#fff;stroke:#9aa3ad;stroke-width:1.2}.wall{fill:#3b444e}.ghost{fill:none;stroke:#9aa3ad;stroke-width:1.4;stroke-dasharray:7 5}.edge{fill:none;stroke:#59636e;stroke-width:2.4}
+.cdc{fill:#f3b9b0;stroke:#a33025;stroke-width:1.8}.fly{fill:#b7d2f2;stroke:#2f5f9e;stroke-width:1.8}.know{fill:#ffe08a;stroke:#a07800;stroke-width:1.8}.gun{fill:#d9a3b4;stroke:#7a2340;stroke-width:1.8}
+.cap{fill:#d8ccec;stroke:#5b4291;stroke-width:1.8}.eng{fill:#d3e6b5;stroke:#5b7f2a;stroke-width:1.8}.motor{fill:#f6c9a0;stroke:#a35a24;stroke-width:1.8}.kit{fill:#dfe3e8;stroke:#5f6b77;stroke-width:1.8}
+.sug{fill:#fff;stroke:#777;stroke-width:1.6;stroke-dasharray:6 4}.stair{fill:#e2d3a4;stroke:#8a6d00;stroke-width:1.4}.lad{fill:#8a6d00;stroke:#5c4900}.rail{fill:none;stroke:#1d7f74;stroke-width:7;stroke-linecap:round}
+.rail2{fill:none;stroke:#fff;stroke-width:2.2}.track{fill:none;stroke:#1d7f74;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}.globe{fill:#1d7f74;fill-opacity:.13;stroke:#1d7f74;stroke-width:2;stroke-dasharray:8 5}.map{fill:#ffb347;fill-opacity:.16;stroke:#c97a10;stroke-width:2;stroke-dasharray:3 6}
+.table{fill:#ffd08a;stroke:#c97a10;stroke-width:2}.pane{fill:#cdeefb;fill-opacity:.75;stroke:#2a7fb0;stroke-width:2}.glass{fill:#7fd3ff;stroke:#2a7fb0}.door{fill:#fff;stroke:#222;stroke-width:1.8}
+.hatch{fill:#fff;stroke:#1d7f74;stroke-width:2}.chair{fill:#2b333c;stroke:#fff;stroke-width:1.5}.sight{stroke:#5b4291;stroke-width:1.6;stroke-dasharray:3 5;fill:none}.lead{stroke:#666;stroke-width:1.1;fill:none}</style>
+<rect width="1544" height="700" fill="#fff"/>
+<text x="96.0" y="42.0" class="t" text-anchor="start">Ponte · corte ao longo da nave</text>
+<text x="96.0" y="69.0" class="sub" text-anchor="start">Visto do lado esquerdo. A escada desce até o mapa, e a passarela de vidro leva ao anel em volta dele. Linhas roxas: quem ele vê da janela.</text>
+<text x="1504.0" y="42.0" class="n" text-anchor="end">APROVADA · 30/12/2026</text>
+<rect x="96.0" y="164.0" width="1216.0" height="456.0" class="floor"/>
+<rect x="88.4" y="620.0" width="1231.2" height="7.6" class="wall"/>
+<rect x="88.4" y="156.4" width="1231.2" height="7.6" class="wall"/>
+<circle cx="704.0" cy="460.4" r="114.0" class="map"/>
+<rect x="88.4" y="164.0" width="7.6" height="456.0" class="wall"/>
+<rect x="1312.0" y="433.8" width="7.6" height="186.2" class="wall"/>
+<rect x="1312.0" y="164.0" width="7.6" height="178.6" class="wall"/>
+<rect x="1313.9" y="342.6" width="3.8" height="91.2" class="glass"/>
+<rect x="1319.6" y="338.8" width="114.0" height="129.2" class="cap"/>
+<rect x="1160.0" y="468.0" width="152.0" height="11.4" class="wall"/>
+<rect x="1160.0" y="316.0" width="152.0" height="11.4" class="wall"/>
+<rect x="716.5" y="468.0" width="4.6" height="4.6" class="wall"/>
+<rect x="1260.7" y="259.0" width="43.7" height="57.0" class="gun"/>
+<circle cx="1239.8" cy="270.4" r="7.5" class="chair"/><path d="M1239.8,281.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<rect x="96.0" y="468.0" width="152.0" height="11.4" class="wall"/>
+<rect x="96.0" y="316.0" width="152.0" height="11.4" class="wall"/>
+<rect x="686.9" y="468.0" width="4.6" height="4.6" class="wall"/>
+<rect x="103.6" y="259.0" width="43.7" height="57.0" class="gun"/>
+<circle cx="168.2" cy="270.4" r="7.5" class="chair"/><path d="M168.2,281.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<rect x="529.2" y="468.0" width="53.2" height="4.6" class="pane"/>
+<rect x="825.6" y="468.0" width="334.4" height="4.6" class="pane"/>
+<polygon points="1160.0,468.0 1160.0,475.6 1150.5,475.6 1150.5,483.2 1141.0,483.2 1141.0,490.8 1131.5,490.8 1131.5,498.4 1122.0,498.4 1122.0,506.0 1112.5,506.0 1112.5,513.6 1103.0,513.6 1103.0,521.2 1093.5,521.2 1093.5,528.8 1084.0,528.8 1084.0,536.4 1074.5,536.4 1074.5,544.0 1065.0,544.0 1065.0,551.6 1055.5,551.6 1055.5,559.2 1046.0,559.2 1046.0,566.8 1036.5,566.8 1036.5,574.4 1027.0,574.4 1027.0,582.0 1017.5,582.0 1017.5,589.6 1008.0,589.6 1008.0,597.2 998.5,597.2 998.5,604.8 989.0,604.8 989.0,612.4 979.5,612.4 979.5,620.0 979.5,620.0 1000.4,620.0 1160.0,487.0" class="stair"/>
+<path d="M1353.8,405.3 L514.0,574.4" class="sight"/>
+<path d="M1353.8,405.3 L1232.2,422.4" class="sight"/>
+<rect x="658.4" y="583.9" width="91.2" height="36.1" class="table"/>
+<text x="704.0" y="606.7" class="b" text-anchor="middle">mesa</text>
+<text x="704.0" y="373.0" class="b" text-anchor="middle">mapa</text>
+<text x="704.0" y="532.6" class="n" text-anchor="middle">esfera de 6 m</text>
+<rect x="827.5" y="582.0" width="30.4" height="38.0" class="fly"/>
+<circle cx="878.8" cy="574.4" r="7.5" class="chair"/><path d="M878.8,585.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<rect x="534.9" y="582.0" width="30.4" height="38.0" class="fly"/>
+<circle cx="514.0" cy="574.4" r="7.5" class="chair"/><path d="M514.0,585.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<rect x="1180.9" y="430.0" width="30.4" height="38.0" class="know"/>
+<circle cx="1232.2" cy="422.4" r="7.5" class="chair"/><path d="M1232.2,433.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<rect x="1258.8" y="521.2" width="45.6" height="98.8" class="eng"/>
+<circle cx="1232.2" cy="574.4" r="7.5" class="chair"/><path d="M1232.2,585.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<rect x="103.6" y="536.4" width="34.2" height="83.6" class="eng"/>
+<circle cx="175.8" cy="574.4" r="7.5" class="chair"/><path d="M175.8,585.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<circle cx="1353.8" cy="405.3" r="7.5" class="chair"/><path d="M1353.8,415.9 v36.1" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<circle cx="852.2" cy="405.3" r="7.5" class="chair"/><path d="M852.2,415.9 v36.1" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<text x="890.2" y="553.5" class="b" text-anchor="middle">piloto</text>
+<text x="498.8" y="553.5" class="b" text-anchor="middle">auxiliares</text>
+<text x="1304.4" y="511.7" class="b" text-anchor="end">engenharia geral</text>
+<text x="183.4" y="525.0" class="b" text-anchor="middle">casco e avarias</text>
+<text x="1220.8" y="392.0" class="b" text-anchor="middle">comunicações</text>
+<text x="175.8" y="240.0" class="b" text-anchor="middle">canhão de cima</text>
+<text x="1232.2" y="240.0" class="b" text-anchor="middle">arma de trás</text>
+<text x="1376.6" y="369.2" class="b" text-anchor="middle">capitão</text>
+<text x="867.4" y="411.0" class="b" text-anchor="start">capitão, na beirada</text>
+<text x="1034.6" y="502.2" class="b" text-anchor="end">escada do capitão</text>
+<text x="263.2" y="498.4" class="sub" text-anchor="start">1º andar</text>
+<text x="263.2" y="346.4" class="sub" text-anchor="start">2º andar · CDC</text>
+<text x="263.2" y="194.4" class="sub" text-anchor="start">3º andar</text>
+<g transform="translate(65.0 392.0) rotate(-90)"><text class="b" text-anchor="middle" y="5">FRENTE DA NAVE ▲</text></g>
+</svg>

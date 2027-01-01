@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1544 1190" width="1544" height="1190">
+<title>Ponte · 3º andar: a mão na arma</title>
+<style>text{fill:#222;font-family:'Segoe UI',Arial,sans-serif}.t{font-size:25px;font-weight:600}.sub{font-size:16.5px;fill:#555}.b{font-size:16px;font-weight:600}.n{font-size:14px;fill:#555}
+.floor{fill:#eef1f4;stroke:none}.void{fill:#fff;stroke:#9aa3ad;stroke-width:1.2}.wall{fill:#3b444e}.ghost{fill:none;stroke:#9aa3ad;stroke-width:1.4;stroke-dasharray:7 5}.edge{fill:none;stroke:#59636e;stroke-width:2.4}
+.cdc{fill:#f3b9b0;stroke:#a33025;stroke-width:1.8}.fly{fill:#b7d2f2;stroke:#2f5f9e;stroke-width:1.8}.know{fill:#ffe08a;stroke:#a07800;stroke-width:1.8}.gun{fill:#d9a3b4;stroke:#7a2340;stroke-width:1.8}
+.cap{fill:#d8ccec;stroke:#5b4291;stroke-width:1.8}.eng{fill:#d3e6b5;stroke:#5b7f2a;stroke-width:1.8}.motor{fill:#f6c9a0;stroke:#a35a24;stroke-width:1.8}.kit{fill:#dfe3e8;stroke:#5f6b77;stroke-width:1.8}
+.sug{fill:#fff;stroke:#777;stroke-width:1.6;stroke-dasharray:6 4}.stair{fill:#e2d3a4;stroke:#8a6d00;stroke-width:1.4}.lad{fill:#8a6d00;stroke:#5c4900}.rail{fill:none;stroke:#1d7f74;stroke-width:7;stroke-linecap:round}
+.rail2{fill:none;stroke:#fff;stroke-width:2.2}.track{fill:none;stroke:#1d7f74;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}.globe{fill:#1d7f74;fill-opacity:.13;stroke:#1d7f74;stroke-width:2;stroke-dasharray:8 5}.map{fill:#ffb347;fill-opacity:.16;stroke:#c97a10;stroke-width:2;stroke-dasharray:3 6}
+.table{fill:#ffd08a;stroke:#c97a10;stroke-width:2}.pane{fill:#cdeefb;fill-opacity:.75;stroke:#2a7fb0;stroke-width:2}.glass{fill:#7fd3ff;stroke:#2a7fb0}.door{fill:#fff;stroke:#222;stroke-width:1.8}
+.hatch{fill:#fff;stroke:#1d7f74;stroke-width:2}.chair{fill:#2b333c;stroke:#fff;stroke-width:1.5}.sight{stroke:#5b4291;stroke-width:1.6;stroke-dasharray:3 5;fill:none}.lead{stroke:#666;stroke-width:1.1;fill:none}</style>
+<rect width="1544" height="1190" fill="#fff"/>
+<text x="96.0" y="42.0" class="t" text-anchor="start">Ponte · 3º andar: a mão na arma</text>
+<text x="96.0" y="69.0" class="sub" text-anchor="start">Globos, consoles hidráulicos das duas armas de cima e pilotos virtuais, um grupo para cada hangar.</text>
+<text x="1504.0" y="42.0" class="n" text-anchor="end">APROVADA · 30/12/2026</text>
+<rect x="96.0" y="128.0" width="1216.0" height="912.0" class="floor"/>
+<rect x="248.0" y="280.0" width="912.0" height="608.0" class="void"/>
+<rect x="248.0" y="280.0" width="912.0" height="608.0" class="edge"/>
+<rect x="88.4" y="120.4" width="1231.2" height="7.6" class="wall"/>
+<rect x="88.4" y="1040.0" width="1231.2" height="7.6" class="wall"/>
+<rect x="88.4" y="128.0" width="7.6" height="912.0" class="wall"/>
+<rect x="1312.0" y="128.0" width="7.6" height="912.0" class="wall"/>
+<text x="704.0" y="110.0" class="n" text-anchor="middle">lado direito da nave</text>
+<text x="704.0" y="1072.0" class="n" text-anchor="middle">lado esquerdo da nave</text>
+<g transform="translate(65.0 584.0) rotate(-90)"><text class="b" text-anchor="middle" y="5">FRENTE DA NAVE ▲</text></g>
+<path d="M1122.0,1058.0 v8 h190.0 v-8" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="1217.0" y="1086.0" class="n" text-anchor="middle">5 m</text>
+<rect x="255.6" y="283.8" width="215.5" height="45.6" class="stair"/>
+<polyline points="265.9,329.4 265.9,283.8" class="lead"/>
+<polyline points="276.1,329.4 276.1,283.8" class="lead"/>
+<polyline points="286.4,329.4 286.4,283.8" class="lead"/>
+<polyline points="296.6,329.4 296.6,283.8" class="lead"/>
+<polyline points="306.9,329.4 306.9,283.8" class="lead"/>
+<polyline points="317.2,329.4 317.2,283.8" class="lead"/>
+<polyline points="327.4,329.4 327.4,283.8" class="lead"/>
+<polyline points="337.7,329.4 337.7,283.8" class="lead"/>
+<polyline points="347.9,329.4 347.9,283.8" class="lead"/>
+<polyline points="358.2,329.4 358.2,283.8" class="lead"/>
+<polyline points="368.5,329.4 368.5,283.8" class="lead"/>
+<polyline points="378.7,329.4 378.7,283.8" class="lead"/>
+<polyline points="389.0,329.4 389.0,283.8" class="lead"/>
+<polyline points="399.2,329.4 399.2,283.8" class="lead"/>
+<polyline points="409.5,329.4 409.5,283.8" class="lead"/>
+<polyline points="419.8,329.4 419.8,283.8" class="lead"/>
+<polyline points="430.0,329.4 430.0,283.8" class="lead"/>
+<polyline points="440.3,329.4 440.3,283.8" class="lead"/>
+<polyline points="450.5,329.4 450.5,283.8" class="lead"/>
+<polyline points="460.8,329.4 460.8,283.8" class="lead"/>
+<rect x="471.1" y="283.8" width="49.4" height="45.6" class="stair"/>
+<path d="M270.8,306.6 H455.9 m-9,-7 l9,7 l-9,7" fill="none" stroke="#5c4900" stroke-width="2.4"/>
+<rect x="936.9" y="838.6" width="215.5" height="45.6" class="stair"/>
+<polyline points="1142.1,884.2 1142.1,838.6" class="lead"/>
+<polyline points="1131.9,884.2 1131.9,838.6" class="lead"/>
+<polyline points="1121.6,884.2 1121.6,838.6" class="lead"/>
+<polyline points="1111.4,884.2 1111.4,838.6" class="lead"/>
+<polyline points="1101.1,884.2 1101.1,838.6" class="lead"/>
+<polyline points="1090.8,884.2 1090.8,838.6" class="lead"/>
+<polyline points="1080.6,884.2 1080.6,838.6" class="lead"/>
+<polyline points="1070.3,884.2 1070.3,838.6" class="lead"/>
+<polyline points="1060.1,884.2 1060.1,838.6" class="lead"/>
+<polyline points="1049.8,884.2 1049.8,838.6" class="lead"/>
+<polyline points="1039.5,884.2 1039.5,838.6" class="lead"/>
+<polyline points="1029.3,884.2 1029.3,838.6" class="lead"/>
+<polyline points="1019.0,884.2 1019.0,838.6" class="lead"/>
+<polyline points="1008.8,884.2 1008.8,838.6" class="lead"/>
+<polyline points="998.5,884.2 998.5,838.6" class="lead"/>
+<polyline points="988.2,884.2 988.2,838.6" class="lead"/>
+<polyline points="978.0,884.2 978.0,838.6" class="lead"/>
+<polyline points="967.7,884.2 967.7,838.6" class="lead"/>
+<polyline points="957.5,884.2 957.5,838.6" class="lead"/>
+<polyline points="947.2,884.2 947.2,838.6" class="lead"/>
+<rect x="887.5" y="838.6" width="49.4" height="45.6" class="stair"/>
+<path d="M1137.2,861.4 H952.1 m9,-7 l-9,7 l9,7" fill="none" stroke="#5c4900" stroke-width="2.4"/>
+<rect x="1190.4" y="196.4" width="30.4" height="30.4" class="lad"/>
+<text x="1213.2" y="188.1" class="n" text-anchor="middle">escada vertical</text>
+<rect x="1190.4" y="941.2" width="30.4" height="30.4" class="lad"/>
+<text x="1213.2" y="989.9" class="n" text-anchor="middle">escada vertical</text>
+<rect x="187.2" y="196.4" width="30.4" height="30.4" class="lad"/>
+<text x="194.8" y="188.1" class="n" text-anchor="middle">escada vertical</text>
+<rect x="187.2" y="941.2" width="30.4" height="30.4" class="lad"/>
+<text x="194.8" y="989.9" class="n" text-anchor="middle">escada vertical</text>
+<circle cx="704.0" cy="584.0" r="114.0" class="map"/>
+<text x="704.0" y="581.4" class="b" text-anchor="middle">mapa</text>
+<text x="704.0" y="600.4" class="n" text-anchor="middle">visto de cima</text>
+<rect x="597.6" y="280.0" width="212.8" height="57.0" class="sug"/>
+<text x="704.0" y="313.5" class="n" text-anchor="middle">balcão para contornar o globo</text>
+<circle cx="704.0" cy="211.6" r="60.8" class="globe"/>
+<text x="704.0" y="212.0" class="b" text-anchor="middle">GLOBO DE TIRO</text>
+<text x="704.0" y="229.9" class="n" text-anchor="middle">3,2 m</text>
+<rect x="597.6" y="831.0" width="212.8" height="57.0" class="sug"/>
+<text x="704.0" y="864.5" class="n" text-anchor="middle">balcão para contornar o globo</text>
+<circle cx="704.0" cy="956.4" r="60.8" class="globe"/>
+<text x="704.0" y="956.8" class="b" text-anchor="middle">GLOBO DE TIRO</text>
+<text x="704.0" y="974.7" class="n" text-anchor="middle">3,2 m</text>
+<rect x="103.6" y="500.4" width="43.7" height="167.2" class="gun"/>
+<polyline points="147.3,528.9 103.6,528.9" class="lead"/>
+<polyline points="147.3,639.1 103.6,639.1" class="lead"/>
+<text x="173.9" y="687.8" class="b" text-anchor="middle">CANHÃO DE CIMA</text>
+<text x="173.9" y="704.9" class="n" text-anchor="middle">dois assentos</text>
+<text x="173.9" y="473.1" class="n" text-anchor="middle">capacitores e pressão</text>
+<text x="173.9" y="490.2" class="n" text-anchor="middle">no próprio console</text>
+<rect x="1260.7" y="500.4" width="43.7" height="167.2" class="gun"/>
+<polyline points="1260.7,528.9 1304.4,528.9" class="lead"/>
+<polyline points="1260.7,639.1 1304.4,639.1" class="lead"/>
+<text x="1234.1" y="687.8" class="b" text-anchor="middle">ARMA DE TRÁS</text>
+<text x="1234.1" y="704.9" class="n" text-anchor="middle">dois assentos</text>
+<text x="1234.1" y="473.1" class="n" text-anchor="middle">capacitores e pressão</text>
+<text x="1234.1" y="490.2" class="n" text-anchor="middle">no próprio console</text>
+<rect x="515.0" y="137.5" width="60.8" height="83.6" class="fly"/>
+<rect x="433.2" y="137.5" width="60.8" height="83.6" class="fly"/>
+<rect x="351.5" y="137.5" width="60.8" height="83.6" class="fly"/>
+<rect x="269.8" y="137.5" width="60.8" height="83.6" class="fly"/>
+<rect x="832.2" y="137.5" width="60.8" height="83.6" class="fly"/>
+<rect x="913.9" y="137.5" width="60.8" height="83.6" class="fly"/>
+<rect x="995.6" y="137.5" width="60.8" height="83.6" class="fly"/>
+<rect x="1077.3" y="137.5" width="60.8" height="83.6" class="fly"/>
+<rect x="515.0" y="946.9" width="60.8" height="83.6" class="fly"/>
+<rect x="433.2" y="946.9" width="60.8" height="83.6" class="fly"/>
+<rect x="351.5" y="946.9" width="60.8" height="83.6" class="fly"/>
+<rect x="269.8" y="946.9" width="60.8" height="83.6" class="fly"/>
+<rect x="832.2" y="946.9" width="60.8" height="83.6" class="fly"/>
+<rect x="913.9" y="946.9" width="60.8" height="83.6" class="fly"/>
+<rect x="995.6" y="946.9" width="60.8" height="83.6" class="fly"/>
+<rect x="1077.3" y="946.9" width="60.8" height="83.6" class="fly"/>
+<polyline points="168.2,652.4 168.2,515.6" class="track"/>
+<polyline points="1239.8,652.4 1239.8,515.6" class="track"/>
+<polyline points="545.3,217.3 545.3,192.6" class="track"/>
+<polyline points="463.7,217.3 463.7,192.6" class="track"/>
+<polyline points="381.9,217.3 381.9,192.6" class="track"/>
+<polyline points="300.2,217.3 300.2,192.6" class="track"/>
+<polyline points="862.6,217.3 862.6,192.6" class="track"/>
+<polyline points="944.4,217.3 944.4,192.6" class="track"/>
+<polyline points="1026.1,217.3 1026.1,192.6" class="track"/>
+<polyline points="1107.8,217.3 1107.8,192.6" class="track"/>
+<polyline points="545.3,950.7 545.3,975.4" class="track"/>
+<polyline points="463.7,950.7 463.7,975.4" class="track"/>
+<polyline points="381.9,950.7 381.9,975.4" class="track"/>
+<polyline points="300.2,950.7 300.2,975.4" class="track"/>
+<polyline points="862.6,950.7 862.6,975.4" class="track"/>
+<polyline points="944.4,950.7 944.4,975.4" class="track"/>
+<polyline points="1026.1,950.7 1026.1,975.4" class="track"/>
+<polyline points="1107.8,950.7 1107.8,975.4" class="track"/>
+<g transform="translate(168.2 612.5) rotate(180)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(168.2 555.5) rotate(180)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(1239.8 612.5) rotate(0)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(1239.8 555.5) rotate(0)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(545.3 192.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(463.7 192.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(381.9 192.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(300.2 192.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(862.6 192.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(944.4 192.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(1026.1 192.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(1107.8 192.6) rotate(-90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(545.3 975.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(463.7 975.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(381.9 975.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(300.2 975.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(862.6 975.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(944.4 975.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(1026.1 975.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<g transform="translate(1107.8 975.4) rotate(90)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="422.8" y="256.5" class="n" text-anchor="middle">pilotos virtuais · hangar da frente, direito</text>
+<text x="985.2" y="256.5" class="n" text-anchor="middle">pilotos virtuais · hangar de trás, direito</text>
+<text x="422.8" y="921.5" class="n" text-anchor="middle">pilotos virtuais · hangar da frente, esquerdo</text>
+<text x="985.2" y="921.5" class="n" text-anchor="middle">pilotos virtuais · hangar de trás, esquerdo</text>
+<rect x="96.0" y="1142.0" width="26" height="17" class="gun"/>
+<text x="130.0" y="1156.0" class="n" text-anchor="start">console da arma</text>
+<rect x="263.0" y="1142.0" width="26" height="17" class="fly"/>
+<text x="297.0" y="1156.0" class="n" text-anchor="start">piloto virtual</text>
+<rect x="423.0" y="1142.0" width="26" height="17" class="globe"/>
+<text x="457.0" y="1156.0" class="n" text-anchor="start">globo de tiro, a testar</text>
+<rect x="646.0" y="1142.0" width="26" height="17" class="map"/>
+<text x="680.0" y="1156.0" class="n" text-anchor="start">mapa</text>
+<rect x="736.0" y="1142.0" width="26" height="17" class="sug"/>
+<text x="770.0" y="1156.0" class="n" text-anchor="start">sugestão</text>
+<rect x="854.0" y="1142.0" width="26" height="17" class="lad"/>
+<text x="888.0" y="1156.0" class="n" text-anchor="start">escada vertical ao 2º</text>
+<rect x="1063.0" y="1142.0" width="26" height="17" class="stair"/>
+<text x="1097.0" y="1156.0" class="n" text-anchor="start">escada diagonal</text>
+<g transform="translate(1243.0 1150.0)"><path d="M-10,-11 h14 l10,11 l-10,11 h-14 z" class="chair"/></g>
+<text x="1264.0" y="1156.0" class="n" text-anchor="start">assento</text>
+</svg>

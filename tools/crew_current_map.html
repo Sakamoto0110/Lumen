@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen · Cabin B current study</title>
+<style>
+:root { color-scheme:dark; --ink:#f3f6f5; --muted:#afc0c9; --blue:#91e5dd; --edge:#30434c; --gold:#fac47b }
+* { box-sizing:border-box }
+body { margin:0; background:#091116; color:var(--ink); font:16px/1.55 "Segoe UI Variable","Segoe UI",sans-serif }
+main { width:min(1176px,92%); margin:auto; padding:22px 0 40px }
+h1,h2,p,figure { margin:0 }
+h1 { font-size:clamp(2rem,4vw,3.3rem); line-height:1.06; font-weight:525; letter-spacing:-.045em }
+h2 { font-weight:550; font-size:1.12rem; letter-spacing:-.012em }
+a { color:var(--blue); text-underline-offset:4px }
+header,.intro,.options,.row,.legend,.timeline,.views,.keys,figcaption { display:flex; align-items:center; justify-content:space-between; gap:18px }
+header { padding-bottom:14px; margin-bottom:26px; border-bottom:1px solid var(--edge) }
+.label { font:12px/1.48 Consolas,monospace; letter-spacing:.095em; text-transform:uppercase; color:var(--blue) }
+.intro p { max-width:480px; color:var(--muted); line-height:1.55; font-size:.97rem }
+button,input { cursor:pointer; font:inherit; color:inherit }
+button { color:#dce9ee; border:1px solid var(--edge); border-radius:6px; padding:6px 14px; font-size:.9rem; font-weight:520; background:transparent }
+button:hover { background:#18313c }
+button[aria-pressed="true"],#play { color:#072327; background:var(--blue); border-color:var(--blue) }
+:is(canvas,button,input,a):focus-visible { outline:3px solid var(--gold); outline-offset:3px }
+.timeline { margin:23px 0 14px; background:#11232c; padding:14px 17px; border-radius:9px; gap:15px }
+#play { min-width:83px }
+#clock,#gate,.point { font-variant-numeric:tabular-nums }
+#clock { min-width:58px; font-weight:560 }
+#gate { color:var(--muted); text-align:right; min-width:135px }
+input { display:block; margin:0; width:100%; min-width:20px; accent-color:var(--blue); height:30px }
+.options { margin-bottom:17px; flex-wrap:wrap; gap:10px }
+.keys { gap:5px; flex-wrap:wrap }
+.legend { color:var(--muted); gap:9px; font-size:.9rem }
+#scale { display:block; width:115px; height:9px; border-radius:3px }
+.views { align-items:start; gap:24px }
+figure { flex:1; min-width:0; width:100% }
+canvas { display:block; width:100%; height:auto; cursor:crosshair; border:1px solid var(--edge); border-radius:4px }
+.row { margin-bottom:9px; gap:6px }
+.row small { color:var(--gold); font-size:.82rem }
+figcaption { padding:11px 0; font-size:.92rem; color:var(--muted); line-height:1.44; flex-wrap:wrap; gap:3px 12px }
+.point { color:var(--ink); font-weight:550; font-size:1.04rem; padding-left:4px }
+#coords { font-size:.9rem; color:var(--muted); font-variant-numeric:tabular-nums }
+footer { margin-top:16px; color:var(--muted); border-top:1px solid var(--edge); padding-top:16px; font-size:.91rem; display:grid; grid-template-columns:1fr 1fr; gap:24px }
+strong { color:#e7eee9; font-weight:570 }
+@media(max-width:840px) {
+ .intro { flex-direction:column; align-items:start; gap:10px }
+ .intro p { max-width:none }
+ .views { gap:12px }
+ .row { flex-wrap:wrap; gap:4px }
+ .row small { font-size:.75rem }
+ #scale { width:68px }
+ .options { margin-bottom:13px }
+}
+@media(max-width:640px) {
+ .views { flex-direction:column }
+ footer { grid-template-columns:1fr; gap:9px }
+ header { margin-bottom:14px; font-size:.87rem; gap:6px }
+ header .label { font-size:.67rem; letter-spacing:.06em }
+ .timeline { margin-top:15px; flex-wrap:wrap; padding:9px 10px; gap:6px 10px }
+ #gate { font-size:.84rem; min-width:110px }
+ #play { min-width:68px }
+ input { order:4 }
+ button { font-size:.82rem; padding:6px 12px }
+ #coords { font-size:.85rem }
+}
+</style>
+</head>
+<body>
+<main>
+<header><span class="label">Lumen &nbsp; / &nbsp; Deck 00 &nbsp; / &nbsp; Cabin B</span><a href="index.html">Field guide ↗</a></header>
+<div class="intro">
+<h1>Where the current turns</h1>
+<p>Both tests open the same full cabin onto a dry promenade. Follow the arrows from the door at the top. The amber outline marks a prone body held in place so you can see how the flow changes.</p>
+</div>
+<div class="timeline">
+<button id="play" type="button">Play</button>
+<output id="clock" for="time"></output>
+<input type="range" min="0" max="49" value="9" id="time" aria-label="Time since release">
+<span id="gate"></span>
+</div>
+<div class="options">
+<div class="keys" role="group" aria-label="Quantity">
+<button data-mode="speed" aria-pressed="true">Speed</button><button data-mode="depth" aria-pressed="false">Depth</button>
+</div>
+<div class="legend"><span id="low">0</span><span id="scale"></span><span id="high"></span></div>
+<div class="keys" role="group" aria-label="Probe location">
+<button data-point="13,10">Centre</button><button data-point="18,10">Edge</button><button data-point="13,15">Wake</button>
+</div>
+</div>
+<div class="views">
+<figure>
+<div class="row"><h2>Clear passage</h2><small>Reference</small></div>
+<canvas id="free" width="1040" height="920" tabindex="0" aria-label="Clear passage. Use the arrow keys to move the probe."></canvas>
+<figcaption id="free-values"></figcaption>
+</figure>
+<figure>
+<div class="row"><h2>With an obstruction</h2><small>Fixed body</small></div>
+<canvas id="prone" width="1040" height="920" tabindex="0" aria-label="Prone obstruction. Use the arrow keys to move the probe."></canvas>
+<figcaption id="prone-values"></figcaption>
+</figure>
+</div>
+<p id="coords"></p>
+<footer>
+<p><strong>Move the probe.</strong> Click a location in either view or focus a map and use the arrow keys. Both markers sample the same 20 cm cell. The door is 2.4 m wide. The maps cover 5.2 × 4.6 m. Arrow length follows speed. Dry areas stay dark.</p>
+<p><strong>Read the result.</strong> The arrows show depth-averaged flow. Positive lateral speed points right, positive forward speed points down. Water can run over the body. In the game, Iris can lose her footing and drift. Here, the solver keeps her footprint still for comparison.</p>
+</footer>
+</main>
+<script>
+'use strict'
+const source=__FIELD_DATA__
+const $=id=>document.getElementById(id)
+const w=source.width,h=source.height,cell=40
+const values=new DataView(Uint8Array.from(atob(source.data), c=>c.charCodeAt(0)).buffer)
+const colors=[[16,38,52],[20,71,99],[19,120,142],[49,179,176],[143,222,198],[251,234,164]]
+const stops=colors.map(rgb=>'rgb('+rgb.join(',')+')')
+const frame=$('time')
+let mode='speed', col=13, row=10, timer=null
+const limit=()=>mode==='speed'?6:2.2
+const read=(x,z,pass)=> {
+ const i=12*((Number(frame.value)*h+z)*w+x)+6*pass
+ return [0,2,4].map(k=>values.getInt16(i+k,true)*.001)
+}
+function shade(t) {
+ const v=Math.max(0,Math.min(1,t))*(colors.length-1)
+ const i=Math.min(colors.length-2,Math.floor(v))
+ const rgb=colors[i].map((a,k)=>Math.round(a+(v-i)*(colors[i+1][k]-a)))
+ return 'rgb('+rgb.join(',')+')'
+}
+const ramp=Array.from({length:256},(_,i)=>shade(i/255))
+function vector(ctx,x,y,vx,vz,speed,t) {
+ const len=4+Math.min(1,speed/6)*49
+ const dx=vx/speed,dy=vz/speed
+ const bx=x+.53*len*dx,by=y+.53*len*dy
+ const head=Math.min(12,len*.42)
+ ctx.strokeStyle=t>.64?'#071d2c':'#f3ffff'
+ ctx.lineWidth=3
+ ctx.lineCap='round'
+ ctx.beginPath()
+ ctx.moveTo(x-.47*len*dx,y-.47*len*dy)
+ ctx.lineTo(bx,by)
+ ctx.moveTo(bx-head*(dx+.51*dy),by-head*(dy-.51*dx))
+ ctx.lineTo(bx,by)
+ ctx.lineTo(bx-head*(dx-.51*dy),by-head*(dy+.51*dx))
+ ctx.stroke()
+}
+function draw(id,pass) {
+ const c=$(id),ctx=c.getContext('2d')
+ const arrows=[]
+ for(let z=0;z<h;z++)for(let x=0;x<w;x++){
+  const [d,vx,vz]=read(x,z,pass),speed=Math.hypot(vx,vz)
+  const t=(mode==='speed'?speed:d)/limit()
+  ctx.fillStyle=d<.003?'#0b161f':ramp[Math.round(Math.min(1,t)*255)]
+  ctx.fillRect(x*cell,z*cell,cell,cell)
+  if(x%2===1&&z%2===0&&d>.015&&speed>.17)
+    arrows.push([(x+.5)*cell,(z+.5)*cell,vx,vz,speed,t])
+ }
+ ctx.beginPath()
+ ctx.lineWidth=1.4
+ ctx.strokeStyle='#f2fafc17'
+ for(let i=0;i<=w;i++) {ctx.moveTo(i*cell,0);ctx.lineTo(i*cell,c.height)}
+ for(let i=0;i<=h;i++) {ctx.moveTo(0,i*cell);ctx.lineTo(c.width,i*cell)}
+ ctx.stroke()
+ arrows.forEach(a=>vector(ctx,...a))
+ const opening=source.aperture[frame.value]*6*cell
+ ctx.fillStyle='#cedade'
+ ctx.fillRect(0,0,c.width/2-opening,11)
+ ctx.fillRect(c.width/2+opening,0,c.width/2-opening,11)
+ if(pass) {
+  // The test uses a 65 cm half segment and 22.6 cm radius centred at (24.1, -.75).
+  ctx.beginPath()
+  ctx.roundRect((13.5-4.38)*cell,(10.25-1.13)*cell,8.76*cell,2.26*cell,1.13*cell)
+  ctx.fillStyle='#ffc37625'
+  ctx.fill()
+  ctx.lineWidth=10
+  ctx.strokeStyle='#100d08bc'
+  ctx.stroke()
+  ctx.lineWidth=5
+  ctx.strokeStyle='#ffbe6c'
+  ctx.stroke()
+ }
+ ctx.beginPath()
+ ctx.arc((col+.5)*cell,(row+.5)*cell,21,0,Math.PI*2)
+ ctx.strokeStyle='#091116'
+ ctx.lineWidth=11
+ ctx.stroke()
+ ctx.strokeStyle='white'
+ ctx.lineWidth=5
+ ctx.stroke()
+ const [d,vx,vz]=read(col,row,pass)
+ const metrics=[['Forward',vz,'m/s'],['Lateral',vx,'m/s'],['Depth',d,'m']]
+ const out=$(id+'-values')
+ out.replaceChildren()
+ for(const [name,value,unit] of metrics) {
+  const field=document.createElement('span'),n=document.createElement('span')
+  field.textContent=name+' '
+  n.className='point'
+  n.textContent=value.toFixed(2)+' '+unit
+  field.append(n)
+  out.append(field)
+ }
+}
+function refresh() {
+ const seconds=(Number(frame.value)/15).toFixed(2)+' s'
+ $('clock').textContent=seconds
+ frame.setAttribute('aria-valuetext',seconds)
+ $('gate').textContent='Door '+Math.round(source.aperture[frame.value]*100)+'% open'
+ $('coords').textContent='Probe at x '+(21.5+col*.2).toFixed(1)+' m, z '+(-2.7+row*.2).toFixed(1)+' m'
+ $('high').textContent=mode==='speed'?'6 m/s':'2.2 m'
+ for(const option of document.querySelectorAll('[data-mode]'))
+   option.setAttribute('aria-pressed',String(option.dataset.mode===mode))
+ for(const option of document.querySelectorAll('[data-point]'))
+   option.setAttribute('aria-pressed',String(option.dataset.point===[col,row].join(',')))
+ draw('free',0)
+ draw('prone',1)
+}
+function stop() {
+ clearInterval(timer)
+ timer=null
+ $('play').textContent=frame.value===frame.max?'Replay':'Play'
+}
+function select(x,z) {
+ col=Math.max(0,Math.min(w-1,x))
+ row=Math.max(0,Math.min(h-1,z))
+ refresh()
+}
+frame.max=String(source.aperture.length-1)
+$('scale').style.background='linear-gradient(to right,'+stops.join(',')+')'
+frame.addEventListener('input',()=>{stop();refresh()})
+$('play').addEventListener('click',()=>{
+ if(timer!==null) {stop();return}
+ if(frame.value===frame.max) frame.value=0
+ refresh()
+ $('play').textContent='Pause'
+ timer=setInterval(()=>{
+  frame.stepUp()
+  refresh()
+  if(frame.value===frame.max) stop()
+ },1000/15)
+})
+for(const el of document.querySelectorAll('[data-point]'))
+ el.addEventListener('click',()=>select(...el.dataset.point.split(',').map(Number)))
+for(const el of document.querySelectorAll('[data-mode]'))
+ el.addEventListener('click',()=>{mode=el.dataset.mode;refresh()})
+for(const c of document.querySelectorAll('canvas')){
+ c.addEventListener('click',e=>{
+  const rect=c.getBoundingClientRect()
+  select(Math.floor((e.clientX-rect.left)*w/rect.width),Math.floor((e.clientY-rect.top)*h/rect.height))
+ })
+ c.addEventListener('keydown',e=>{
+  const step={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key]
+  if(!step) return
+  e.preventDefault()
+  select(col+step[0],row+step[1])
+ })
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
+refresh()
+</script>
+</body>
+</html>

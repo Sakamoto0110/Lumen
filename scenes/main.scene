@@ -1,0 +1,2379 @@
+{
+  "format": "pixie-scene",
+  "version": 2,
+  "seed": 1,
+  "worldDimension": "3d",
+  "sceneScopes": [
+    {
+      "id": "5350414345000001",
+      "name": "Space"
+    },
+    {
+      "id": "4252494447450001",
+      "name": "Bridge"
+    },
+    {
+      "id": "4c334445434b0001",
+      "name": "05 • Concourse"
+    },
+    {
+      "id": "4c334445434b0002",
+      "name": "05 • Engineering control"
+    },
+    {
+      "id": "4c334445434b0003",
+      "name": "05 • Engineers' room"
+    },
+    {
+      "id": "4c334445434b0004",
+      "name": "A • Lift and emergency stairs"
+    },
+    {
+      "id": "4c334445434b0005",
+      "name": "00 • Promenade"
+    },
+    {
+      "id": "4c334445434b0006",
+      "name": "00 • Crew commons"
+    },
+    {
+      "id": "4c334445434b0007",
+      "name": "00 • Quarters A"
+    },
+    {
+      "id": "4c334445434b0008",
+      "name": "00 • Quarters B"
+    },
+    {
+      "id": "4c334445434b0009",
+      "name": "09 • Life support avenue"
+    },
+    {
+      "id": "4c334445434b000a",
+      "name": "09 • Water treatment"
+    },
+    {
+      "id": "4c334445434b000b",
+      "name": "09 • Atmosphere plant"
+    },
+    {
+      "id": "4c334445434b000c",
+      "name": "09 • Infirmary"
+    },
+    {
+      "id": "4c334445434b000d",
+      "name": "09 • CDC equipment"
+    },
+    {
+      "id": "4c334445434b000e",
+      "name": "09 • Quarters C"
+    },
+    {
+      "id": "4c334445434b000f",
+      "name": "09 • Greenhouse"
+    },
+    {
+      "id": "4c334445434b0010",
+      "name": "05 • Service passage"
+    },
+    {
+      "id": "4c334445434b0011",
+      "name": "05 • Mechanical maintenance"
+    },
+    {
+      "id": "4c334445434b0012",
+      "name": "05 • Electrical maintenance"
+    }
+  ],
+  "entities": [
+    {
+      "id": "151d83d3204b71b5",
+      "name": "Titan Gen2.8",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/titan-gen2-current.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "7dcab1e710525ed0",
+      "name": "Starboard turret traverse",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/starboard-turret-traverse.glb",
+          "visible": true,
+          "x": 1100.0,
+          "y": 0.0,
+          "z": -920.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "6470c90b6fed44be",
+      "name": "Starboard turret elevation",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/starboard-turret-elevation.glb",
+          "visible": true,
+          "x": 1100.0,
+          "y": 0.0,
+          "z": -1020.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "2b7f0c5e91d3a846",
+      "name": "Port turret traverse",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/port-turret-traverse.glb",
+          "visible": true,
+          "x": 1100.0,
+          "y": 0.0,
+          "z": 920.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "c4e81a6d37f052b9",
+      "name": "Port turret elevation",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/port-turret-elevation.glb",
+          "visible": true,
+          "x": 1100.0,
+          "y": 0.0,
+          "z": 1020.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "5a90d7c2e6184f3b",
+      "name": "Front starboard gun traverse",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/front-starboard-gun-traverse.glb",
+          "visible": true,
+          "x": -2775.0,
+          "y": 0.0,
+          "z": -735.4545288085938,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "e13b68f47a0c95d2",
+      "name": "Front starboard gun elevation",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/front-starboard-gun-elevation.glb",
+          "visible": true,
+          "x": -2775.0,
+          "y": 0.0,
+          "z": -785.4545288085938,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "98c5f1307be2a64d",
+      "name": "Front port gun traverse",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/front-port-gun-traverse.glb",
+          "visible": true,
+          "x": -2775.0,
+          "y": 0.0,
+          "z": 735.4545288085938,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "3f6ad20b85c97e14",
+      "name": "Front port gun elevation",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/front-port-gun-elevation.glb",
+          "visible": true,
+          "x": -2775.0,
+          "y": 0.0,
+          "z": 785.4545288085938,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "a71c3e90d5b24f68",
+      "name": "Top Gun mount",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/top-gun-mount.glb",
+          "visible": false,
+          "x": -950.0,
+          "y": 488.8999938964844,
+          "z": -0.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4be09d27c61f8a35",
+      "name": "Top Gun cradle",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/top-gun-cradle.glb",
+          "visible": false,
+          "x": -950.0,
+          "y": 488.8999938964844,
+          "z": -0.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "d3f58a1e07c94b26",
+      "name": "Top Gun start plate",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/top-gun-start-plate.glb",
+          "visible": true,
+          "x": -1250.1298828125,
+          "y": 432.26922607421875,
+          "z": -0.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "6c2e94b1f8a07d53",
+      "name": "Rear Gun mount",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/rear-gun-mount.glb",
+          "visible": false,
+          "x": 2400.0,
+          "y": 476.0,
+          "z": -0.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "e85b17d4a3c26f90",
+      "name": "Rear Gun cradle",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/rear-gun-cradle.glb",
+          "visible": false,
+          "x": 2400.0,
+          "y": 476.0,
+          "z": -0.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "19f7c6a02eb4d835",
+      "name": "Rear Gun start plate",
+      "sceneScope": "5350414345000001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/rear-gun-start-plate.glb",
+          "visible": true,
+          "x": 2699.15380859375,
+          "y": 424.0,
+          "z": -0.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "5d2c81f7e90a4b36",
+      "name": "Starboard turret outer guns",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/starboard-turret-outer-guns.glb",
+          "visible": false,
+          "x": 1100.0,
+          "y": 0.0,
+          "z": -1020.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "b8170e4c6fa3925d",
+      "name": "Port turret outer guns",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/port-turret-outer-guns.glb",
+          "visible": false,
+          "x": 1100.0,
+          "y": 0.0,
+          "z": 1020.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "0c94d7a3582be16f",
+      "name": "Side guns starboard empty",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/side-guns-starboard-empty.glb",
+          "visible": true,
+          "x": -60.0,
+          "y": 0.0,
+          "z": -950.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "71e5b20f8dc3496a",
+      "name": "Side guns starboard one",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/side-guns-starboard-one.glb",
+          "visible": false,
+          "x": -60.0,
+          "y": 0.0,
+          "z": -950.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "a26f0b9c14e7d583",
+      "name": "Side guns starboard two",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/side-guns-starboard-two.glb",
+          "visible": false,
+          "x": -60.0,
+          "y": 0.0,
+          "z": -950.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "3b8de61750fac294",
+      "name": "Side guns starboard three",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/side-guns-starboard-three.glb",
+          "visible": false,
+          "x": -60.0,
+          "y": 0.0,
+          "z": -950.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "e47a1c83b6095fd2",
+      "name": "Side guns port empty",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/side-guns-port-empty.glb",
+          "visible": true,
+          "x": -60.0,
+          "y": 0.0,
+          "z": 950.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "96f3d50a2c7be418",
+      "name": "Side guns port one",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/side-guns-port-one.glb",
+          "visible": false,
+          "x": -60.0,
+          "y": 0.0,
+          "z": 950.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "2ad8076be5914cf3",
+      "name": "Side guns port two",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/side-guns-port-two.glb",
+          "visible": false,
+          "x": -60.0,
+          "y": 0.0,
+          "z": 950.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "cf61b94e078da325",
+      "name": "Side guns port three",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/side-guns-port-three.glb",
+          "visible": false,
+          "x": -60.0,
+          "y": 0.0,
+          "z": 950.0,
+          "rotationX": 0.0,
+          "rotationY": 0.0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      },
+      "sceneScope": "5350414345000001"
+    },
+    {
+      "id": "b71d6e0000000001",
+      "name": "Bridge room",
+      "sceneScope": "4252494447450001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/bridge.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "b71d6e0000000002",
+      "name": "Operator console",
+      "sceneScope": "4252494447450001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/cdc-console-v2.glb",
+          "visible": true,
+          "x": 0,
+          "y": 4,
+          "z": -10.77,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "models/cdc-button-round.glb",
+          "buttonSquare": "models/cdc-button-square.glb",
+          "buttonRect": "models/cdc-button-rect.glb",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "b71d6e0000000003",
+      "name": "Operator chair",
+      "sceneScope": "4252494447450001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/cdc-console-v2-chair.glb",
+          "visible": true,
+          "x": 0,
+          "y": 4,
+          "z": -9.8,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "b71d6e0000000004",
+      "name": "Kestrel console",
+      "sceneScope": "4252494447450001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/kestrel.glb",
+          "visible": true,
+          "x": 0,
+          "y": 4,
+          "z": 11.25,
+          "rotationX": 0.0,
+          "rotationY": 180,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "b71d6e0000000005",
+      "name": "Bridge entrance",
+      "sceneScope": "4252494447450001",
+      "components": {
+        "BridgeEntry3D": {
+          "v": 1,
+          "x": 15.25,
+          "y": 4.0,
+          "z": 0.0,
+          "yawDegrees": 90.0
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000001",
+      "name": "Concourse",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/concourse.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000002",
+      "name": "Engineering",
+      "sceneScope": "4c334445434b0002",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/engineering.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000003",
+      "name": "Workshop",
+      "sceneScope": "4c334445434b0003",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/workshop.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000004",
+      "name": "Stair A",
+      "sceneScope": "4c334445434b0004",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/stair-a.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000005",
+      "name": "Promenade",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/promenade.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000006",
+      "name": "Commons",
+      "sceneScope": "4c334445434b0006",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/commons.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000007",
+      "name": "Quarters A",
+      "sceneScope": "4c334445434b0007",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/quarters-a.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000008",
+      "name": "Quarters B",
+      "sceneScope": "4c334445434b0008",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/quarters-b.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000009",
+      "name": "Shaft A",
+      "sceneScope": "4c334445434b0004",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/shaft-a.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400000a",
+      "name": "Bridge Trim",
+      "sceneScope": "4252494447450001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/bridge-trim.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000020",
+      "name": "Lift A • cabin",
+      "sceneScope": "4c334445434b0004",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/car-a.glb",
+          "visible": true,
+          "x": 21,
+          "y": 4,
+          "z": 5.09,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000102",
+      "name": "Bridge • port",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 16.09,
+          "y": 5.1,
+          "z": 0.5,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 2.2,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000103",
+      "name": "Bridge • starboard",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 16.09,
+          "y": 5.1,
+          "z": -0.5,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.0,
+          "scaleY": 2.2,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000104",
+      "name": "Engineering • port",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 30.36,
+          "y": 5.24,
+          "z": 0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000105",
+      "name": "Engineering • starboard",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 30.36,
+          "y": 5.24,
+          "z": -0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000106",
+      "name": "Service • port",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 23.4,
+          "y": 5.24,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000107",
+      "name": "Service • starboard",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 24.6,
+          "y": 5.24,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000108",
+      "name": "Lift05 • port",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 20.4,
+          "y": 5.24,
+          "z": 2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000109",
+      "name": "Lift05 • starboard",
+      "sceneScope": "4c334445434b0001",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 21.6,
+          "y": 5.24,
+          "z": 2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400010a",
+      "name": "Lift00 • port",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 20.4,
+          "y": -14.76,
+          "z": 2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400010b",
+      "name": "Lift00 • starboard",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 21.6,
+          "y": -14.76,
+          "z": 2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400010c",
+      "name": "Commons • port",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 15.04,
+          "y": -14.76,
+          "z": 0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400010d",
+      "name": "Commons • starboard",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 15.04,
+          "y": -14.76,
+          "z": -0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400010e",
+      "name": "CabinA • port",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 29.16,
+          "y": -14.76,
+          "z": 0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400010f",
+      "name": "CabinA • starboard",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 29.16,
+          "y": -14.76,
+          "z": -0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000110",
+      "name": "CabinB • port",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 23.4,
+          "y": -14.76,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000111",
+      "name": "CabinB • starboard",
+      "sceneScope": "4c334445434b0005",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 24.6,
+          "y": -14.76,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400000b",
+      "name": "Avenue",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/avenue.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400000c",
+      "name": "Waterworks",
+      "sceneScope": "4c334445434b000a",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/waterworks.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400000d",
+      "name": "Atmosphere",
+      "sceneScope": "4c334445434b000b",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/atmosphere.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400000e",
+      "name": "Infirmary",
+      "sceneScope": "4c334445434b000c",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/infirmary.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400000f",
+      "name": "Equipment",
+      "sceneScope": "4c334445434b000d",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/equipment.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000010",
+      "name": "Quarters C",
+      "sceneScope": "4c334445434b000e",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/quarters-c.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000011",
+      "name": "Greenhouse",
+      "sceneScope": "4c334445434b000f",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/greenhouse.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000012",
+      "name": "Service",
+      "sceneScope": "4c334445434b0010",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/service.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000013",
+      "name": "Mechanical",
+      "sceneScope": "4c334445434b0011",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/mechanical.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000014",
+      "name": "Electrical",
+      "sceneScope": "4c334445434b0012",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/electrical.glb",
+          "visible": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000112",
+      "name": "Lift09 • port",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 20.4,
+          "y": 21.24,
+          "z": 2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000113",
+      "name": "Lift09 • starboard",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 21.6,
+          "y": 21.24,
+          "z": 2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000114",
+      "name": "WaterWorks • port",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 36.76,
+          "y": 21.24,
+          "z": 0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000115",
+      "name": "WaterWorks • starboard",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 36.76,
+          "y": 21.24,
+          "z": -0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000116",
+      "name": "AirPlant • port",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 30.7,
+          "y": 21.24,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000117",
+      "name": "AirPlant • starboard",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 31.900000000000002,
+          "y": 21.24,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000118",
+      "name": "Infirmary • port",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 19.84,
+          "y": 21.24,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000119",
+      "name": "Infirmary • starboard",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 21.040000000000003,
+          "y": 21.24,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400011a",
+      "name": "Equipment • port",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 8.58,
+          "y": 21.24,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400011b",
+      "name": "Equipment • starboard",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 9.78,
+          "y": 21.24,
+          "z": -2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400011c",
+      "name": "CabinC • port",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 2.84,
+          "y": 21.24,
+          "z": 0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400011d",
+      "name": "CabinC • starboard",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 2.84,
+          "y": 21.24,
+          "z": -0.6,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400011e",
+      "name": "Garden • port",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 10.14,
+          "y": 21.24,
+          "z": 2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e5400011f",
+      "name": "Garden • starboard",
+      "sceneScope": "4c334445434b0009",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 11.34,
+          "y": 21.24,
+          "z": 2.86,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000120",
+      "name": "Workshop • port",
+      "sceneScope": "4c334445434b0010",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 23.4,
+          "y": 5.24,
+          "z": -15.58,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000121",
+      "name": "Workshop • starboard",
+      "sceneScope": "4c334445434b0010",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 24.6,
+          "y": 5.24,
+          "z": -15.58,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000122",
+      "name": "Mechanical • port",
+      "sceneScope": "4c334445434b0010",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 26.66,
+          "y": 5.24,
+          "z": -11.280000000000001,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000123",
+      "name": "Mechanical • starboard",
+      "sceneScope": "4c334445434b0010",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 26.66,
+          "y": 5.24,
+          "z": -12.48,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000124",
+      "name": "Electrical • port",
+      "sceneScope": "4c334445434b0010",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-port.glb",
+          "visible": true,
+          "x": 21.34,
+          "y": 5.24,
+          "z": -8.540000000000001,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000125",
+      "name": "Electrical • starboard",
+      "sceneScope": "4c334445434b0010",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/door-starboard.glb",
+          "visible": true,
+          "x": 21.34,
+          "y": 5.24,
+          "z": -9.74,
+          "rotationX": 0.0,
+          "rotationY": 90,
+          "rotationZ": 0.0,
+          "scaleX": 1.2,
+          "scaleY": 2.48,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000021",
+      "name": "Fan A",
+      "sceneScope": "4c334445434b000b",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/rotor.glb",
+          "visible": true,
+          "x": 29.194000000000003,
+          "y": 24.633,
+          "z": -12.091,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000022",
+      "name": "Fan B",
+      "sceneScope": "4c334445434b000b",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/rotor.glb",
+          "visible": true,
+          "x": 33.406,
+          "y": 24.633,
+          "z": -12.091,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000023",
+      "name": "Reserve level",
+      "sceneScope": "4c334445434b000a",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/reserve.glb",
+          "visible": true,
+          "x": 48.163,
+          "y": 21.473,
+          "z": -1.139,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 4.2,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000024",
+      "name": "Loop level",
+      "sceneScope": "4c334445434b000a",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/applied.glb",
+          "visible": true,
+          "x": 48.163,
+          "y": 21.473,
+          "z": 1.139,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 0.0001,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    },
+    {
+      "id": "4c33454e54000025",
+      "name": "Lift A • deck marker",
+      "sceneScope": "4c334445434b0004",
+      "components": {
+        "StaticModel3D": {
+          "v": 1,
+          "model": "models/crew/car-marker.glb",
+          "visible": true,
+          "x": 19.419,
+          "y": 5.562,
+          "z": 6.823,
+          "rotationX": 0.0,
+          "rotationY": 0,
+          "rotationZ": 0.0,
+          "scaleX": 1,
+          "scaleY": 1.0,
+          "scaleZ": 1.0,
+          "buttonRound": "",
+          "buttonSquare": "",
+          "buttonRect": "",
+          "slotOverrides": ""
+        }
+      }
+    }
+  ]
+}

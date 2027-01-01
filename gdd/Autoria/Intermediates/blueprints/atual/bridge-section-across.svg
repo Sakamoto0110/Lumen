@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1104 700" width="1104" height="700">
+<title>Ponte · corte de lado a lado</title>
+<style>text{fill:#222;font-family:'Segoe UI',Arial,sans-serif}.t{font-size:25px;font-weight:600}.sub{font-size:16.5px;fill:#555}.b{font-size:16px;font-weight:600}.n{font-size:14px;fill:#555}
+.floor{fill:#eef1f4;stroke:none}.void{fill:#fff;stroke:#9aa3ad;stroke-width:1.2}.wall{fill:#3b444e}.ghost{fill:none;stroke:#9aa3ad;stroke-width:1.4;stroke-dasharray:7 5}.edge{fill:none;stroke:#59636e;stroke-width:2.4}
+.cdc{fill:#f3b9b0;stroke:#a33025;stroke-width:1.8}.fly{fill:#b7d2f2;stroke:#2f5f9e;stroke-width:1.8}.know{fill:#ffe08a;stroke:#a07800;stroke-width:1.8}.gun{fill:#d9a3b4;stroke:#7a2340;stroke-width:1.8}
+.cap{fill:#d8ccec;stroke:#5b4291;stroke-width:1.8}.eng{fill:#d3e6b5;stroke:#5b7f2a;stroke-width:1.8}.motor{fill:#f6c9a0;stroke:#a35a24;stroke-width:1.8}.kit{fill:#dfe3e8;stroke:#5f6b77;stroke-width:1.8}
+.sug{fill:#fff;stroke:#777;stroke-width:1.6;stroke-dasharray:6 4}.stair{fill:#e2d3a4;stroke:#8a6d00;stroke-width:1.4}.lad{fill:#8a6d00;stroke:#5c4900}.rail{fill:none;stroke:#1d7f74;stroke-width:7;stroke-linecap:round}
+.rail2{fill:none;stroke:#fff;stroke-width:2.2}.track{fill:none;stroke:#1d7f74;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}.globe{fill:#1d7f74;fill-opacity:.13;stroke:#1d7f74;stroke-width:2;stroke-dasharray:8 5}.map{fill:#ffb347;fill-opacity:.16;stroke:#c97a10;stroke-width:2;stroke-dasharray:3 6}
+.table{fill:#ffd08a;stroke:#c97a10;stroke-width:2}.pane{fill:#cdeefb;fill-opacity:.75;stroke:#2a7fb0;stroke-width:2}.glass{fill:#7fd3ff;stroke:#2a7fb0}.door{fill:#fff;stroke:#222;stroke-width:1.8}
+.hatch{fill:#fff;stroke:#1d7f74;stroke-width:2}.chair{fill:#2b333c;stroke:#fff;stroke-width:1.5}.sight{stroke:#5b4291;stroke-width:1.6;stroke-dasharray:3 5;fill:none}.lead{stroke:#666;stroke-width:1.1;fill:none}</style>
+<rect width="1104" height="700" fill="#fff"/>
+<text x="96.0" y="42.0" class="t" text-anchor="start">Ponte · corte de lado a lado</text>
+<text x="96.0" y="69.0" class="sub" text-anchor="start">Visto de trás, no meio da sala. A cadeira sobe do console para o globo. Embaixo, os decks do motor.</text>
+<text x="1064.0" y="42.0" class="n" text-anchor="end">APROVADA · 30/12/2026</text>
+<rect x="96.0" y="164.0" width="912.0" height="456.0" class="floor"/>
+<rect x="88.4" y="620.0" width="927.2" height="7.6" class="wall"/>
+<rect x="88.4" y="156.4" width="927.2" height="7.6" class="wall"/>
+<circle cx="552.0" cy="460.4" r="114.0" class="map"/>
+<rect x="88.4" y="164.0" width="7.6" height="456.0" class="wall"/>
+<rect x="1008.0" y="164.0" width="7.6" height="456.0" class="wall"/>
+<rect x="856.0" y="468.0" width="152.0" height="11.4" class="wall"/>
+<rect x="726.8" y="468.0" width="129.2" height="4.6" class="wall"/>
+<rect x="673.6" y="468.0" width="53.2" height="4.6" class="pane"/>
+<rect x="856.0" y="316.0" width="41.0" height="11.4" class="wall"/>
+<rect x="951.8" y="316.0" width="56.2" height="11.4" class="wall"/>
+<rect x="799.0" y="316.0" width="57.0" height="11.4" class="sug"/>
+<circle cx="924.4" cy="250.6" r="60.8" class="globe"/>
+<text x="924.4" y="237.3" class="b" text-anchor="middle">globo de tiro</text>
+<text x="924.4" y="255.2" class="n" text-anchor="middle">3,2 m</text>
+<rect x="966.2" y="407.2" width="30.4" height="60.8" class="cdc"/>
+<rect x="966.2" y="536.4" width="34.2" height="83.6" class="motor"/>
+<circle cx="924.4" cy="422.4" r="7.5" class="chair"/><path d="M924.4,433.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<circle cx="939.6" cy="574.4" r="7.5" class="chair"/><path d="M939.6,585.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<path d="M924.4,409.1 V286.7 m-6,10 l6,-10 l6,10" fill="none" stroke="#1d7f74" stroke-width="2.6"/>
+<text x="840.8" y="380.6" class="b" text-anchor="middle">console direito</text>
+<text x="844.6" y="582.0" class="b" text-anchor="middle">motor da</text>
+<text x="844.6" y="599.1" class="b" text-anchor="middle">torreta</text>
+<rect x="96.0" y="468.0" width="152.0" height="11.4" class="wall"/>
+<rect x="248.0" y="468.0" width="129.2" height="4.6" class="wall"/>
+<rect x="377.2" y="468.0" width="53.2" height="4.6" class="pane"/>
+<rect x="207.0" y="316.0" width="41.0" height="11.4" class="wall"/>
+<rect x="96.0" y="316.0" width="56.2" height="11.4" class="wall"/>
+<rect x="248.0" y="316.0" width="57.0" height="11.4" class="sug"/>
+<circle cx="179.6" cy="250.6" r="60.8" class="globe"/>
+<text x="179.6" y="237.3" class="b" text-anchor="middle">globo de tiro</text>
+<text x="179.6" y="255.2" class="n" text-anchor="middle">3,2 m</text>
+<rect x="107.4" y="407.2" width="30.4" height="60.8" class="cdc"/>
+<rect x="103.6" y="536.4" width="34.2" height="83.6" class="motor"/>
+<circle cx="179.6" cy="422.4" r="7.5" class="chair"/><path d="M179.6,433.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<circle cx="164.4" cy="574.4" r="7.5" class="chair"/><path d="M164.4,585.0 v19.0" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<path d="M179.6,409.1 V286.7 m-6,10 l6,-10 l6,10" fill="none" stroke="#1d7f74" stroke-width="2.6"/>
+<text x="263.2" y="380.6" class="b" text-anchor="middle">console esquerdo</text>
+<text x="259.4" y="582.0" class="b" text-anchor="middle">motor da</text>
+<text x="259.4" y="599.1" class="b" text-anchor="middle">torreta</text>
+<path d="M179.6,468.0 H924.4" class="rail"/>
+<path d="M179.6,468.0 H924.4" class="rail2"/>
+<rect x="506.4" y="583.9" width="91.2" height="36.1" class="table"/>
+<text x="552.0" y="606.7" class="b" text-anchor="middle">mesa</text>
+<text x="552.0" y="373.0" class="b" text-anchor="middle">mapa</text>
+<text x="552.0" y="532.6" class="n" text-anchor="middle">esfera de 6 m</text>
+<circle cx="403.8" cy="405.3" r="7.5" class="chair"/><path d="M403.8,415.9 v36.1" stroke="#2b333c" stroke-width="10" stroke-linecap="round"/>
+<text x="388.6" y="416.7" class="b" text-anchor="end">capitão</text>
+<text x="791.4" y="456.6" class="n" text-anchor="middle">trilho e ponte a pé</text>
+<text x="335.4" y="498.4" class="sub" text-anchor="start">1º andar</text>
+<text x="270.8" y="346.4" class="sub" text-anchor="start">2º andar · CDC</text>
+<text x="270.8" y="194.4" class="sub" text-anchor="start">3º andar</text>
+</svg>

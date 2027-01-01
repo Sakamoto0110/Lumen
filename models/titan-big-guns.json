@@ -1,0 +1,155 @@
+{
+ "note": "Generation 2.8. glTF axes, metres, degrees. Pivots in ship space.",
+ "guns": [
+  {
+   "id": "top_gun",
+   "slot": "Top_Gun",
+   "files": {
+    "mount": "top-gun-mount.glb",
+    "cradle": "top-gun-cradle.glb"
+   },
+   "mount": {
+    "pivot_open": [
+     -950.0,
+     488.9231,
+     0.0
+    ],
+    "pivot_closed": [
+     -915.0,
+     366.2308,
+     0.0
+    ],
+    "extend_axis": [
+     -0.27432,
+     0.961639,
+     0.0
+    ],
+    "extend_m": 127.587,
+    "traverse_axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "traverse_deg": [
+     -30.0,
+     30.0
+    ],
+    "traverse_only_when": "fully extended"
+   },
+   "cradle": {
+    "pivot": [
+     -950.0,
+     488.9,
+     0.0
+    ],
+    "elevation_axis": [
+     0.0,
+     0.0,
+     -1.0
+    ],
+    "muzzle_at_rest": [
+     -0.99955,
+     0.02999,
+     0.0
+    ],
+    "elevation_rest_deg": 1.718,
+    "elevation_closed_deg": -7.017,
+    "elevation_limits_deg": [
+     -3.0,
+     40.0
+    ],
+    "positive": "raises the barrels away from the hull"
+   },
+   "rest": "exported extended, not turned, at the rest elevation",
+   "not_in_source": [
+    "mass",
+    "power",
+    "torque"
+   ],
+   "start_plate": {
+    "file": "top-gun-start-plate.glb",
+    "pivot": [
+     -1250.1299,
+     432.2692,
+     0.0
+    ],
+    "shown_at_start": true
+   }
+  },
+  {
+   "id": "rear_gun",
+   "slot": "Rear_Gun",
+   "files": {
+    "mount": "rear-gun-mount.glb",
+    "cradle": "rear-gun-cradle.glb"
+   },
+   "mount": {
+    "pivot_open": [
+     2400.0,
+     476.0,
+     0.0
+    ],
+    "pivot_closed": [
+     2365.0,
+     353.9,
+     0.0
+    ],
+    "extend_axis": [
+     0.275549,
+     0.961287,
+     0.0
+    ],
+    "extend_m": 127.017,
+    "traverse_axis": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "traverse_deg": [
+     -30.0,
+     30.0
+    ],
+    "traverse_only_when": "fully extended"
+   },
+   "cradle": {
+    "pivot": [
+     2400.0,
+     476.0,
+     0.0
+    ],
+    "elevation_axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "muzzle_at_rest": [
+     0.99955,
+     0.02999,
+     0.0
+    ],
+    "elevation_rest_deg": 1.718,
+    "elevation_closed_deg": -7.97,
+    "elevation_limits_deg": [
+     -3.0,
+     40.0
+    ],
+    "positive": "raises the barrels away from the hull"
+   },
+   "rest": "exported extended, not turned, at the rest elevation",
+   "not_in_source": [
+    "mass",
+    "power",
+    "torque"
+   ],
+   "start_plate": {
+    "file": "rear-gun-start-plate.glb",
+    "pivot": [
+     2699.1538,
+     424.0,
+     0.0
+    ],
+    "shown_at_start": true
+   }
+  }
+ ]
+}

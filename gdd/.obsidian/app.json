@@ -1,0 +1,8 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "attachmentFolderPath": "Autoria/Intermediates",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Autoria",
+  "showLineNumber": true
+}

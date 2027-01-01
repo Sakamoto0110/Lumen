@@ -1,0 +1,67 @@
+"""Exercise the read-only handoff report without staging files or requiring an SDK."""
+import contextlib
+import io
+import json
+from pathlib import Path
+import sys
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import check_handoff as handoff
+
+
+class HandoffTests(unittest.TestCase):
+    def report(self, *, current=("models/a.glb",), reference=None, pending=(), changes=()):
+        committed = {"models/a.glb", "models/b.glb", "src/game.cpp"}
+        def git(*args):
+            if args[0] == "status":
+                return set(changes)
+            if "--others" in args:
+                return set(pending)
+            return committed
+
+        argv = ["check_handoff.py", "--product", "current.json", "--list"]
+        if reference is not None:
+            argv += ["--reference", "reference.json"]
+        output = io.StringIO()
+        with (patch.object(handoff, "REQUIRED", set()),
+              patch.object(handoff, "names", side_effect=git),
+              patch.object(handoff, "problem", return_value=""),
+              patch.object(handoff, "assets", side_effect=[set(current), set(reference or ())]),
+              patch.object(sys, "argv", argv), contextlib.redirect_stdout(output)):
+            result = handoff.main()
+        return result, output.getvalue()
+
+    def test_complete(self):
+        status, text = self.report(reference=["models/a.glb"])
+        self.assertEqual(status, 0)
+        self.assertIn("0 need review", text)
+
+    def test_missing_from_glob(self):
+        status, text = self.report(reference=["models/a.glb", "models/b.glb"])
+        self.assertEqual(status, 1)
+        self.assertIn("omitted from new export", text)
+        self.assertIn("models/b.glb", text)
+
+    def test_dirty_and_new(self):
+        status, text = self.report(pending=["src/extra file.hpp"], changes=["MM src/game.cpp"])
+        self.assertEqual(status, 1)
+        self.assertIn("outside Git", text)
+        self.assertIn("src/extra file.hpp", text)
+        self.assertIn("src/game.cpp", text)
+
+    def test_product_paths(self):
+        for path in ("../outside", "C:/other", "/outside", r"..\other", "./escaped", ""):
+            with (self.subTest(path=path),
+                  patch.object(Path, "read_bytes", return_value=json.dumps({"assets": [path]}).encode()),
+                  self.assertRaises(ValueError)):
+                handoff.assets(Path("bad.json"))
+
+    def test_lfs_pointer(self):
+        with patch.object(Path, "open", return_value=io.BytesIO(b"version https://git-lfs.github.com/spec/v1\n")):
+            self.assertEqual(handoff.problem("CMakeLists.txt"), "LFS pointer")
+
+
+if __name__ == "__main__":
+    unittest.main()
