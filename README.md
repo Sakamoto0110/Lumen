@@ -4,6 +4,8 @@ Lumen is a 3D space escort game in development for PixieEngine. You join
 a Titan-class ship as the new head of the Combat Direction Center (CDC).
 The crew remembers the last contract. What will you do on the next one?
 
+**[Lumen maintainer guide (PDF, 8 pages)](docs/Lumen-Maintainer-Guide.pdf)** · [Pixie guide](https://github.com/Sakamoto0110/PixieEngineWorkspace/blob/docs/maintainer-handover/Pixie-Maintainer-Handover.pdf) · [Catgirls guide](https://github.com/Sakamoto0110/CatgirlsWorkspace/blob/docs-pdf/Catgirls-Maintainer-Guide.pdf)
+
 **Aboard Lumen · 1:10** · [Download the original gameplay video (MP4, 45 MB)](https://media.githubusercontent.com/media/Sakamoto0110/Lumen/main/docs/media/lumen-interior.mp4)
 
 <a href="https://media.githubusercontent.com/media/Sakamoto0110/Lumen/main/docs/media/lumen-interior.mp4">
@@ -19,9 +21,9 @@ contract and relationship systems are described in the [GDD](gdd/Autoria/Interme
 
 [Developer handoff](docs/HANDOFF.md) · [Project connections](docs/PROJECTS.md) · [Violeta from reference art to gameplay](docs/PROJECTS.md#actor-delivery) · [Roadmap](ROADMAP.md)
 
-**[License](LICENSE)** · The original code is MIT licensed. The game assets,
-artwork, story and design documents are reserved. Dependencies retain their
-own terms. See [what you can reuse](docs/PROJECTS.md#what-you-can-reuse).
+The [MIT License](LICENSE) covers all original Lumen material, including
+the code, game assets, artwork, story and documentation. See [what you can
+reuse](docs/PROJECTS.md#what-you-can-reuse) for third-party notices.
 
 ![Titan class cutaway, model generation 2.8](assets/titan/renders/gen2.8/ship.png)
 

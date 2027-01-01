@@ -1,5 +1,7 @@
 # Taking over Lumen
 
+The [maintainer guide (PDF, 8 pages)](Lumen-Maintainer-Guide.pdf) follows the public Windows build from a fresh clone through a walk aboard the ship and a standalone export. It links to the Pixie and Catgirls guides.
+
 Lumen is the working title of a 3D space escort game and the name of the ship. The first thing to understand is **what the player is responsible for**. The second is **what keeps happening when the player looks away**.
 
 | If you have... | Start here |
@@ -109,7 +111,7 @@ The script stages the game from tracked paths under `build/ship/project` and pla
 
 The exporter compiles a separate `shipping/Release` build, verifies the package and records its manifest under `build/ship/work`. The script then checks the declared inputs against the runtime baseline. Move the entire `build/ship` tree aside before a new export. Keep the source, work folder and SDK at their original paths until verification finishes.
 
-Only `build/ship/player` holds the standalone game. Copy this folder intact to a location outside the source checkout, launch `Lumen.exe` there and [walk one watch](#walk-one-watch). Verification covers the files. Check controls, movement and rendering separately. Respect the [asset permissions](PROJECTS.md#what-you-can-reuse) before sharing any package.
+Only `build/ship/player` holds the standalone game. Copy this folder intact to a location outside the source checkout, launch `Lumen.exe` there and [walk one watch](#walk-one-watch). Verification covers the files. Check controls, movement and rendering separately. Keep the [MIT license and dependency notices](PROJECTS.md#what-you-can-reuse) with the package.
 
 ### Managed development and export
 

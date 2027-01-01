@@ -1,5 +1,7 @@
 # Lumen and its neighbouring projects
 
+Read the [Lumen maintainer guide (PDF)](Lumen-Maintainer-Guide.pdf) for the game, the [Pixie guide (PDF)](https://github.com/Sakamoto0110/PixieEngineWorkspace/blob/docs/maintainer-handover/Pixie-Maintainer-Handover.pdf) for the engine and editor, and the [Catgirls guide (PDF)](https://github.com/Sakamoto0110/CatgirlsWorkspace/blob/docs-pdf/Catgirls-Maintainer-Guide.pdf) for character reference art.
+
 **Start here if you only have the public checkout.** Lumen owns the game, the ship state, the playable layout and the acceptance tests. The surrounding projects produce libraries, authoring tools or files that Lumen consumes. They do not need to run together.
 
 | Goal | Enough to get started | Follow next |
@@ -121,11 +123,9 @@ Follow through with a clean checkout and the [package walkthrough](HANDOFF.md#wa
 
 ## What you can reuse
 
-The [MIT license](../LICENSE) covers Lumen's original source code, including its generator scripts and the author's [2D prototype source](../third_party/weapons-lab/). That directory is a snapshot of a separate project by the same author. Include the copyright and permission notice when sharing the code.
+The [MIT License](../LICENSE) covers all original Lumen material. This includes the code, tools, tests, the author's [2D prototype source](../third_party/weapons-lab/), game assets, models, rigs, animations, art, audio, scenes, blueprints, story and documentation. For example, you can reuse both a room generator and the original rooms it produces under MIT. Include the copyright and permission notice in copies or substantial portions of the work.
 
-The game assets and creative content are reserved. For example, the room generator is covered by MIT. The furnished rooms, models, textures, character rigs, story and deck plans require separate permission for reuse. Access to the development SDK grants no rights under Lumen's license.
-
-Keep the [Inter](../fonts/inter-license.txt) and [nlohmann/json](../third_party/nlohmann-json/LICENSE.MIT) notices with those dependencies. When adding a resource, record the source, rights holder, terms and allowed distribution with it. Check the exported package as well as Git.
+Third-party material keeps its own terms. Keep the [Inter font license](../fonts/inter-license.txt) and [nlohmann/json notice](../third_party/nlohmann-json/LICENSE.MIT) with those dependencies. When adding a resource, record the source, rights holder, terms and allowed distribution with it. Check the exported package as well as Git.
 
 **Document ID:** LUMEN-DOCS-PROJECTS
 **Lifecycle:** current
