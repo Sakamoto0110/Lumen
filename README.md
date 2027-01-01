@@ -8,7 +8,7 @@ The current prototype lets you walk three decks and manage ship services.
 The Bridge, crew district and exterior share a simulation. The planned
 contract and relationship systems are described in the [GDD](gdd/Autoria/Intermediates/gdd.md).
 
-[Developer handoff](docs/HANDOFF.md) · [Project connections](docs/PROJECTS.md) · [Roadmap](ROADMAP.md)
+[Developer handoff](docs/HANDOFF.md) · [Project connections](docs/PROJECTS.md) · [Violeta from reference art to gameplay](docs/PROJECTS.md#actor-delivery) · [Roadmap](ROADMAP.md)
 
 **[License](LICENSE)** · The original code is MIT licensed. The game assets,
 artwork, story and design documents are reserved. Dependencies retain their
