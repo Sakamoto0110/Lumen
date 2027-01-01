@@ -6,9 +6,10 @@
 | --- | --- | --- |
 | Understand the game and pick a first change | This checkout | [Premise and design principles](HANDOFF.md#the-game-we-are-making) |
 | Test power behaviour and check prepared content | Git LFS, CMake 3.25+, a C++20 compiler | [Independent checks](#independent-checks) |
-| Change the district or the service desk | Above plus Python and Pillow for authoring. Use the development SDK for in-game checks. | [District sources](../assets/crew_district/README.md#runtime-and-data) and [desk](../assets/crew_district/Bridge.md) |
+| Change the district or the service desk | Above plus Python and Pillow for authoring. Use the public player for in-game checks. | [District sources](../assets/crew_district/README.md#runtime-and-data) and [desk](../assets/crew_district/Bridge.md) |
 | Inspect character motion | The included model pair, original rig, test fixtures and Python with NumPy | [Actor delivery](#actor-delivery) |
-| Build the whole game or run the native walkthrough | Windows x64, the matching Pixie development SDK and toolchain | [Player build](HANDOFF.md#build-on-windows) |
+| Build the game and walk the ship | Windows x64, Visual Studio 2026, Git LFS and PowerShell 7. The script downloads the public Pixie SDK. | [Player build](HANDOFF.md#build-on-windows) |
+| Run private automation or make a development bundle | The managed toolchain, development SDK and exporter | [Managed workflow](HANDOFF.md#managed-development-and-export) |
 | Recreate an outfit from its original rig | The separate workshop sources and Blender | [Authoring dependencies](#what-stays-outside-this-repository) |
 
 ## Independent checks
@@ -65,7 +66,7 @@ Solid arrows describe supplied inputs. Dotted arrows require a separate review o
 | Boundary | Producer and handoff | Consumer and proof |
 | --- | --- | --- |
 | Game design | The author records decisions. Lumen reconciles the [GDD](../gdd/Autoria/Intermediates/gdd.md), [Titan design](<../gdd/WorldDocs/Titan Class Design.md>) and drawings. | The playable district preserves connections and purpose at a compressed scale. Review stairs, lift access and sightlines in both camera modes. |
-| Engine | [PixieEngine](https://github.com/Sakamoto0110/PixieEngine) provides the project contract, runtime, tools and SDK. | [CMake](../CMakeLists.txt) selects a package using the [pinned identity](../.pixie-code/sdk.json). Lumen owns its gameplay loop and data. |
+| Engine | [PixieEngine](https://github.com/Sakamoto0110/PixieEngine) provides the project contract, runtime, tools and SDK. | The [public entry point](../cmake/public/CMakeLists.txt) selects the [public SDK](../cmake/public/.pixie-code/sdk.json). The managed presets select the [development SDK](../.pixie-code/sdk.json). Both compile the [same game](../CMakeLists.txt). |
 | Authoring | [PixieLib](https://github.com/Sakamoto0110/PixieLib), [PixieInspector](https://github.com/Sakamoto0110/PixieInspector) and [PixieEditor](https://github.com/Sakamoto0110/PixieEditor) provide the editor integration. | Review changes to [the scene](../scenes/main.scene) in Git. Verify the player and exported package separately from Editor behaviour. |
 | Ship model code | The existing 2D prototype contributed a local snapshot of game model code in [third_party](../third_party/). | The build consumes the vendored files. There is no sibling checkout lookup. Review upstream changes separately and keep attribution intact. |
 | Characters | [CatgirlsStudio](https://github.com/Sakamoto0110/CatgirlsStudio) supplied reference artwork. The workshop produced geometry and motion data. The game also owns [Iris motion tools](../tools/iris/README.md). | Lumen loads prepared assets, selects the cast and verifies locomotion, uniforms and visibility. A new image alone changes none of these. |
@@ -78,7 +79,7 @@ Violeta's graphite and violet uniform started as an illustration in [CatgirlsStu
 
 IRIS (Interproject Resource Integration & Synthesis) coordinates the workshop and delivery. Iris is the companion character. The workshop has its own copy of some motion routines derived from Lumen. Compare revisions before bringing changes back. No step synchronizes them automatically.
 
-To retrace the artwork, see the [Catgirls maintainer guide (PDF)](https://github.com/Sakamoto0110/CatgirlsWorkspace/blob/docs-pdf/Catgirls-Maintainer-Guide.pdf) if you have access to CatgirlsWorkspace. The following checks use the files in Lumen.
+To retrace the artwork, see the [Catgirls maintainer guide (PDF)](https://github.com/Sakamoto0110/CatgirlsWorkspace/blob/docs-pdf/Catgirls-Maintainer-Guide.pdf). The following checks use the files in Lumen.
 
 1. **Inspect the pair.** A workshop export contains `gameplay.glb` and `gameplay.json` under `assets/npcs/<id>/`. In the [Violeta example](../assets/npcs/violeta-api/gameplay.json), the schema is `iris-pixie/1`. The model path is relative to the game root. Check the ID, byte count and SHA-256 together. A ZIP is only transport.
 2. **Include the asset.** [IrisActors.cmake](../cmake/IrisActors.cmake) validates the pair. The default includes Violeta. Additional workshop IDs can be supplied through `LUMEN_IRIS_ACTORS` at configure time. A machine-specific optional selection stays outside the default baseline.
@@ -94,7 +95,7 @@ Close-up dialogue may use a 3D performance or illustrated expressions for select
 
 **An SDK update.** Keep the last working SDK installed. Compare the candidate package with the full project identity following the [SDK procedure](../README.md#test-a-new-engine-sdk). A public authoring SDK and a local development SDK have distinct contracts. A matching version label alone cannot make them interchangeable. Send the engine maintainer a small reproduction, the SDK ID, the game revision, expected and observed results and the failing context. Keep an Editor-only issue distinct from a player or export regression.
 
-**A change to shipped inputs.** Configure the default Release preset first. Compare its declaration with the reviewed [asset baseline](../tests/runtime-assets.json). Run the following on the revision intended for transfer.
+**A change to shipped inputs.** The public build checks the default cast against the reviewed [asset baseline](../tests/runtime-assets.json). Use `build/public-release/pixie-export/Release/Lumen.json` for a public build. For the managed workflow, configure the default Release preset first and run the following on the revision intended for transfer.
 
 ```powershell
 python -B tools/check_handoff.py --product build/lumen/pixie-export/Release/Lumen.json --reference tests/runtime-assets.json --list
@@ -113,7 +114,7 @@ Follow through with a clean checkout and the [package walkthrough](HANDOFF.md#wa
 
 ## What stays outside this repository
 
-- The private development SDK, its toolchain and exporter are supplied separately. For full Windows player access, request the SDK matching the [project requirement](../.pixie-code/sdk.json) and the tools described in [the handoff](HANDOFF.md#build-on-windows). Use the independent checks while arranging access.
+- The [public player](HANDOFF.md#build-on-windows) gets its SDK from a GitHub release. Private development automation and test-bundle export require the separate [managed installation](HANDOFF.md#managed-development-and-export).
 - Catgirls Studio, Catgirls Calibrator, the IRIS coordination data, the character workshop, VDR resource store and VAW installation are separate. The calibrator is an upstream tool. There is no direct calibrator-to-player data dependency here. Request the original rig workshop for a new outfit bake and use the [district build notes](../assets/crew_district/README.md#rebuild-the-room-assets). Using existing clothing requires only the prepared models.
 - The NPC experiment directory is intentionally a selection. It contains the original source rig, four hair variants and one test-only long-hair rig. Raw experiments, private API information, account balances, personal settings and machine-local captures stay with the originating workspace.
 

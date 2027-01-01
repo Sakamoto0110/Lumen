@@ -27,6 +27,30 @@ own terms. See [what you can reuse](docs/PROJECTS.md#what-you-can-reuse).
 
 ## First checkout
 
+### Build the Windows player
+
+Install Git LFS, PowerShell 7 and Visual Studio 2026 with Desktop development
+with C++, MSVC v145 (19.52.37029 or later), CMake tools and Windows SDK
+10.0.26100.0. In PowerShell on Windows x64, run the following commands.
+
+```powershell
+git lfs install
+git clone https://github.com/Sakamoto0110/Lumen.git
+cd Lumen
+git lfs pull
+./tools/Build-Public.ps1
+./build/public-release/bin/Release/Lumen.exe
+```
+
+The [build script](tools/Build-Public.ps1) downloads and verifies the public
+PixieEngine SDK from GitHub, checks the prepared assets, builds the game and
+runs four tests. Keep the player inside the checkout so it can find the
+project and models. See [the Windows handoff](docs/HANDOFF.md#build-on-windows)
+for the SDK pin, offline builds and troubleshooting. The public player needs
+no private SDK, Editor, IRIS workshop or VAW installation.
+
+### Check content and power without Pixie
+
 Install Git LFS, CMake 3.25 or newer and a C++20 compiler. The simulation
 and content checks below work independently of the Pixie SDK.
 
@@ -39,8 +63,6 @@ cmake --build build/checks --config Release
 ctest --test-dir build/checks -C Release --no-tests=error --output-on-failure
 ```
 
-For the **full Windows player**, arrange access to the matching private
-development SDK and toolchain before following the [player build](docs/HANDOFF.md#build-on-windows).
 The [project map](docs/PROJECTS.md) explains which other tools you need
 for a particular change and which assets are already in this repository.
 
@@ -58,17 +80,19 @@ At Engineering Control, press **Q** to use the [physical desk](assets/crew_distr
 
 ## Run the Titan prototype
 
-Use the standalone player or open [Lumen.pixie](Lumen.pixie) in a development
-build of PixieEditor. The public Editor cannot load a private DevOps SDK.
+Use the [public player](#build-the-windows-player) for a first visit.
+The following instructions cover the separate managed workflow for private
+automation and opening [Lumen.pixie](Lumen.pixie) in a development build of
+PixieEditor. The public Editor cannot load a private DevOps SDK.
 
-Lumen uses the `local-development` profile in [.pixie-code/sdk.json](.pixie-code/sdk.json).
+The managed build uses the `local-development` profile in [.pixie-code/sdk.json](.pixie-code/sdk.json).
 The [presets](CMakePresets.json) look up the full SDK ID under
 `%USERPROFILE%\dev\PixieEngineWorkspace\SDKs\internal`. The current 0.8.0.0
 package includes Release and Debug. The presets use the workspace's MSVC
 19.52.37029 toolchain with CMake, Ninja and Windows SDK 10.0.26100.0.
 
-For a first launch, build the player from the Lumen checkout in PowerShell.
-See [the handoff](docs/HANDOFF.md#build-on-windows) for the four focused checks
+From the Lumen checkout in PowerShell, use the private preset below.
+See [the handoff](docs/HANDOFF.md#managed-development-and-export) for the four focused checks
 and [the verification record](docs/VALIDATIONS.md#public-clone-and-exported-walkthrough)
 for the scope and known failure of the full suite.
 

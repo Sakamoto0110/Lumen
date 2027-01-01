@@ -5,14 +5,14 @@ Lumen is the working title of a 3D space escort game and the name of the ship. T
 | If you have... | Start here |
 | --- | --- |
 | A working development player | [Walk one watch](#walk-one-watch). It takes a few minutes. |
-| The public source | [Run the two independent checks](PROJECTS.md#independent-checks). See [the project map](PROJECTS.md#who-supplies-what) for where the files come from. |
-| The matching development SDK | [Build on Windows](#build-on-windows) and repeat the walkthrough in an exported player. |
+| The public source | [Build the Windows player](#build-on-windows) or [run the two independent checks](PROJECTS.md#independent-checks). See [the project map](PROJECTS.md#who-supplies-what) for where the files come from. |
+| The private development SDK | [Use the managed workflow](#managed-development-and-export) for automation and test bundles. |
 | A change to design or code | [Find the decision](#find-the-decision), then [trace a change](#trace-a-change). |
 | A checkout you plan to share | [Check the handoff](#check-the-handoff) **on the original machine** before relying on a fresh clone. |
 
 The [first public revision](https://github.com/Sakamoto0110/Lumen/commit/16d3fe5a4b4f3328ec13d29985af2acd447d70bc) is a snapshot. Earlier revision IDs in the planning records refer to the author's local history. Use the dates, stable record IDs and linked design decisions to follow that work. Start new contributions from the public `main` branch.
 
-**Verified starting point.** The [public checkout and package check](VALIDATIONS.md#public-clone-and-exported-walkthrough) covers asset retrieval, a Windows build and a service desk walkthrough. One separate integration test in the full suite is still red. Keep that failure visible when reporting a new result.
+**Earlier evidence.** The [public checkout and package check](VALIDATIONS.md#public-clone-and-exported-walkthrough) covers public asset retrieval, a private development build and a service desk walkthrough. It records one failed integration test in the full suite. A successful four-test run leaves that separate question open.
 
 ## The game we are making
 
@@ -78,10 +78,29 @@ Use values and stable IDs. A camera, a scene handle and a graphics resource all 
 
 ## Build on Windows
 
-From a **fresh clone**, use PowerShell 7 at the repository root. Record `git rev-parse HEAD`. Run `git lfs version` and `git lfs pull` with access to the project's LFS remote. A text pointer in place of a GLB will break the game even when the filename is present. Check [the LFS patterns](../.gitattributes).
+Start with a short local path on Windows x64 and a CPU with AVX2, F16C and FMA. Install Git with Git LFS, PowerShell 7 and Visual Studio 2026 with Desktop development with C++, MSVC v145 (19.52.37029 or later in that toolset), its x64 redistributable, Windows SDK 10.0.26100.0 and C++ CMake tools. The script looks for the bundled CMake first. A standalone CMake 4.2+ on `PATH` also supports the Visual Studio 18 generator. Playing the game needs OpenGL 4.5.
+
+```powershell
+git lfs install
+git clone https://github.com/Sakamoto0110/Lumen.git
+cd Lumen
+git lfs pull
+git rev-parse HEAD
+./tools/Build-Public.ps1
+```
+
+Expect the asset check, a Release build, four passing CTest results and the player path. Run `./build/public-release/bin/Release/Lumen.exe` from this checkout and [walk one watch](#walk-one-watch). Keep the executable inside the clone. It finds [Lumen.pixie](../Lumen.pixie) above it and reads the scene and models there. The script never opens a game window.
+
+The [build script](../tools/Build-Public.ps1) verifies the [public PixieEngine 0.8.0.0 SDK ZIP](https://github.com/Sakamoto0110/Lumen/releases/download/build-inputs-2027-01-01/PixieEngine-SDK-0.8.0.0-e776cafb.zip) against SHA-256 `28d35aea18528601b1586172fed766ea71c349a6bbec20637a988180242d5fd6`. For an offline build, hydrate Git LFS first and supply that ZIP with `./tools/Build-Public.ps1 -Archive <path-to-zip>`. The script verifies the SDK catalog and payload under `build/inputs/e776cafb-9e637e1e` before using them, including on repeat builds. If validation fails, keep the suspect folder aside and retry with the original ZIP.
+
+The [public CMake entry point](../cmake/public/CMakeLists.txt) selects [authoring/Release](../cmake/public/.pixie-code/sdk.json) and compiles the same game sources as the managed build. Its cache lives in `build/public-release`. The script checks both character mappings and compares the configured inputs with [the runtime baseline](../tests/runtime-assets.json). A text pointer in place of a GLB means Git LFS still needs to fetch it. All gameplay models are prepared. Studio, IRIS, Blender, private SDK access and provider credentials are unnecessary for compilation. Rebuilding a new outfit from the rig is a [separate authoring task](PROJECTS.md#actor-delivery).
+
+### Managed development and export
+
+Use this route for development-channel automation and the private test-bundle exporter. It has its own SDK identity and toolchain. From the checkout root, run `git lfs pull` and check [the LFS patterns](../.gitattributes).
 
 - **Toolchain.** The [presets](../CMakePresets.json) expect the private PixieEngine workspace layout, MSVC 19.52.37029, Windows SDK 10.0.26100.0, CMake 3.25 or newer and Ninja. The target is Windows x64 with AVX2, F16C and FMA.
-- **Engine.** Match the full SDK ID and `local-development` profile in [sdk.json](../.pixie-code/sdk.json). The [resolver](../cmake/DevOpsSdk.cmake) looks under `$HOME\dev\PixieEngineWorkspace\SDKs\internal`. For a different store, set `$env:PIXIE_SDK_ROOT` to the absolute package directory containing its own `sdk.json`. The preset still needs its toolchain file. Ask the maintainer for access if either dependency is missing. The public Editor cannot open this private build.
+- **Engine.** Match the full SDK ID and `local-development` profile in [sdk.json](../.pixie-code/sdk.json). The [resolver](../cmake/DevOpsSdk.cmake) looks under `$HOME\dev\PixieEngineWorkspace\SDKs\internal`. For a different store, set `$env:PIXIE_SDK_ROOT` to the absolute package directory containing its own `sdk.json`. The preset still needs its toolchain file. Use the [public build](#build-on-windows) without this installation. The public Editor cannot open the private build.
 - **Content.** A normal build consumes prepared assets. No paid generation or Blender session is needed. Use Python 3.11+ for the export tools and Pillow for the [district generators](../assets/crew_district/README.md#rebuild-the-room-assets). Rebuilding character outfits or making the optional optimized package also takes separate IRIS workshop inputs.
 - **Contributing.** For the owner's managed workflow, see [project instructions](../AGENTS.md) for VAW binding, documentation checks and ownership. A setup receipt belongs to its machine. Contributors working from the public checkout can use the standalone commands in [Project connections](PROJECTS.md) without a VAW installation.
 
@@ -129,7 +148,7 @@ Close the player and [replay the desk walkthrough](../assets/crew_district/Bridg
 
 ## Check the handoff
 
-On the source machine, configure the intended revision first. The [handoff check](../tools/check_handoff.py) compares the checkout with the last commit, including selected design files, source trees and assets in the generated Release declaration. It also flags unexpanded LFS pointers. It never stages, commits or uploads files.
+On the source machine, configure the intended revision first. The [handoff check](../tools/check_handoff.py) compares the checkout with the last commit, including selected design files, source trees and assets in the generated Release declaration. It also flags unexpanded LFS pointers. It never stages, commits or uploads files. For a public build, substitute `build/public-release` for `build/lumen` in the commands below.
 
 ```powershell
 git status --short

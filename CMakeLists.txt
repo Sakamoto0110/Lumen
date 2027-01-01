@@ -32,8 +32,10 @@ if(NOT IS_ABSOLUTE "${PIXIE_SDK_ROOT}" OR NOT EXISTS "${PIXIE_SDK_ROOT}/sdk.json
 endif()
 
 project(Lumen LANGUAGES C CXX)
-set(PIXIE_ENGINE_MODE PACKAGE)
-include("${PIXIE_SDK_ROOT}/cmake/PixieProject.cmake")
+if(NOT CMAKE_SOURCE_DIR STREQUAL "${CMAKE_CURRENT_SOURCE_DIR}/cmake/public")
+    set(PIXIE_ENGINE_MODE PACKAGE)
+    include("${PIXIE_SDK_ROOT}/cmake/PixieProject.cmake")
+endif()
 
 # Keep the selected package separate from the optional user override. The
 # preset leaves PIXIE_SDK_ROOT empty in the cache during automatic discovery.
