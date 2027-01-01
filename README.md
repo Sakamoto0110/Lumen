@@ -4,9 +4,14 @@ Lumen is a 3D space escort game in development for PixieEngine. You join
 a Titan-class ship as the new head of the Combat Direction Center (CDC).
 The crew remembers the last contract. What will you do on the next one?
 
-**[Watch the full ship tour (1:10)](https://media.githubusercontent.com/media/Sakamoto0110/Lumen/main/docs/media/lumen-interior.mp4)** · Follow Violeta from the Bridge through the greenhouse to the Commons, where the view shifts from low orbit to an alpine lake.
+**Aboard Lumen · 1:10** · [Download the original gameplay video (MP4, 45 MB)](https://media.githubusercontent.com/media/Sakamoto0110/Lumen/main/docs/media/lumen-interior.mp4)
 
-[![In-game preview of Violeta exploring Lumen. Play the full ship tour.](docs/media/lumen-walkthrough.webp)](https://media.githubusercontent.com/media/Sakamoto0110/Lumen/main/docs/media/lumen-interior.mp4)
+<a href="https://media.githubusercontent.com/media/Sakamoto0110/Lumen/main/docs/media/lumen-interior.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://media.githubusercontent.com/media/Sakamoto0110/Lumen/main/docs/media/lumen-commons.jpg">
+    <img src="docs/media/lumen-interior.webp" width="100%" alt="Violeta walks from the Bridge through the greenhouse to the Commons, where the picture wall shifts from low orbit to an alpine lake. Download the full-resolution tour.">
+  </picture>
+</a>
 
 The current prototype lets you walk three decks and manage ship services.
 The Bridge, crew district and exterior share a simulation. The planned
